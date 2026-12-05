@@ -1103,6 +1103,10 @@
             color: var(--on-surface);
         }
 
+        .teacher__more {
+            margin-top: 1.25rem;
+        }
+
         /* ===================== Distinções (bento-grid) ===================== */
         .bento-grid {
             display: grid;
@@ -1598,24 +1602,7 @@
                 </a>
                 <a class="btn btn--outline" href="#modalidades">Ver modalidades e preços</a>
             </div>
-            <div class="hero__trust" aria-label="Diferenciais do atendimento">
-                <div class="hero__trust-group">
-                    <div class="hero__trust-copy">
-                        <span>Atendimento 100% on-line</span>
-                        <span>Português e Inglês</span>
-                        <span>Acompanhamento escolar</span>
-                        <span>Olimpíadas Científicas</span>
-                        <span>Concursos e vestibulares</span>
-                    </div>
-                    <div class="hero__trust-copy" aria-hidden="true">
-                        <span>Atendimento 100% on-line</span>
-                        <span>Português e inglês</span>
-                        <span>Acompanhamento escolar</span>
-                        <span>Olimpíadas Científicas</span>
-                        <span>Concursos e vestibulares</span>
-                    </div>
-                </div>
-            </div>
+        </div>
         </div>
     </section>
 
@@ -1704,7 +1691,7 @@
                     <h3>Acompanhamento semanal</h3>
                     <p class="price-card__desc">Ideal para manter o ritmo, esclarecer dúvidas e acompanhar o conteúdo
                         escolar ao longo do mês.</p>
-                    <div class="price-card__amount">R$ 100 <small>/mês</small></div>
+                    <div class="price-card__amount">R$ 50 <small>/mês</small></div>
                     <p class="price-card__meta">4 aulas · 60 min · 1× por semana</p>
                     <ul class="price-card__features">
                         <li>Avaliação inicial das dificuldades</li>
@@ -1726,7 +1713,7 @@
                     <h3>Acompanhamento intensivo</h3>
                     <p class="price-card__desc">Para quem precisa recuperar conteúdos, reforçar a aprendizagem ou se
                         preparar para avaliações.</p>
-                    <div class="price-card__amount">R$ 190 <small>/mês</small></div>
+                    <div class="price-card__amount">R$ 80 <small>/mês</small></div>
                     <p class="price-card__meta">8 aulas · 60 min · 2× por semana</p>
                     <ul class="price-card__features">
                         <li>Todos os benefícios do Essencial</li>
@@ -1762,18 +1749,19 @@
             <div class="teacher">
                 <div class="teacher__bio">
                     <p>
-                        Sou professor particular e idealizador do <strong>Lúmion</strong>, com atuação voltada ao
-                        ensino de Matemática e Física para estudantes do Ensino Médio.
+                        Sou <strong>Kaylon Souza Gomes</strong>, professor particular e idealizador do
+                        <strong>Lúmion</strong>, com atuação voltada ao ensino de Matemática e Física para estudantes
+                        do Ensino Médio.
                     </p>
                     <p>
                         Minha proposta é tornar o aprendizado mais claro, identificar as dificuldades que impedem o
                         avanço do estudante e trabalhar cada conteúdo com explicações e exercícios direcionados.
                     </p>
-                    <p>
-                        <strong>OBMEP</strong> (bronze), <strong>OBF</strong> (menção honrosa),
-                        <strong>OBLI</strong> (ouro e bronze), <strong>OBA</strong> (prata), além de ouros na
-                        <strong>O2</strong> e na <strong>OLITEF</strong>.
-                    </p>
+                    <div class="teacher__more">
+                        <a class="btn btn--outline" href="https://kaaylooon.github.io" target="_blank" rel="noopener">
+                            Saiba mais sobre mim
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -1926,7 +1914,90 @@
         </div>
     </section>
 
-    <!-- ============================ DISCIPLINAS ============================ -->
+    <!-- ============================ CONTATO ============================ -->
+    <section class="section" id="contato">
+        <div class="container">
+            <div class="contact">
+                <div class="contact__info">
+                    <span class="eyebrow">Contato</span>
+                    <h2>Vamos melhorar seu desempenho?</h2>
+                    <p>Não precisa continuar acumulando dúvidas. Fale comigo pelo WhatsApp ou preencha o formulário ao
+                        lado — respondo o mais rápido possível para entender sua situação e apresentar o plano mais
+                        adequado.</p>
+
+                    <a class="contact__wa" href="#"
+                        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+                        target="_blank" rel="noopener">
+                        <span class="contact__wa-icon" aria-hidden="true">✆</span>
+                        <span>
+                            <strong>Falar pelo WhatsApp</strong>
+                            <span>Resposta rápida · mensagem pronta</span>
+                        </span>
+                    </a>
+
+                    <p style="font-size:.85rem; color:var(--text-dim);">
+                        <strong style="color:var(--on-surface)">Atendimento 100% on-line.</strong>
+                        Se o estudante for menor de idade, o contato pode ser feito pelo responsável.
+                        Não coletamos dados além do necessário para o atendimento.
+                    </p>
+                </div>
+
+                <div class="form-card">
+                    <h3>Solicitar informações</h3>
+                    <p>Preencha os campos e sua mensagem será enviada diretamente pelo WhatsApp.</p>
+
+                    <form id="lead-form" novalidate>
+                        <div class="field">
+                            <label for="nome">Nome do estudante ou responsável *</label>
+                            <input type="text" id="nome" name="nome" required autocomplete="name"
+                                placeholder="Como podemos te chamar?">
+                        </div>
+                        <div class="field">
+                            <label for="ano">Ano escolar *</label>
+                            <select id="ano" name="ano" required>
+                                <option value="" selected disabled>Selecione</option>
+                                <option>9º ano do Ensino Fundamental</option>
+                                <option>8º ano do Ensino Fundamental</option>
+                                <option>7º ano do Ensino Fundamental</option>
+                                <option>1º ano do Ensino Médio</option>
+                                <option>2º ano do Ensino Médio</option>
+                                <option>3º ano do Ensino Médio</option>
+                                <option>Pré-vestibular / Olimpíadas</option>
+                                <option>Outro</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="disciplina">Disciplina de interesse *</label>
+                            <select id="disciplina" name="disciplina" required>
+                                <option value="" selected disabled>Selecione</option>
+                                <option>Matemática</option>
+                                <option>Física</option>
+                                <option>Matemática e Física</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="modalidade">Modalidade desejada *</label>
+                            <select id="modalidade" name="modalidade" required>
+                                <option value="" selected disabled>Selecione</option>
+                                <option>Aulas individuais — Essencial (1×/semana)</option>
+                                <option>Aulas individuais — Intensivo (2×/semana)</option>
+                                <option>Ainda não sei / quero orientação</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn--whats btn--block">Enviar pelo WhatsApp</button>
+                        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem pronta.</p>
+                        <div class="form-success" id="form-success" role="status">
+                            Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde
+                            flutuante.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================ DISCIPLINAS (movida) ============================ -->
     <section class="section section--alt" id="disciplinas">
         <div class="container">
             <div class="section-head">
@@ -2421,92 +2492,6 @@
         </div>
     </section>
 
-    <!-- ============================ CONTATO ============================ -->
-    <section class="section" id="contato">
-        <div class="container">
-            <div class="contact">
-                <div class="contact__info">
-                    <span class="eyebrow">Contato</span>
-                    <h2>Vamos melhorar seu desempenho?</h2>
-                    <p>Não precisa continuar acumulando dúvidas. Fale comigo pelo WhatsApp ou preencha o formulário ao
-                        lado — respondo o mais rápido possível para entender sua situação e apresentar o plano mais
-                        adequado.</p>
-
-                    <a class="contact__wa" href="#"
-                        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                        target="_blank" rel="noopener">
-                        <span class="contact__wa-icon" aria-hidden="true">✆</span>
-                        <span>
-                            <strong>Falar pelo WhatsApp</strong>
-                            <span>Resposta rápida · mensagem pronta</span>
-                        </span>
-                    </a>
-
-                    <p style="font-size:.85rem; color:var(--text-dim);">
-                        <strong style="color:var(--on-surface)">Atendimento 100% on-line.</strong>
-                        Se o estudante for menor de idade, o contato pode ser feito pelo responsável.
-                        Não coletamos dados além do necessário para o atendimento.
-                    </p>
-                </div>
-
-                <div class="form-card">
-                    <h3>Solicitar informações</h3>
-                    <p>Preencha os campos e sua mensagem será enviada diretamente pelo WhatsApp.</p>
-
-                    <form id="lead-form" novalidate>
-                        <div class="field">
-                            <label for="nome">Nome do estudante ou responsável *</label>
-                            <input type="text" id="nome" name="nome" required autocomplete="name"
-                                placeholder="Como podemos te chamar?">
-                        </div>
-                        <div class="field">
-                            <label for="ano">Ano escolar *</label>
-                            <select id="ano" name="ano" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>9º ano do Ensino Fundamental</option>
-                                <option>1º ano do Ensino Médio</option>
-                                <option>2º ano do Ensino Médio</option>
-                                <option>3º ano do Ensino Médio</option>
-                                <option>Pré-vestibular / Olimpíadas</option>
-                                <option>Outro</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="disciplina">Disciplina de interesse *</label>
-                            <select id="disciplina" name="disciplina" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>Matemática</option>
-                                <option>Física</option>
-                                <option>Matemática e Física</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="modalidade">Modalidade desejada *</label>
-                            <select id="modalidade" name="modalidade" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>Aulas individuais — Essencial (1×/semana)</option>
-                                <option>Aulas individuais — Intensivo (2×/semana)</option>
-                                <option>Ainda não sei / quero orientação</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="whats">WhatsApp para contato *</label>
-                            <input type="tel" id="whats" name="whats" required autocomplete="tel"
-                                placeholder="(DDD) 90000-0000">
-                        </div>
-
-                        <button type="submit" class="btn btn--whats btn--block">Enviar pelo WhatsApp</button>
-                        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem pronta.</p>
-                        <div class="form-success" id="form-success" role="status">
-                            ✓ Pronto! Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde
-                            flutuante.
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- ============================ CTA FINAL ============================ -->
     <section class="final-cta">
         <div class="container">
@@ -2587,8 +2572,7 @@
                 const ano = form.ano.value;
                 const disciplina = form.disciplina.value;
                 const modalidade = form.modalidade.value;
-                const whats = form.whats.value.trim();
-                if (!nome || !ano || !disciplina || !modalidade || !whats) {
+                if (!nome || !ano || !disciplina || !modalidade) {
                     alert('Por favor, preencha todos os campos obrigatórios.');
                     return;
                 }
@@ -2597,8 +2581,7 @@
                     'Nome: ' + nome + '\n' +
                     'Ano escolar: ' + ano + '\n' +
                     'Disciplina: ' + disciplina + '\n' +
-                    'Modalidade: ' + modalidade + '\n' +
-                    'WhatsApp: ' + whats;
+                    'Modalidade: ' + modalidade + '\n';
                 if (typeof gtag === 'function') gtag('event', 'form_submit', {event_category: 'conversao'});
                 window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(mensagem), '_blank', 'noopener');
                 success.classList.add('show');
