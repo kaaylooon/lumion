@@ -2447,6 +2447,8 @@
                             <select id="ano" name="ano" required>
                                 <option value="" selected disabled>Selecione</option>
                                 <option>9º ano do Ensino Fundamental</option>
+                                <option>8º ano do Ensino Fundamental</option>
+                                <option>7º ano do Ensino Fundamental</option>
                                 <option>1º ano do Ensino Médio</option>
                                 <option>2º ano do Ensino Médio</option>
                                 <option>3º ano do Ensino Médio</option>
@@ -2472,16 +2474,11 @@
                                 <option>Ainda não sei / quero orientação</option>
                             </select>
                         </div>
-                        <div class="field">
-                            <label for="whats">WhatsApp para contato *</label>
-                            <input type="tel" id="whats" name="whats" required autocomplete="tel"
-                                placeholder="(DDD) 90000-0000">
-                        </div>
 
                         <button type="submit" class="btn btn--whats btn--block">Enviar pelo WhatsApp</button>
                         <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem pronta.</p>
                         <div class="form-success" id="form-success" role="status">
-                            ✓ Pronto! Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde
+                            Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde
                             flutuante.
                         </div>
                     </form>
@@ -2570,8 +2567,7 @@
                 const ano = form.ano.value;
                 const disciplina = form.disciplina.value;
                 const modalidade = form.modalidade.value;
-                const whats = form.whats.value.trim();
-                if (!nome || !ano || !disciplina || !modalidade || !whats) {
+                if (!nome || !ano || !disciplina || !modalidade) {
                     alert('Por favor, preencha todos os campos obrigatórios.');
                     return;
                 }
@@ -2581,7 +2577,6 @@
                     'Ano escolar: ' + ano + '\n' +
                     'Disciplina: ' + disciplina + '\n' +
                     'Modalidade: ' + modalidade + '\n' +
-                    'WhatsApp: ' + whats;
                 if (typeof gtag === 'function') gtag('event', 'form_submit', {event_category: 'conversao'});
                 window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(mensagem), '_blank', 'noopener');
                 success.classList.add('show');
