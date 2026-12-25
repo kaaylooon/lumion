@@ -45,7 +45,7 @@ mathjax: false
 
             <div class="ex-grid">
                 {% for ex in grupo.items %}
-                <a class="ex-card" href="{{ ex.url }}" data-title="{{ ex.title | downcase | escape }}">
+                <a class="ex-card" href="{{ ex.url | relative_url }}" data-title="{{ ex.title | downcase | escape }}">
                     <span class="ex-card__title">{{ ex.title }}</span>
                     {% if ex.tema or ex.nivel %}
                     <span class="ex-card__meta">
