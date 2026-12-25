@@ -1,3 +1,5 @@
+baseurl: /lumion
+
 collections:
   exercicios:
     output: true
