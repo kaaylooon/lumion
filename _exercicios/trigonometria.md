@@ -2,7 +2,6 @@
 layout: exercicio
 title: "Trigonometria"
 disciplina: "Matemática"
-tema: "Trigonometria"
 nivel: "Ensino Médio"
 mathjax: true
 ---

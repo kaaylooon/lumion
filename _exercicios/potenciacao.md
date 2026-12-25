@@ -2,7 +2,6 @@
 layout: exercicio
 title: "Potenciação"
 disciplina: "Matemática"
-tema: "Potenciação"
 nivel: "Ensino Médio"
 mathjax: true
 ---
