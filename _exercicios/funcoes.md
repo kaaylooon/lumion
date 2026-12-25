@@ -2,7 +2,6 @@
 layout: exercicio
 title: "Funções"
 disciplina: "Matemática"
-tema: "Funções"
 nivel: "Ensino Médio"
 mathjax: true
 ---
