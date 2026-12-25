@@ -1,2620 +1,930 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- ===================== SEO ===================== -->
-    <title>Lúmion — Aulas Particulares de Matemática e Física | Ensino Médio</title>
-    <meta name="description"
-        content="Aulas particulares on-line de Matemática e Física para
-        estudantes do Ensino Médio e Fundamental. Professor medalhista em olimpíadas (OBMEP, OBF, OBLI). Acompanhamento individual em dois formatos: Essencial e Intensivo.">
-    <meta name="keywords" content="aulas particulares matemática, aulas de física online,
-        reforço ensino médio, professor particular matemática, aulas online matemática física, preparação OBMEP, OBF">
-    <meta name="author" content="Kaylon Souza Gomes">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://kaaylooon.github.io/lumion/">
-
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Lúmion — Aulas Particulares de Matemática e Física">
-    <meta property="og:description"
-        content="Aulas on-line para o Ensino Médio com acompanhamento individual, diagnóstico e exercícios direcionados.">
-    <meta property="og:url" content="https://kaaylooon.github.io/lumion/">
-    <meta property="og:site_name" content="Lúmion">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230a0a0a'/%3E%3Ctext x='50' y='74' font-size='64' font-family='Georgia,serif' fill='%23ffffff' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "EducationalOrganization",
-  "name": "Lúmion",
-  "description": "Aulas particulares on-line de Matemática e Física para estudantes do Ensino Médio.",
-  "url": "https://kaaylooon.github.io/lumion/",
-  "founder": { "@type": "Person", "name": "Kaylon Souza Gomes" },
-  "areaServed": "BR",
-  "sameAs": []
-}
-</script>
-
-    <style>
-        /* ============================================================
-   Design tokens — do site.css
-   ============================================================ */
-        *,
-        *::before,
-        *::after {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        :root {
-            color-scheme: light;
-            --bg-page: #ffffff;
-            --surface-container: #ffffff;
-            --surface-container-high: #f5f5f5;
-            --surface-container-highest: #e8e8e8;
-            --on-surface: #0a0a0a;
-            --on-surface-variant: #5a5a5a;
-            --outline: #d4d4d4;
-            --outline-variant: rgba(10, 10, 10, 0.08);
-            --primary: #0a0a0a;
-            --on-primary: #ffffff;
-            --primary-container: #f0f0f0;
-            --bg-card: var(--surface-container);
-            --text-main: var(--on-surface);
-            --text-dim: var(--on-surface-variant);
-            --border-color: var(--outline);
-            --border-soft: var(--outline-variant);
-            --content-max: min(92vw, 1120px);
-            --card-padding: 1.35rem;
-            --card-radius: 10px;
-            --card-border: 1px;
-            --icon-size: 2.25rem;
-            --icon-font-size: 1.05rem;
-            --shadow-elevated:
-                0 1px 0 #ffffff inset,
-                0 2px 4px rgba(10, 10, 10, .06),
-                0 8px 20px rgba(10, 10, 10, .05);
-            --font-sans: "Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
-            --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-            --font-script: "Caveat", "Segoe UI", cursive;
-            --fs-0: 0.750rem;
-            --fs-1: 1.000rem;
-            --fs-2: 1.333rem;
-            --fs-3: 1.777rem;
-            --fs-4: 2.369rem;
-            --fs-5: 3.157rem;
-            --whats: #25D366;
-            --on-whats: #ffffff;
-            --hover-ease: cubic-bezier(.2, .7, .3, 1);
-        }
-
-        html,
-        body {
-            overflow-x: clip;
-        }
-
-        @supports not (overflow-x: clip) {
-
-            html,
-            body {
-                overflow-x: hidden;
-            }
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 100px;
-            text-size-adjust: 100%;
-        }
-
-        body {
-            font-family: var(--font-sans);
-            font-size: var(--fs-1);
-            line-height: 1.6;
-            color: var(--text-main);
-            background: var(--bg-page);
-            -webkit-font-smoothing: antialiased;
-        }
-
-        a {
-            color: var(--text-main);
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: var(--primary);
-        }
-
-        img {
-            max-width: 100%;
-            display: block;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        h1,
-        h2,
-        h3,
-        h4 {
-            font-family: var(--font-sans);
-            font-weight: 700;
-            line-height: 1.15;
-            letter-spacing: -0.015em;
-            color: var(--text-main);
-        }
-
-        h1 {
-            font-size: clamp(2.2rem, 6vw, var(--fs-5));
-            letter-spacing: -0.025em;
-            margin: 0 0 1rem;
-        }
-
-        h2 {
-            font-size: var(--fs-4);
-            margin: 0 0 1rem;
-        }
-
-        h3 {
-            font-size: var(--fs-3);
-            font-weight: 600;
-        }
-
-        h4 {
-            font-size: var(--fs-2);
-            font-weight: 600;
-        }
-
-        .mono,
-        code,
-        kbd,
-        pre,
-        time {
-            font-family: var(--font-mono);
-            font-variant-numeric: tabular-nums;
-        }
-
-        .container {
-            width: 100%;
-            max-width: var(--content-max);
-            margin: 0 auto;
-            padding: 0 1.5rem;
-        }
-
-        .section {
-            padding: 5rem 0;
-        }
-
-        .section--alt {
-            background: var(--surface-container-high);
-        }
-
-        @media (max-width: 768px) {
-            .section {
-                padding: 3.25rem 0;
-            }
-
-            .container {
-                padding: 0 1.25rem;
-            }
-        }
-
-        .eyebrow {
-            display: inline-block;
-            font-family: var(--font-mono);
-            font-size: var(--fs-0);
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: var(--text-dim);
-            margin-bottom: 0.75rem;
-        }
-
-        .lead {
-            font-size: 1.02rem;
-            color: var(--text-dim);
-            max-width: 62ch;
-        }
-
-        .section-head {
-            display: grid;
-            gap: 0.55rem;
-            margin-bottom: 2.25rem;
-            max-width: 68ch;
-        }
-
-        .section-head h2 {
-            margin-bottom: 0.4rem;
-        }
-
-        /* ===================== Botões ===================== */
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 0.55rem;
-            padding: 0.7rem 1.15rem;
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            background: var(--surface-container);
-            color: var(--text-main);
-            font-family: var(--font-sans);
-            font-size: 0.9rem;
-            font-weight: 600;
-            cursor: pointer;
-            line-height: 1.2;
-            transition: transform 0.15s var(--hover-ease), box-shadow 0.15s var(--hover-ease), background 0.15s var(--hover-ease), border-color 0.15s var(--hover-ease), color 0.15s var(--hover-ease);
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .06);
-            text-align: center;
-        }
-
-        .btn:hover {
-            border-color: var(--primary);
-            color: var(--primary);
-            box-shadow: 0 1px 0 #ffffff inset, 0 2px 4px rgba(10, 10, 10, .07), 0 8px 20px rgba(10, 10, 10, .06);
-        }
-
-        .btn:active {
-            transform: translateY(1px);
-        }
-
-        .btn--block {
-            width: 100%;
-        }
-
-        .btn--gold,
-        .btn--navy {
-            background: var(--primary);
-            color: var(--on-primary);
-            border-color: var(--primary);
-            box-shadow: 0 1px 0 rgba(255, 255, 255, .15) inset, 0 2px 4px rgba(10, 10, 10, .08);
-        }
-
-        .btn--gold:hover,
-        .btn--navy:hover {
-            background: #1a1a1a;
-            border-color: #1a1a1a;
-            color: var(--on-primary);
-        }
-
-        .price-card--featured .btn--gold,
-        .final-cta .btn--gold {
-            background: var(--on-primary);
-            color: var(--primary);
-            border-color: var(--on-primary);
-        }
-
-        .price-card--featured .btn--gold:hover,
-        .final-cta .btn--gold:hover {
-            background: #e8e8e8;
-            border-color: #e8e8e8;
-            color: var(--primary);
-        }
-
-        .btn--ghost,
-        .btn--outline {
-            background: transparent;
-            color: var(--text-main);
-            border-color: var(--border-color);
-            box-shadow: none;
-        }
-
-        .btn--ghost:hover,
-        .btn--outline:hover {
-            background: var(--primary-container);
-            border-color: var(--primary);
-            color: var(--primary);
-        }
-
-        .btn--whats {
-            background: var(--whats);
-            color: var(--on-whats);
-            border-color: var(--whats);
-            box-shadow: 0 1px 0 rgba(255, 255, 255, .2) inset, 0 2px 4px rgba(37, 211, 102, .25);
-        }
-
-        .btn--whats:hover {
-            background: #1ebc5a;
-            border-color: #1ebc5a;
-            color: var(--on-whats);
-        }
-
-        /* ===================== Header ===================== */
-        .header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            padding: 0.85rem 1.5rem;
-            background: color-mix(in srgb, var(--bg-page) 86%, transparent);
-            backdrop-filter: saturate(1.2) blur(10px);
-        }
-
-        .header__inner {
-            width: 100%;
-            max-width: var(--content-max);
-            margin: 0 auto;
-            padding: 0.8rem 1.1rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            background: var(--surface-container);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .06);
-        }
-
-        .logo {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.65rem;
-            font-weight: 700;
-            font-size: 1.02rem;
-            letter-spacing: 0.04em;
-            color: var(--text-main);
-        }
-
-        .logo__mark {
-            width: 32px;
-            height: 32px;
-            border-radius: 8px;
-            background: var(--primary);
-            color: var(--on-primary);
-            display: grid;
-            place-items: center;
-            font-family: var(--font-mono);
-            font-size: 1rem;
-            font-weight: 700;
-            line-height: 1;
-        }
-
-        .nav {
-            display: flex;
-            align-items: center;
-            gap: 0.35rem;
-            flex-wrap: wrap;
-            justify-content: center;
-            flex: 1;
-        }
-
-        .nav a {
-            font-size: 0.84rem;
-            font-weight: 600;
-            color: var(--text-dim);
-            padding: 0.55rem 0.85rem;
-            border-radius: 999px;
-            border: 1px solid transparent;
-            transition: background 0.15s var(--hover-ease), border-color 0.15s var(--hover-ease), color 0.15s var(--hover-ease);
-        }
-
-        .nav a:hover {
-            color: var(--on-surface);
-            background: var(--surface-container-high);
-            border-color: var(--border-color);
-        }
-
-        .nav .btn {
-            border-radius: var(--card-radius);
-        }
-
-        .nav .btn:hover {
-            color: var(--on-primary);
-            background: #1a1a1a;
-        }
-
-        .header .btn {
-            padding: 0.55rem 0.95rem;
-            font-size: 0.85rem;
-        }
-
-        .header__cta {
-            display: none;
-        }
-
-        .burger {
-            display: none;
-            width: 2.6rem;
-            height: 2.6rem;
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            background: var(--surface-container-high);
-            cursor: pointer;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            gap: 4px;
-            transition: background 0.15s var(--hover-ease);
-        }
-
-        .burger:hover {
-            background: var(--surface-container-highest);
-        }
-
-        .burger span {
-            display: block;
-            width: 18px;
-            height: 2px;
-            background: var(--primary);
-            border-radius: 2px;
-            transition: 0.2s;
-        }
-
-        .header-cta-desktop {
-            display: inline-flex;
-        }
-
-        @media (max-width: 1200px) {
-            .nav {
-                position: absolute;
-                top: calc(100% + 0.6rem);
-                left: 1.5rem;
-                right: 1.5rem;
-                background: var(--surface-container);
-                border: 1px solid var(--border-color);
-                border-radius: var(--card-radius);
-                box-shadow: var(--shadow-elevated);
-                flex-direction: column;
-                align-items: stretch;
-                gap: 0.25rem;
-                padding: 0.75rem;
-                transform: translateY(-6px);
-                opacity: 0;
-                pointer-events: none;
-                transition: 0.2s var(--hover-ease);
-            }
-
-            .nav.open {
-                transform: translateY(0);
-                opacity: 1;
-                pointer-events: auto;
-            }
-
-            .nav a {
-                padding: 0.75rem 0.9rem;
-                border-radius: 6px;
-                border: 1px solid transparent;
-                text-align: left;
-            }
-
-            .nav a:hover {
-                background: var(--surface-container-high);
-                border-color: transparent;
-            }
-
-            .header__cta {
-                display: block;
-                margin-top: 0.4rem;
-            }
-
-            .header__cta.btn {
-                display: block;
-                text-align: center;
-                width: 100%;
-                padding: 0.75rem 1rem;
-                font-size: 0.9rem;
-                color: var(--on-primary);
-                background: var(--primary);
-                border-color: var(--primary);
-                border-radius: 6px;
-            }
-
-            .header__cta.btn:hover {
-                background: #1a1a1a;
-                color: var(--on-primary);
-            }
-
-            .header-cta-desktop {
-                display: none;
-            }
-
-            .burger {
-                display: flex;
-            }
-        }
-
-        /* ===================== Hero ===================== */
-        .hero {
-            position: relative;
-            overflow: hidden;
-            background: var(--bg-page);
-            padding: clamp(4.5rem, 10vw, 7rem) 0 clamp(5rem, 11vw, 8rem);
-        }
-
-        .hero::after {
-            content: "";
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            background-image: radial-gradient(rgba(10, 10, 10, .07) 1px, transparent 1px);
-            background-size: 30px 30px;
-            mask-image: radial-gradient(600px 420px at 82% 12%, #000, transparent);
-            -webkit-mask-image: radial-gradient(600px 420px at 82% 12%, #000, transparent);
-        }
-
-        .hero__inner {
-            position: relative;
-            z-index: 1;
-        }
-
-        .hero h1,
-        .hero__actions,
-        .hero__trust {
-            max-width: 900px;
-        }
-
-        .hero h1 {
-            margin-bottom: 1.25rem;
-        }
-
-        .hero h1 em {
-            font-family: var(--font-script);
-            font-style: normal;
-            font-weight: 700;
-            font-size: 1.25em;
-            color: var(--text-main);
-            letter-spacing: 0;
-            padding: 0 0.25em;
-        }
-
-        .hero p {
-            font-size: 1.08rem;
-            color: var(--text-dim);
-            max-width: 58ch;
-            margin-bottom: 2rem;
-        }
-
-        .hero__actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.65rem;
-            margin-bottom: 2rem;
-        }
-
-        .hero__trust {
-            position: relative;
-            display: flex;
-            width: 100%;
-            max-width: none;
-            overflow: hidden;
-            padding: 0.85rem 0;
-            border-top: 1px solid var(--border-color);
-            border-bottom: 1px solid var(--border-color);
-
-            -webkit-mask: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%) 0 0 / 100% 100% no-repeat;
-            mask: linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%) 0 0 / 100% 100% no-repeat;
-        }
-
-        .hero__trust-group {
-            display: flex;
-            width: max-content;
-            flex-shrink: 0;
-            animation: hero-trust-scroll 28s linear infinite;
-        }
-
-        @keyframes hero-trust-scroll {
-            from {
-                transform: translateX(0);
-            }
-
-            to {
-                transform: translateX(-50%);
-            }
-        }
-
-        .hero__trust:hover .hero__trust-group,
-        .hero__trust:focus-within .hero__trust-group {
-            animation-play-state: paused;
-        }
-
-        .hero__trust-copy {
-            display: flex;
-            align-items: center;
-            flex-shrink: 0;
-            gap: 2.25rem;
-            padding-right: 2.25rem;
-        }
-
-        .hero__trust span {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            white-space: nowrap;
-            font-family: var(--font-sans);
-            font-size: 0.88rem;
-            font-weight: 500;
-            color: var(--text-main);
-            letter-spacing: 0;
-        }
-
-        .hero__trust span::before {
-            width: 5px;
-            height: 5px;
-            border-radius: 999px;
-            background: var(--primary);
-            flex-shrink: 0;
-        }
-
-        @media (max-width: 640px) {
-            .hero__trust {
-                padding: 0.75rem 0;
-                -webkit-mask-image: linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%);
-                mask-image: linear-gradient(to right, transparent 0, #000 10%, #000 90%, transparent 100%);
-            }
-
-            .hero__trust-copy {
-                gap: 1.75rem;
-                padding-right: 1.75rem;
-            }
-
-            .hero__trust span {
-                font-size: 0.82rem;
-            }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .hero__trust {
-                -webkit-mask-image: none;
-                mask-image: none;
-            }
-
-            .hero__trust-group {
-                animation: none;
-                width: 100%;
-            }
-
-            .hero__trust-copy {
-                flex-wrap: wrap;
-                justify-content: flex-start;
-                gap: 0.5rem 1.25rem;
-                padding-right: 0;
-            }
-
-            .hero__trust-copy[aria-hidden="true"] {
-                display: none;
-            }
-
-            .hero__trust span {
-                white-space: normal;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .hero {
-                padding: 3.5rem 0 4rem;
-            }
-
-            .hero__actions .btn {
-                width: 100%;
-            }
-        }
-
-        /* ===================== Problema ===================== */
-        .problem-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            margin-top: 0.5rem;
-        }
-
-        .problem-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            padding: 1.5rem 1.35rem;
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .04);
-            transition: border-color 0.15s var(--hover-ease);
-        }
-
-        .problem-card:hover {
-            border-color: var(--primary);
-        }
-
-        .problem-card h3 {
-            font-size: 1.05rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .problem-card p {
-            color: var(--text-dim);
-            font-size: 0.94rem;
-        }
-
-        .problem-close {
-            margin-top: 2rem;
-            padding: 1.5rem 1.75rem;
-            background: var(--surface-container-high);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            font-size: 1rem;
-        }
-
-        .problem-close strong {
-            color: var(--on-surface);
-            border-bottom: 2px solid var(--primary);
-            padding-bottom: 1px;
-        }
-
-        @media (max-width: 1000px) {
-            .problem-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== Como funciona ===================== */
-        .steps {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            counter-reset: step;
-        }
-
-        .step {
-            position: relative;
-            padding: 1.5rem 1.35rem;
-            background: var(--bg-page);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-        }
-
-        .step::before {
-            counter-increment: step;
-            content: counter(step, decimal-leading-zero);
-            display: grid;
-            place-items: center;
-            width: 2.4rem;
-            height: 2.4rem;
-            border-radius: var(--card-radius);
-            background: var(--primary);
-            color: var(--on-primary);
-            font-family: var(--font-mono);
-            font-weight: 700;
-            font-size: 0.85rem;
-            margin-bottom: 1rem;
-        }
-
-        .step h3 {
-            font-size: 1rem;
-            margin-bottom: 0.4rem;
-        }
-
-        .step p {
-            color: var(--text-dim);
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 2048px) {
-            .steps {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (max-width: 1024px) {
-            .steps {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== Preços ===================== */
-        .pricing {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 3rem;
-            align-items: stretch;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .price-card {
-            display: flex;
-            flex-direction: column;
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            padding: 1.75rem 1.5rem;
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .04);
-            transition: transform 0.18s var(--hover-ease), box-shadow 0.18s var(--hover-ease), border-color 0.18s var(--hover-ease);
-        }
-
-        .price-card:hover {
-            border-color: var(--primary);
-            box-shadow: 0 1px 0 #ffffff inset, 0 2px 4px rgba(10, 10, 10, .07), 0 8px 20px rgba(10, 10, 10, .06);
-        }
-
-        .price-card--featured {
-            background: var(--primary);
-            color: var(--on-primary);
-            border-color: transparent;
-            position: relative;
-            box-shadow: 0 1px 0 rgba(255, 255, 255, .15) inset, 0 20px 40px rgba(10, 10, 10, .18);
-        }
-
-        .price-card--featured:hover {
-            border-color: transparent;
-        }
-
-        .price-card__tag {
-            font-family: var(--font-mono);
-            font-size: var(--fs-0);
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: var(--text-dim);
-            margin-bottom: 0.4rem;
-        }
-
-        .price-card--featured .price-card__tag {
-            color: rgba(255, 255, 255, .65);
-        }
-
-        .price-card h3 {
-            font-size: 1.25rem;
-            margin-bottom: 0.35rem;
-        }
-
-        .price-card--featured h3 {
-            color: var(--on-primary)
-        }
-
-        .price-card__desc {
-            color: var(--text-dim);
-            font-size: 0.9rem;
-            margin-bottom: 1.25rem;
-            min-height: 2.75rem;
-        }
-
-        .price-card--featured .price-card__desc {
-            color: rgba(255, 255, 255, .72);
-        }
-
-        .price-card__amount {
-            font-size: 2.3rem;
-            font-weight: 700;
-            letter-spacing: -0.025em;
-            color: var(--text-main);
-            line-height: 1;
-            margin-bottom: 0.35rem;
-        }
-
-        .price-card__amount small {
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: var(--text-dim);
-            font-family: var(--font-mono);
-        }
-
-        .price-card--featured .price-card__amount {
-            color: var(--on-primary);
-        }
-
-        .price-card--featured .price-card__amount small {
-            color: rgba(255, 255, 255, .65);
-        }
-
-        .price-card__meta {
-            font-family: var(--font-mono);
-            font-size: 0.74rem;
-            letter-spacing: 0.04em;
-            color: var(--text-dim);
-            margin: 0 0 1.5rem;
-            text-transform: uppercase;
-        }
-
-        .price-card--featured .price-card__meta {
-            color: rgba(255, 255, 255, .6);
-        }
-
-        .price-card__features {
-            display: grid;
-            gap: 0.6rem;
-            margin-bottom: 1.75rem;
-        }
-
-        .price-card__features li {
-            position: relative;
-            font-size: 0.9rem;
-            color: var(--text-main);
-        }
-
-        .price-card__features li::before {
-            position: absolute;
-            left: 0;
-            top: 0;
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .price-card--featured .price-card__features li {
-            color: rgba(255, 255, 255, .88);
-        }
-
-        .price-card--featured .price-card__features li::before {
-            color: var(--on-primary);
-        }
-
-        .price-card .btn {
-            margin-top: auto;
-        }
-
-        .badge {
-            position: absolute;
-            top: -11px;
-            left: 1.5rem;
-            background: var(--primary);
-            color: var(--on-primary);
-            font-family: var(--font-mono);
-            font-size: 0.7rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 0.4rem 0.75rem;
-            border-radius: 999px;
-            border: 1px solid var(--primary);
-        }
-
-        .price-card--featured .badge {
-            background: var(--on-primary);
-            color: var(--primary);
-            box-shadow: 0 2px 8px rgba(10, 10, 10, 0.10);
-        }
-
-        .price-note {
-            margin-top: 1.5rem;
-            font-size: 0.8rem;
-            color: var(--text-dim);
-            text-align: center;
-            font-family: var(--font-mono);
-            letter-spacing: 0.01em;
-            max-width: 720px;
-            margin-left: auto;
-            margin-right: auto;
-            line-height: 1.65;
-        }
-
-        .price-note strong {
-            color: var(--on-surface);
-            font-weight: 600;
-        }
-
-        @media (max-width: 1000px) {
-            .pricing {
-                grid-template-columns: 1fr;
-                max-width: 480px;
-            }
-        }
-
-        /* ===================== Disciplinas ===================== */
-        .subjects {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1rem;
-        }
-
-        .subject {
-            background: var(--bg-page);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            padding: 1.75rem 1.5rem;
-            transition: border-color 0.15s var(--hover-ease);
-        }
-
-        .subject:hover {
-            border-color: var(--primary);
-        }
-
-        .subject__icon {
-            width: 2.6rem;
-            height: 2.6rem;
-            border-radius: var(--card-radius);
-            display: grid;
-            place-items: center;
-            background: var(--surface-container-high);
-            color: var(--on-surface);
-            font-family: var(--font-mono);
-            font-size: 1.15rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
-        }
-
-        .subject h3 {
-            margin-bottom: 1rem;
-            font-size: 1.25rem;
-        }
-
-        .subject>ul {
-            display: flex;
-            flex-direction: column;
-            gap: 1.15rem;
-            margin: 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .subject>ul>li {
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--on-surface);
-        }
-
-        .subject ul ul {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 0.4rem 1.1rem;
-            margin: 0.55rem 0 0;
-            padding: 0;
-            list-style: none;
-        }
-
-        .subject ul ul li {
-            position: relative;
-            padding-left: 1.1rem;
-            font-size: 0.875rem;
-            font-weight: 400;
-            line-height: 1.45;
-            color: var(--text-dim);
-        }
-
-        .subject ul ul li::before {
-            content: "";
-            position: absolute;
-            left: 0;
-            top: 0.6em;
-            width: 6px;
-            height: 6px;
-            border-radius: 999px;
-            background: var(--primary);
-        }
-
-        @media (max-width: 900px) {
-            .subjects {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .subject ul ul {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* ===================== Professor ===================== */
-        .teacher {
-            display: grid;
-            gap: 2.25rem;
-        }
-
-        .teacher__bio p {
-            color: var(--text-dim);
-            margin-bottom: 0.9rem;
-        }
-
-        .teacher__bio strong {
-            color: var(--on-surface);
-        }
-
-        .teacher__more {
-            margin-top: 1.25rem;
-        }
-
-        /* ===================== Distinções (bento-grid) ===================== */
-        .bento-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            margin: 1rem 0;
-        }
-
-        .bento-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: var(--card-padding);
-            border-radius: var(--card-radius);
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .05);
-            transition: transform 0.18s var(--hover-ease), box-shadow 0.18s var(--hover-ease), border-color 0.18s var(--hover-ease);
-        }
-
-        .bento-card:hover {
-            border-color: var(--primary);
-            box-shadow: 0 1px 0 #ffffff inset, 0 2px 4px rgba(10, 10, 10, .07), 0 8px 20px rgba(10, 10, 10, .06);
-        }
-
-        .bento-card i {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            width: var(--icon-size);
-            height: var(--icon-size);
-            font-size: var(--icon-font-size);
-            color: var(--on-surface);
-            background: var(--surface-container-high);
-            border-radius: var(--card-radius);
-            font-style: normal;
-            font-family: var(--font-mono);
-            font-weight: 700;
-            line-height: 1;
-            transition: background 0.15s var(--hover-ease), color 0.15s var(--hover-ease);
-        }
-
-        .bento-card:hover i {
-            background: var(--surface-container-highest);
-        }
-
-        .bento-sm {
-            grid-column: span 1;
-        }
-
-        .bento-md-w {
-            grid-column: span 2;
-        }
-
-        .bento-lg {
-            grid-column: span 4;
-        }
-
-        .bento-card .card-label {
-            font-family: var(--font-mono);
-            font-size: var(--fs-0);
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--text-dim);
-        }
-
-        .bento-card .card-value {
-            font-size: var(--fs-1);
-            font-weight: 600;
-            color: var(--text-main);
-            line-height: 1.4;
-            padding: 0.35rem 0 0;
-        }
-
-        .bento-card .card-sub {
-            font-size: 0.85rem;
-            color: var(--text-dim);
-            margin: 0.25rem 0 0;
-        }
-
-        .bento-card:has(.card-value[data-medal="ouro"]) i {
-            color: #8a6508;
-            background: #f7ecc4;
-        }
-
-        .bento-card:has(.card-value[data-medal="prata"]) i {
-            color: #55606e;
-            background: #e6e9ee;
-        }
-
-        .bento-card:has(.card-value[data-medal="bronze"]) i {
-            color: #7a3a05;
-            background: #f8e4cf;
-        }
-
-        .bento-card:has(.card-value[data-medal="mencao"]) i {
-            color: #5a5a5a;
-            background: #ebebeb;
-        }
-
-        .bento-card:has(.card-value[data-medal="ouro"]):hover i {
-            background: #f2e2a8;
-        }
-
-        .bento-card:has(.card-value[data-medal="prata"]):hover i {
-            background: #d8dde5;
-        }
-
-        .bento-card:has(.card-value[data-medal="bronze"]):hover i {
-            background: #f2d5b5;
-        }
-
-        @media (max-width: 1024px) {
-            .bento-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .bento-lg,
-            .bento-md-w {
-                grid-column: span 2;
-            }
-        }
-
-        @media (max-width: 560px) {
-            .bento-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .bento-lg,
-            .bento-md-w,
-            .bento-sm {
-                grid-column: span 1;
-            }
-        }
-
-        /* ===================== FAQ ===================== */
-        .faq {
-            max-width: 780px;
-            margin: 0 auto;
-            display: grid;
-            gap: 0.6rem;
-        }
-
-        .faq details {
-            background: var(--bg-page);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            padding: 0 1.25rem;
-            transition: border-color 0.15s var(--hover-ease);
-        }
-
-        .faq details[open] {
-            border-color: var(--primary);
-        }
-
-        .faq summary {
-            list-style: none;
-            cursor: pointer;
-            padding: 1.1rem 2.2rem 1.1rem 0;
-            position: relative;
-            font-weight: 600;
-            font-size: 0.98rem;
-            color: var(--text-main);
-        }
-
-        .faq summary::-webkit-details-marker {
-            display: none;
-        }
-
-        .faq summary::after {
-            content: "+";
-            position: absolute;
-            right: 0;
-            top: 50%;
-            transform: translateY(-50%);
-            font-family: var(--font-mono);
-            font-size: 1.15rem;
-            color: var(--text-dim);
-            transition: transform 0.2s var(--hover-ease);
-        }
-
-        .faq details[open] summary::after {
-            content: "−";
-        }
-
-        .faq details p {
-            padding: 0 0 1.15rem;
-            color: var(--text-dim);
-            font-size: 0.92rem;
-        }
-
-        /* ===================== Contato ===================== */
-        .contact {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2.5rem;
-            align-items: start;
-        }
-
-        .contact__info p {
-            color: var(--text-dim);
-            margin-bottom: 1.5rem;
-        }
-
-        .contact__wa {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 1.1rem 1.25rem;
-            border-radius: var(--card-radius);
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            margin-bottom: 1.25rem;
-            transition: border-color 0.15s var(--hover-ease);
-        }
-
-        .contact__wa:hover {
-            border-color: var(--primary);
-        }
-
-        .contact__wa-icon {
-            width: 2.4rem;
-            height: 2.4rem;
-            border-radius: var(--card-radius);
-            background: var(--whats);
-            color: var(--on-whats);
-            display: grid;
-            place-items: center;
-            font-size: 1.1rem;
-            flex-shrink: 0;
-        }
-
-        .contact__wa strong {
-            display: block;
-            font-size: 0.94rem;
-            color: var(--on-surface);
-            margin-bottom: 0.1rem;
-        }
-
-        .contact__wa span {
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            color: var(--text-dim);
-        }
-
-        .form-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: var(--card-radius);
-            padding: 1.75rem 1.5rem;
-            box-shadow: 0 1px 0 #ffffff inset, 0 1px 2px rgba(10, 10, 10, .04);
-        }
-
-        .form-card h3 {
-            font-size: 1.15rem;
-            margin-bottom: 0.35rem;
-        }
-
-        .form-card>p {
-            font-size: 0.88rem;
-            color: var(--text-dim);
-            margin-bottom: 1.35rem;
-        }
-
-        .field {
-            margin-bottom: 0.9rem;
-        }
-
-        .field label {
-            display: block;
-            font-family: var(--font-mono);
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            color: var(--text-dim);
-            margin-bottom: 0.4rem;
-        }
-
-        .field input,
-        .field select {
-            width: 100%;
-            padding: 0.7rem 0.85rem;
-            border-radius: 6px;
-            border: 1px solid var(--border-color);
-            background: var(--bg-page);
-            color: var(--text-main);
-            font-family: var(--font-sans);
-            font-size: 0.92rem;
-            transition: border-color 0.15s var(--hover-ease), box-shadow 0.15s var(--hover-ease);
-        }
-
-        .field input:focus,
-        .field select:focus {
-            outline: none;
-            border-color: var(--primary);
-            box-shadow: 0 0 0 3px rgba(10, 10, 10, .08);
-        }
-
-        .form-note {
-            font-size: 0.75rem;
-            color: var(--text-dim);
-            margin-top: 0.85rem;
-            text-align: center;
-        }
-
-        .form-success {
-            display: none;
-            margin-top: 0.9rem;
-            padding: 0.75rem 0.9rem;
-            border-radius: 6px;
-            background: var(--surface-container-high);
-            border: 1px solid var(--border-color);
-            color: var(--text-main);
-            font-size: 0.85rem;
-            font-weight: 500;
-        }
-
-        .form-success.show {
-            display: block;
-        }
-
-        @media (max-width: 860px) {
-            .contact {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-        }
-
-        /* ===================== CTA final ===================== */
-        .final-cta {
-            background: var(--primary);
-            color: var(--on-primary);
-            padding: 5rem 0;
-            text-align: center;
-        }
-
-        .final-cta h2 {
-            color: var(--on-primary);
-            margin-bottom: 0.75rem;
-        }
-
-        .final-cta p {
-            color: rgba(255, 255, 255, .7);
-            max-width: 560px;
-            margin: 0 auto 2rem;
-        }
-
-        /* ===================== Footer ===================== */
-        .footer {
-            padding: 2.25rem 1.5rem 2rem;
-            color: var(--text-dim);
-            background: var(--bg-page);
-            border-top: 1px solid var(--border-color);
-        }
-
-        .footer__inner {
-            max-width: var(--content-max);
-            margin: 0 auto;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            align-items: center;
-            gap: 1rem;
-            font-size: 0.85rem;
-        }
-
-        .footer strong {
-            color: var(--on-surface);
-            font-family: var(--font-mono);
-            letter-spacing: 0.06em;
-        }
-
-        .footer a {
-            color: var(--text-main);
-            border-bottom: 1px solid transparent;
-            transition: border-color .15s;
-        }
-
-        .footer a:hover {
-            border-color: var(--primary);
-        }
-
-        /* ===================== WhatsApp flutuante ===================== */
-        .wa-float {
-            position: fixed;
-            right: 1.25rem;
-            bottom: 1.25rem;
-            z-index: 90;
-            width: 3.5rem;
-            height: 3.5rem;
-            border-radius: 999px;
-            background: var(--whats);
-            color: var(--on-whats);
-            display: grid;
-            place-items: center;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, .4), 0 1px 0 rgba(255, 255, 255, .2) inset;
-            transition: transform 0.2s var(--hover-ease), box-shadow 0.2s var(--hover-ease);
-        }
-
-        .wa-float:hover {
-            transform: translateY(-2px) scale(1.04);
-            box-shadow: 0 12px 28px rgba(37, 211, 102, .5), 0 1px 0 rgba(255, 255, 255, .2) inset;
-        }
-
-        .wa-float svg {
-            width: 26px;
-            height: 26px;
-            fill: #fff;
-        }
-
-        /* ===================== Acessibilidade ===================== */
-        :focus-visible {
-            outline: 2px solid var(--primary);
-            outline-offset: 2px;
-            border-radius: 4px;
-        }
-
-        .sr-only {
-            position: absolute;
-            width: 1px;
-            height: 1px;
-            padding: 0;
-            margin: -1px;
-            overflow: hidden;
-            clip: rect(0, 0, 0, 0);
-            white-space: nowrap;
-            border: 0;
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-
-            *,
-            *::before,
-            *::after {
-                transition: none !important;
-                animation: none !important;
-                scroll-behavior: auto !important;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-    <!-- ============================ HEADER ============================ -->
-    <header class="header">
-        <div class="header__inner">
-            <a class="logo" href="#inicio" aria-label="Lúmion — início">
-                <span class="logo__mark" aria-hidden="true">L</span> LÚMION
-            </a>
-
-            <nav class="nav" id="nav" aria-label="Navegação principal">
-                <a href="#como-funciona">Método</a>
-                <a href="#modalidades">Modalidades</a>
-                <a href="#professor">Professor</a>
-                <a href="#faq">FAQ</a>
-                <a href="#disciplinas">Conteúdos</a>
-                <a href="#contato">Contato</a>
-                <a class="btn btn--gold header__cta" href="#"
-                    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                    target="_blank" rel="noopener">Falar no WhatsApp</a>
-            </nav>
-
-            <a class="btn btn--gold header-cta-desktop" href="#"
-                data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                target="_blank" rel="noopener">Falar no WhatsApp</a>
-
-            <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-    </header>
-
-    <!-- ============================ HERO ============================ -->
-    <section class="hero" id="inicio">
-        <div class="container hero__inner">
-            <span class="eyebrow">Aulas on-line · Ensino Médio e Fundamental</span>
-            <h1>Matemática e Física podem ser <em>mais simples</em> do que parecem.</h1>
-            <p>
-                Aulas particulares on-line para estudantes do Ensino Médio. Entenda os conteúdos,
-                supere suas dificuldades e desenvolva confiança para resolver problemas — com
-                acompanhamento individual e exercícios direcionados ao que você realmente precisa aprender.
-            </p>
-            <div class="hero__actions">
-                <a class="btn btn--gold" href="#"
-                    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                    target="_blank" rel="noopener">
-                    Quero saber mais sobre as aulas
-                </a>
-                <a class="btn btn--outline" href="#modalidades">Ver modalidades e preços</a>
-            </div>
-        </div>
-        </div>
-    </section>
-
-    <!-- ============================ PROBLEMA ============================ -->
-    <section class="section" id="problema">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Você se identifica?</span>
-                <h2>Você sente que está ficando para trás em Matemática ou Física?</h2>
-                <p class="lead">Muitos estudantes acompanham a explicação em
-                    aula, mas travam na hora de resolver os
-                    exercícios sozinhos. Isso não é falta de capacidade — é falta de um diagnóstico e de um plano.</p>
-            </div>
-
-            <div class="problem-grid">
-                <article class="problem-card">
-                    <h3>Entende a aula, mas não resolve</h3>
-                    <p>Você acompanha a explicação, mas na hora da aplicação
-                        (prova ou exercício), não sabe por onde começar.</p>
-                </article>
-                <article class="problem-card">
-                    <h3>Lacunas de conteúdos anteriores</h3>
-                    <p>Dificuldades de anos passados continuam atrapalhando o aprendizado do conteúdo atual.</p>
-                </article>
-                <article class="problem-card">
-                    <h3>Quer ir além do básico</h3>
-                    <p>Você deseja aprofundar e enfrentar questões
-                        mais desafiadoras, como as de concursos militares e
-                        olimpíadas.</p>
-                </article>
-            </div>
-
-            <div class="problem-close">
-                Seja qual for sua situação, estudar não precisa ser uma sequência de tentativas frustradas.
-                No <strong>Lúmion</strong>, o acompanhamento começa entendendo o que você precisa aprender.
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ COMO FUNCIONA ============================ -->
-    <section class="section section--alt" id="como-funciona">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Método</span>
-                <h2>Como funciona o acompanhamento</h2>
-                <p class="lead">Um processo em quatro etapas, pensado para identificar a dificuldade real e trabalhar
-                    exatamente nela.</p>
-            </div>
-
-            <div class="steps">
-                <article class="step">
-                    <h3>Identificação das dificuldades</h3>
-                    <p>Entendemos seu nível de conhecimento e identificamos os conteúdos que precisam de atenção.</p>
-                </article>
-                <article class="step">
-                    <h3>Explicação personalizada</h3>
-                    <p>Trabalhamos os assuntos de acordo com suas necessidades, com explicações e exemplos claros.</p>
-                </article>
-                <article class="step">
-                    <h3>Exercícios direcionados</h3>
-                    <p>Você pratica com questões selecionadas para desenvolver compreensão e autonomia.</p>
-                </article>
-                <article class="step">
-                    <h3>Acompanhamento da evolução</h3>
-                    <p>Revisamos os conteúdos, observamos suas dificuldades e ajustamos o planejamento conforme o
-                        progresso.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ MODALIDADES E PREÇOS ============================ -->
-    <section class="section" id="modalidades">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Modalidades e investimento</span>
-                <h2>Escolha o formato ideal para você</h2>
-                <p class="lead">Dois planos individuais, com a mesma qualidade de acompanhamento. A diferença está na
-                    frequência dos encontros.</p>
-            </div>
-
-            <div class="pricing">
-                <!-- ESSENCIAL -->
-                <article class="price-card">
-                    <span class="price-card__tag">Essencial</span>
-                    <h3>Acompanhamento semanal</h3>
-                    <p class="price-card__desc">Ideal para manter o ritmo, esclarecer dúvidas e acompanhar o conteúdo
-                        escolar ao longo do mês.</p>
-                    <div class="price-card__amount">R$ 50 <small>/mês</small></div>
-                    <p class="price-card__meta">4 aulas · 60 min · 1× por semana</p>
-                    <ul class="price-card__features">
-                        <li>Avaliação inicial das dificuldades</li>
-                        <li>Planejamento personalizado</li>
-                        <li>Aulas de Matemática e/ou Física</li>
-                        <li>Exercícios direcionados</li>
-                        <li>Resolução comentada</li>
-                        <li>Acompanhamento da evolução</li>
-                    </ul>
-                    <a class="btn btn--outline btn--block" href="#"
-                        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre o plano Essencial (4 aulas individuais por mês)."
-                        target="_blank" rel="noopener">Quero este plano</a>
-                </article>
-
-                <!-- INTENSIVO -->
-                <article class="price-card price-card--featured">
-                    <span class="badge">Mais procurado</span>
-                    <span class="price-card__tag">Intensivo</span>
-                    <h3>Acompanhamento intensivo</h3>
-                    <p class="price-card__desc">Para quem precisa recuperar conteúdos, reforçar a aprendizagem ou se
-                        preparar para avaliações.</p>
-                    <div class="price-card__amount">R$ 80 <small>/mês</small></div>
-                    <p class="price-card__meta">8 aulas · 60 min · 2× por semana</p>
-                    <ul class="price-card__features">
-                        <li>Todos os benefícios do Essencial</li>
-                        <li>Maior frequência de acompanhamento</li>
-                        <li>Revisão de conteúdos anteriores</li>
-                        <li>Planejamento por objetivos</li>
-                        <li>Preparação para avaliações</li>
-                        <li>Acompanhamento mais próximo</li>
-                    </ul>
-                    <a class="btn btn--gold btn--block" href="#"
-                        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre o plano Intensivo (8 aulas individuais por mês)."
-                        target="_blank" rel="noopener">Quero este plano</a>
-                </article>
-            </div>
-
-            <p class="price-note">
-                <strong>Como funciona a mensalidade:</strong> valor fixo por mês, com calendário de aulas informado
-                antecipadamente. Pagamento via Pix até o dia 5. Reposições mediante aviso com 24h de antecedência;
-                faltas sem aviso são consideradas aulas realizadas. Feriados previstos no calendário. Cancelamento
-                com aviso prévio de 30 dias.
-            </p>
-        </div>
-    </section>
-
-    <!-- ============================ PROFESSOR ============================ -->
-    <section class="section" id="professor">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Quem ensina</span>
-                <h2>Conheça seu professor</h2>
-            </div>
-
-            <div class="teacher">
-                <div class="teacher__bio">
-                    <p>
-                        Sou <strong>Kaylon Souza Gomes</strong>, professor particular e idealizador do
-                        <strong>Lúmion</strong>, com atuação voltada ao ensino de Matemática e Física para estudantes
-                        do Ensino Médio.
-                    </p>
-                    <p>
-                        Minha proposta é tornar o aprendizado mais claro, identificar as dificuldades que impedem o
-                        avanço do estudante e trabalhar cada conteúdo com explicações e exercícios direcionados.
-                    </p>
-                    <div class="teacher__more">
-                        <a class="btn btn--outline" href="https://kaaylooon.github.io" target="_blank" rel="noopener">
-                            Saiba mais sobre mim
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ DISTINÇÕES ============================ -->
-    <section class="section section--alt" id="distincoes">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Provas concretas</span>
-                <h2>Distinções em olimpíadas de conhecimento</h2>
-                <p class="lead">Resultados em olimpíadas nacionais e internacionais de exatas e ciências da natureza — a
-                    mesma base de raciocínio que trabalhamos em aula.</p>
-            </div>
-
-            <div class="bento-grid">
-                <article class="bento-card bento-md-w">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">OBMEP · 2025</div>
-                        <div class="card-value" data-medal="bronze">Bronze</div>
-                        <p class="card-sub">Matemática · Olimpíada Brasileira</p>
-                    </div>
-                </article>
-
-                <article class="bento-card bento-md-w">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">OBF · 2025</div>
-                        <div class="card-value" data-medal="mencao">Menção Honrosa</div>
-                        <p class="card-sub">Física · Olimpíada Brasileira</p>
-                    </div>
-                </article>
-
-                <article class="bento-card bento-sm">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">OBA · 2025</div>
-                        <div class="card-value" data-medal="prata">Prata</div>
-                        <p class="card-sub">Astronomia e Astronáutica</p>
-                    </div>
-                </article>
-
-                <article class="bento-card bento-sm">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">O2 · 2024</div>
-                        <div class="card-value" data-medal="ouro">Ouro</div>
-                        <p class="card-sub">Olimpíada do Oceano</p>
-                    </div>
-                </article>
-
-                <article class="bento-card bento-sm">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">OBLI · 2024</div>
-                        <div class="card-value" data-medal="ouro">Ouro</div>
-                        <p class="card-sub">Língua Inglesa</p>
-                    </div>
-                </article>
-
-                <article class="bento-card bento-sm">
-                    <i aria-hidden="true">★</i>
-                    <div>
-                        <div class="card-label">OLITEF · 2024</div>
-                        <div class="card-value" data-medal="ouro">Ouro</div>
-                        <p class="card-sub">Educação Financeira</p>
-                    </div>
-                </article>
-            </div>
-
-            <p class="card-sub" style="margin-top: 1.25rem;">
-                Também medalhista em <strong>OBG</strong> (Geografia, 2024) e <strong>OLITEF</strong> (2025).
-                Participação em múltiplas fases regionais e nacionais.
-            </p>
-        </div>
-    </section>
-
-    <!-- ============================ FAQ ============================ -->
-    <section class="section" id="faq">
-        <div class="container">
-            <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
-                <span class="eyebrow">Dúvidas</span>
-                <h2>Perguntas frequentes</h2>
-            </div>
-
-            <div class="faq">
-
-                <details>
-                    <summary>As aulas são presenciais?</summary>
-                    <p>Não. O atendimento é 100% on-line, com aulas ao vivo pelo <strong>Google Meet</strong>.
-                        Além dos encontros, dúvidas pontuais e a resolução de exercícios podem ser feitas por
-                        mensagem, no chat, ao longo da semana — o que dá flexibilidade para o aluno não ficar
-                        travado entre uma aula e outra. Tudo o que você precisa é de um computador (ou celular)
-                        com internet e um caderno para as anotações.</p>
-                </details>
-
-                <details>
-                    <summary>Posso escolher o dia e o horário das aulas?</summary>
-                    <p>Sim. O plano <strong>Essencial</strong> tem 1 aula por semana e o dia é combinado conforme
-                        a disponibilidade sua e a minha. O plano <strong>Intensivo</strong> tem 2 aulas por semana,
-                        também em horários combinados. A ideia é que a rotina de estudos caiba na sua agenda,
-                        não o contrário.</p>
-                </details>
-
-                <details>
-                    <summary>Quais objetivos as aulas atendem?</summary>
-                    <p>O trabalho é adaptado ao objetivo de cada aluno. Pode ser <strong>reforço dos conteúdos
-                            escolares</strong>, <strong>preparação para avaliações específicas</strong> (como
-                        vestibulares e concursos), <strong>aprofundamento em Matemática e Física</strong>,
-                        ou <strong>preparação para olimpíadas do conhecimento</strong> (como OBMEP e OBF).
-                        O ponto de partida é sempre um diagnóstico das dificuldades, para identificar o que
-                        precisa ser trabalhado.</p>
-                </details>
-
-                <details>
-                    <summary>Preciso contratar Matemática e Física juntas?</summary>
-                    <p>Não. Você pode buscar acompanhamento em apenas uma das disciplinas ou nas duas, conforme sua
-                        necessidade. Os planos Essencial e Intensivo contemplam as duas.</p>
-                </details>
-
-                <details>
-                    <summary>As aulas podem ser em inglês?</summary>
-                    <p>Sim. Além do português, ofereço aulas em inglês — útil para estudantes bilíngues, famílias
-                        expatriadas ou quem quer treinar o vocabulário técnico da área.</p>
-                </details>
-
-                <details>
-                    <summary>Vocês preparam para olimpíadas?</summary>
-                    <p>Sim. Pela minha própria trajetória em OBMEP, OBF, OBA e outras competições, tenho familiaridade
-                        com o tipo de raciocínio e de questões dessas provas, e posso incluir essa preparação no plano
-                        de estudos.</p>
-                </details>
-
-                <details>
-                    <summary>Como funciona a cobrança?</summary>
-                    <p>A mensalidade é um valor fixo por mês, com calendário de aulas informado antecipadamente. O
-                        pagamento é via Pix até o dia 5 de cada mês. O calendário de aulas (incluindo feriados) é
-                        enviado antes do início de cada ciclo, para você se organizar.</p>
-                </details>
-
-                <details>
-                    <summary>E se eu precisar faltar?</summary>
-                    <p>Faltas avisadas com pelo menos 24 horas de antecedência podem ser repostas no mesmo mês. Faltas
-                        sem aviso são consideradas aulas realizadas, sem reposição.</p>
-                </details>
-
-                <details>
-                    <summary>E se o professor faltar?</summary>
-                    <p>A aula é sempre reposta em data combinada ou descontada na mensalidade seguinte, à sua escolha.
-                    </p>
-                </details>
-
-                <details>
-                    <summary>Como funcionam os feriados?</summary>
-                    <p>Os feriados já estão previstos no calendário entregue no início do ciclo. Quando a aula cai em
-                        feriado, ela é automaticamente transferida — sem prejuízo para o aluno.</p>
-                </details>
-
-                <details>
-                    <summary>Como faço para cancelar?</summary>
-                    <p>Basta avisar com 30 dias de antecedência. Não há multa — o aviso prévio permite que eu ajuste a
-                        agenda e finalize o ciclo com o aluno.</p>
-                </details>
-
-                <details>
-                    <summary>Como faço para contratar?</summary>
-                    <p>Entre em contato pelo WhatsApp ou preencha o formulário abaixo. A partir da conversa, alinhamos
-                        objetivos, horários e o plano mais adequado.</p>
-                </details>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ CONTATO ============================ -->
-    <section class="section" id="contato">
-        <div class="container">
-            <div class="contact">
-                <div class="contact__info">
-                    <span class="eyebrow">Contato</span>
-                    <h2>Vamos melhorar seu desempenho?</h2>
-                    <p>Não precisa continuar acumulando dúvidas. Fale comigo pelo WhatsApp ou preencha o formulário ao
-                        lado — respondo o mais rápido possível para entender sua situação e apresentar o plano mais
-                        adequado.</p>
-
-                    <a class="contact__wa" href="#"
-                        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                        target="_blank" rel="noopener">
-                        <span class="contact__wa-icon" aria-hidden="true">✆</span>
-                        <span>
-                            <strong>Falar pelo WhatsApp</strong>
-                            <span>Resposta rápida · mensagem pronta</span>
-                        </span>
-                    </a>
-
-                    <p style="font-size:.85rem; color:var(--text-dim);">
-                        <strong style="color:var(--on-surface)">Atendimento 100% on-line.</strong>
-                        Se o estudante for menor de idade, o contato pode ser feito pelo responsável.
-                        Não coletamos dados além do necessário para o atendimento.
-                    </p>
-                </div>
-
-                <div class="form-card">
-                    <h3>Solicitar informações</h3>
-                    <p>Preencha os campos e sua mensagem será enviada diretamente pelo WhatsApp.</p>
-
-                    <form id="lead-form" novalidate>
-                        <div class="field">
-                            <label for="nome">Nome do estudante ou responsável *</label>
-                            <input type="text" id="nome" name="nome" required autocomplete="name"
-                                placeholder="Como podemos te chamar?">
-                        </div>
-                        <div class="field">
-                            <label for="ano">Ano escolar *</label>
-                            <select id="ano" name="ano" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>9º ano do Ensino Fundamental</option>
-                                <option>8º ano do Ensino Fundamental</option>
-                                <option>7º ano do Ensino Fundamental</option>
-                                <option>1º ano do Ensino Médio</option>
-                                <option>2º ano do Ensino Médio</option>
-                                <option>3º ano do Ensino Médio</option>
-                                <option>Pré-vestibular / Olimpíadas</option>
-                                <option>Outro</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="disciplina">Disciplina de interesse *</label>
-                            <select id="disciplina" name="disciplina" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>Matemática</option>
-                                <option>Física</option>
-                                <option>Matemática e Física</option>
-                            </select>
-                        </div>
-                        <div class="field">
-                            <label for="modalidade">Modalidade desejada *</label>
-                            <select id="modalidade" name="modalidade" required>
-                                <option value="" selected disabled>Selecione</option>
-                                <option>Aulas individuais — Essencial (1×/semana)</option>
-                                <option>Aulas individuais — Intensivo (2×/semana)</option>
-                                <option>Ainda não sei / quero orientação</option>
-                            </select>
-                        </div>
-
-                        <button type="submit" class="btn btn--whats btn--block">Enviar pelo WhatsApp</button>
-                        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem pronta.</p>
-                        <div class="form-success" id="form-success" role="status">
-                            Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde
-                            flutuante.
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ DISCIPLINAS (movida) ============================ -->
-    <section class="section section--alt" id="disciplinas">
-        <div class="container">
-            <div class="section-head">
-                <span class="eyebrow">Conteúdos</span>
-                <h2>Matemática e Física</h2>
-                <p class="lead">Os conteúdos são trabalhados conforme o ano escolar e as necessidades de cada estudante.
-                </p>
-            </div>
-            <div class="subjects">
-                <article class="subject">
-                    <div class="subject__icon" aria-hidden="true">∑</div>
-                    <h3>Matemática</h3>
-                    <ul>
-                        <li>Fundamentos e álgebra
-                            <ul>
-                                <li>Conjuntos</li>
-                                <li>Médias aritmética, geométrica, harmônica e ponderada</li>
-                                <li>Produtos notáveis</li>
-                            </ul>
-                        </li>
-                        <li>Funções
-                            <ul>
-                                <li>Máximos e mínimos</li>
-                                <li>Paridade</li>
-                                <li>Periodicidade</li>
-                                <li>Função injetora, sobrejetora e bijetora</li>
-                                <li>Logaritmos</li>
-                            </ul>
-                        </li>
-                        <li>Sequências e progressões
-                            <ul>
-                                <li>Recorrências</li>
-                                <li>Progressão aritmética</li>
-                                <li>Progressão geométrica</li>
-                            </ul>
-                        </li>
-                        <li>Matrizes, determinantes e sistemas
-                            <ul>
-                                <li>Matriz transposta</li>
-                                <li>Matriz inversa</li>
-                                <li>Equações matriciais</li>
-                                <li>Determinantes de 2.ª ordem</li>
-                                <li>Determinantes de 3.ª ordem</li>
-                                <li>Teorema de Laplace</li>
-                                <li>Propriedades dos determinantes</li>
-                                <li>Regra de Chió</li>
-                                <li>Sistemas lineares</li>
-                                <li>Regra de Cramer</li>
-                                <li>Escalonamento</li>
-                                <li>Discussão de sistemas lineares</li>
-                            </ul>
-                        </li>
-                        <li>Análise combinatória
-                            <ul>
-                                <li>Permutações simples</li>
-                                <li>Permutações com repetição</li>
-                                <li>Permutações circulares</li>
-                                <li>Arranjos simples</li>
-                                <li>Combinações simples</li>
-                                <li>Agrupamentos com restrições</li>
-                                <li>Binômio de Newton</li>
-                                <li>Termo geral do binômio</li>
-                                <li>Triângulo de Pascal</li>
-                                <li>Relação de Stifel</li>
-                            </ul>
-                        </li>
-                        <li>Probabilidade
-                            <ul>
-                                <li>Espaço amostral e eventos</li>
-                                <li>Probabilidade simples</li>
-                                <li>União de eventos</li>
-                                <li>Interseção de eventos</li>
-                                <li>Eventos complementares</li>
-                                <li>Eventos mutuamente exclusivos</li>
-                                <li>Probabilidade condicional</li>
-                                <li>Eventos independentes</li>
-                                <li>Teorema da probabilidade total</li>
-                                <li>Teorema de Bayes</li>
-                                <li>Distribuição binomial</li>
-                            </ul>
-                        </li>
-                        <li>Trigonometria
-                            <ul>
-                                <li>Comprimento de arco</li>
-                                <li>Seno, cosseno e tangente</li>
-                                <li>Secante, cossecante e cotangente</li>
-                                <li>Arco duplo</li>
-                                <li>Arco triplo</li>
-                                <li>Arco metade</li>
-                                <li>Transformação de soma em produto</li>
-                                <li>Transformação de produto em soma</li>
-                                <li>Funções trigonométricas</li>
-                                <li>Gráficos trigonométricos</li>
-                                <li>Equações trigonométricas</li>
-                                <li>Inequações trigonométricas</li>
-                            </ul>
-                        </li>
-                        <li>Números complexos</li>
-                        <li>Polinômios e equações algébricas
-                            <ul>
-                                <li>Teorema de D’Alembert</li>
-                                <li>Transformações de equações algébricas</li>
-                            </ul>
-                        </li>
-                        <li>Geometria plana
-                            <ul>
-                                <li>Ângulos</li>
-                                <li>Retas paralelas e transversais</li>
-                                <li>Triângulos</li>
-                                <li>Congruência de triângulos</li>
-                                <li>Semelhança de triângulos</li>
-                                <li>Teorema de Tales</li>
-                                <li>Teorema da bissetriz interna</li>
-                                <li>Teorema da bissetriz externa</li>
-                                <li>Relações métricas no triângulo retângulo</li>
-                                <li>Teorema de Pitágoras</li>
-                                <li>Relações métricas em triângulos quaisquer</li>
-                                <li>Cevianas</li>
-                                <li>Pontos notáveis do triângulo</li>
-                                <li>Quadriláteros</li>
-                                <li>Polígonos</li>
-                                <li>Soma dos ângulos internos e externos</li>
-                                <li>Número de diagonais</li>
-                                <li>Polígonos regulares</li>
-                                <li>Circunferência e círculo</li>
-                                <li>Ângulos na circunferência</li>
-                                <li>Potência de um ponto</li>
-                                <li>Quadriláteros inscritíveis</li>
-                                <li>Teorema de Ptolomeu</li>
-                                <li>Relação de Euler no triângulo</li>
-                                <li>Áreas de triângulos</li>
-                                <li>Fórmula de Heron</li>
-                                <li>Áreas de quadriláteros</li>
-                                <li>Áreas de polígonos regulares</li>
-                                <li>Área do círculo, setor e segmento circular</li>
-                                <li>Inscrição e circunscrição de figuras</li>
-                            </ul>
-                        </li>
-                        <li>Geometria espacial
-                            <ul>
-                                <li>Posições relativas de retas e planos</li>
-                                <li>Paralelismo no espaço</li>
-                                <li>Perpendicularidade no espaço</li>
-                                <li>Projeções ortogonais</li>
-                                <li>Ângulos entre retas e planos</li>
-                                <li>Distâncias no espaço</li>
-                                <li>Prismas</li>
-                                <li>Paralelepípedo</li>
-                                <li>Cubo</li>
-                                <li>Pirâmides</li>
-                                <li>Tronco de pirâmide</li>
-                                <li>Cilindros</li>
-                                <li>Cones</li>
-                                <li>Tronco de cone</li>
-                                <li>Esferas</li>
-                                <li>Fusos e cunhas esféricas</li>
-                                <li>Áreas laterais e totais</li>
-                                <li>Volumes</li>
-                                <li>Seções planas</li>
-                                <li>Sólidos inscritos e circunscritos</li>
-                                <li>Poliedros regulares</li>
-                                <li>Relação de Euler para poliedros</li>
-                            </ul>
-                        </li>
-                        <li>Geometria analítica
-                            <ul>
-                                <li>Distância entre dois pontos</li>
-                                <li>Divisão de segmento</li>
-                                <li>Condição de alinhamento</li>
-                                <li>Área de triângulo por determinante</li>
-                                <li>Equação da reta</li>
-                                <li>Coeficiente angular</li>
-                                <li>Retas paralelas e perpendiculares</li>
-                                <li>Ângulo entre retas</li>
-                                <li>Distância de ponto a reta</li>
-                                <li>Bissetrizes dos ângulos entre retas</li>
-                                <li>Equação da circunferência</li>
-                                <li>Posições relativas entre ponto, reta e circunferência</li>
-                                <li>Parábola</li>
-                                <li>Elipse</li>
-                                <li>Hipérbole</li>
-                                <li>Elementos e equações das cônicas</li>
-                                <li>Translação de eixos</li>
-                            </ul>
-                        </li>
-                        <li>Vetores
-                            <ul>
-                                <li>Módulo, direção e sentido</li>
-                                <li>Soma e subtração de vetores</li>
-                                <li>Multiplicação por escalar</li>
-                                <li>Componentes cartesianas</li>
-                                <li>Vetor unitário</li>
-                                <li>Produto escalar</li>
-                                <li>Ângulo entre vetores</li>
-                                <li>Projeção vetorial</li>
-                                <li>Produto vetorial</li>
-                                <li>Produto misto</li>
-                                <li>Áreas e volumes por vetores</li>
-                                <li>Equações vetoriais de retas e planos</li>
-                            </ul>
-                        </li>
-                        <li>Limites e continuidade
-                            <ul>
-                                <li>Limites laterais</li>
-                                <li>Indeterminações</li>
-                                <li>Limites trigonométricos fundamentais</li>
-                                <li>Limites exponenciais fundamentais</li>
-                                <li>Limites no infinito</li>
-                                <li>Limites infinitos</li>
-                                <li>Assíntotas</li>
-                                <li>Continuidade</li>
-                                <li>Teorema do confronto</li>
-                            </ul>
-                        </li>
-                        <li>Derivadas
-                            <ul>
-                                <li>Reta tangente e reta normal</li>
-                                <li>Taxas de variação</li>
-                                <li>Crescimento e decrescimento</li>
-                                <li>Máximos e mínimos</li>
-                                <li>Concavidade</li>
-                                <li>Pontos de inflexão</li>
-                                <li>Esboço de gráficos</li>
-                                <li>Problemas de otimização</li>
-                            </ul>
-                        </li>
-                        <li>Integrais
-                            <ul>
-                                <li>Primitivas</li>
-                                <li>Integrais imediatas</li>
-                                <li>Integral indefinida</li>
-                                <li>Integral definida</li>
-                                <li>Teorema fundamental do cálculo</li>
-                                <li>Propriedades da integral</li>
-                                <li>Substituição simples</li>
-                                <li>Integração por partes</li>
-                                <li>Integrais trigonométricas básicas</li>
-                                <li>Área entre curva e eixo</li>
-                                <li>Área entre curvas</li>
-                                <li>Volume de sólidos de revolução</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </article>
-
-                <article class="subject">
-                    <div class="subject__icon" aria-hidden="true">Φ</div>
-                    <h3>Física</h3>
-                    <ul>
-                        <li>Cinemática
-                            <ul>
-                                <li>Gráficos de posição, velocidade e aceleração</li>
-                                <li>Movimento circular uniforme</li>
-                                <li>Velocidade angular</li>
-                                <li>Aceleração centrípeta</li>
-                                <li>Movimento relativo</li>
-                            </ul>
-                        </li>
-                        <li>Dinâmica
-                            <ul>
-                                <li>Dinâmica do movimento circular</li>
-                                <li>Curvas planas e inclinadas</li>
-                                <li>Referenciais não inerciais</li>
-                                <li>Força centrífuga aparente</li>
-                            </ul>
-                        </li>
-                        <li>Trabalho, energia e potência
-                            <ul>
-                                <li>Teorema trabalho–energia</li>
-                                <li>Energia potencial gravitacional</li>
-                                <li>Energia potencial elástica</li>
-                                <li>Conservação da energia mecânica</li>
-                                <li>Forças conservativas e dissipativas</li>
-                                <li>Potência média e instantânea</li>
-                                <li>Rendimento</li>
-                            </ul>
-                        </li>
-                        <li>Impulso, quantidade de movimento e colisões
-                            <ul>
-                                <li>Quantidade de movimento</li>
-                                <li>Impulso</li>
-                                <li>Teorema do impulso</li>
-                                <li>Conservação da quantidade de movimento</li>
-                                <li>Centro de massa</li>
-                                <li>Colisão elástica</li>
-                                <li>Colisão inelástica</li>
-                                <li>Colisão perfeitamente inelástica</li>
-                                <li>Coeficiente de restituição</li>
-                                <li>Explosões e recuos</li>
-                            </ul>
-                        </li>
-                        <li>Estática
-                            <ul>
-                                <li>Equilíbrio de ponto material</li>
-                                <li>Momento de uma força</li>
-                                <li>Torque</li>
-                                <li>Binário</li>
-                                <li>Equilíbrio de corpos extensos</li>
-                                <li>Centro de gravidade</li>
-                                <li>Tipos de equilíbrio</li>
-                                <li>Máquinas simples</li>
-                                <li>Alavancas</li>
-                            </ul>
-                        </li>
-                        <li>Gravitação
-                            <ul>
-                                <li>Lei da gravitação universal</li>
-                                <li>Campo gravitacional</li>
-                                <li>Energia potencial gravitacional</li>
-                                <li>Potencial gravitacional</li>
-                                <li>Aceleração da gravidade</li>
-                                <li>Leis de Kepler</li>
-                                <li>Velocidade orbital</li>
-                                <li>Período orbital</li>
-                                <li>Satélites</li>
-                                <li>Velocidade de escape</li>
-                                <li>Variação de g com altitude e profundidade</li>
-                            </ul>
-                        </li>
-                        <li>Hidrostática
-                            <ul>
-                                <li>Densidade</li>
-                                <li>Pressão</li>
-                                <li>Pressão atmosférica</li>
-                                <li>Lei de Stevin</li>
-                                <li>Vasos comunicantes</li>
-                                <li>Princípio de Pascal</li>
-                                <li>Prensa hidráulica</li>
-                                <li>Princípio de Arquimedes</li>
-                                <li>Empuxo</li>
-                                <li>Flutuação</li>
-                                <li>Peso aparente</li>
-                            </ul>
-                        </li>
-                        <li>Hidrodinâmica
-                            <ul>
-                                <li>Vazão</li>
-                                <li>Equação da continuidade</li>
-                                <li>Equação de Bernoulli</li>
-                                <li>Teorema de Torricelli</li>
-                                <li>Efeito Venturi</li>
-                            </ul>
-                        </li>
-                        <li>Movimento harmônico simples
-                            <ul>
-                                <li>Equação do MHS</li>
-                                <li>Posição, velocidade e aceleração</li>
-                                <li>Força restauradora</li>
-                                <li>Energia no MHS</li>
-                                <li>Sistema massa–mola</li>
-                                <li>Pêndulo simples</li>
-                                <li>Pêndulo físico</li>
-                                <li>Associação de molas</li>
-                            </ul>
-                        </li>
-                        <li>Ondulatória
-                            <ul>
-                                <li>Classificação das ondas</li>
-                                <li>Frequência, período e comprimento de onda</li>
-                                <li>Velocidade de propagação</li>
-                                <li>Equação fundamental da onda</li>
-                                <li>Função de onda</li>
-                                <li>Reflexão</li>
-                                <li>Refração</li>
-                                <li>Difração</li>
-                                <li>Polarização</li>
-                                <li>Interferência</li>
-                                <li>Princípio da superposição</li>
-                                <li>Ondas estacionárias</li>
-                                <li>Cordas vibrantes</li>
-                                <li>Harmônicos</li>
-                                <li>Velocidade em cordas</li>
-                            </ul>
-                        </li>
-                        <li>Acústica
-                            <ul>
-                                <li>Velocidade do som</li>
-                                <li>Altura, intensidade e timbre</li>
-                                <li>Intensidade sonora</li>
-                                <li>Nível sonoro em decibéis</li>
-                                <li>Eco e reverberação</li>
-                                <li>Tubos sonoros abertos</li>
-                                <li>Tubos sonoros fechados</li>
-                                <li>Batimentos</li>
-                                <li>Ressonância</li>
-                                <li>Efeito Doppler</li>
-                            </ul>
-                        </li>
-                        <li>Termologia
-                            <ul>
-                                <li>Lei de Stefan–Boltzmann</li>
-                            </ul>
-                        </li>
-                        <li>Gases e termodinâmica
-                            <ul>
-                                <li>Mistura de gases</li>
-                                <li>Teoria cinética dos gases</li>
-                                <li>Entropia</li>
-                            </ul>
-                        </li>
-                        <li>Óptica física
-                            <ul>
-                                <li>Natureza ondulatória da luz</li>
-                                <li>Interferência luminosa</li>
-                                <li>Experiência de Young</li>
-                                <li>Difração da luz</li>
-                                <li>Polarização da luz</li>
-                            </ul>
-                        </li>
-                        <li>Eletrostática
-                            <ul>
-                                <li>Trabalho da força elétrica</li>
-                                <li>Energia potencial elétrica</li>
-                                <li>Potencial elétrico</li>
-                                <li>Superfícies equipotenciais</li>
-                                <li>Equilíbrio eletrostático</li>
-                                <li>Poder das pontas</li>
-                                <li>Blindagem eletrostática</li>
-                                <li>Lei de Gauss</li>
-                                <li>Campo de distribuições simétricas</li>
-                                <li>Capacitores</li>
-                                <li>Capacitância</li>
-                                <li>Capacitor plano</li>
-                                <li>Associação em série</li>
-                                <li>Associação em paralelo</li>
-                                <li>Dielétricos</li>
-                                <li>Energia armazenada</li>
-                                <li>Força entre placas</li>
-                                <li>Capacitor parcialmente preenchido</li>
-                                <li>Circuito RC básico</li>
-                            </ul>
-                        </li>
-                        <li>Eletrodinâmica
-                            <ul>
-                                <li>Corrente elétrica</li>
-                                <li>Resistência elétrica</li>
-                                <li>Primeira lei de Ohm</li>
-                                <li>Segunda lei de Ohm</li>
-                                <li>Dependência da resistência com a temperatura</li>
-                                <li>Associação de resistores em série</li>
-                                <li>Associação de resistores em paralelo</li>
-                                <li>Associação mista</li>
-                                <li>Potência elétrica</li>
-                                <li>Energia elétrica</li>
-                                <li>Efeito Joule</li>
-                                <li>Geradores</li>
-                                <li>Força eletromotriz</li>
-                                <li>Resistência interna</li>
-                                <li>Receptores</li>
-                                <li>Equação do circuito</li>
-                                <li>Leis de Kirchhoff</li>
-                                <li>Ponte de Wheatstone</li>
-                                <li>Medidores elétricos</li>
-                                <li>Curto-circuito</li>
-                            </ul>
-                        </li>
-                        <li>Magnetismo
-                            <ul>
-                                <li>Ímãs e campo magnético</li>
-                                <li>Força magnética sobre carga</li>
-                                <li>Movimento de carga em campo magnético</li>
-                                <li>Raio e período da trajetória</li>
-                                <li>Seletor de velocidades</li>
-                                <li>Espectrômetro de massa</li>
-                                <li>Força magnética sobre fio</li>
-                                <li>Torque sobre espira</li>
-                                <li>Campo de fio retilíneo</li>
-                                <li>Campo de espira circular</li>
-                                <li>Campo de solenoide</li>
-                                <li>Lei de Ampère</li>
-                                <li>Força entre fios paralelos</li>
-                            </ul>
-                        </li>
-                        <li>Indução eletromagnética
-                            <ul>
-                                <li>Fluxo magnético</li>
-                                <li>Lei de Faraday</li>
-                                <li>Lei de Lenz</li>
-                                <li>Força eletromotriz induzida</li>
-                                <li>Barra condutora em movimento</li>
-                                <li>Correntes de Foucault</li>
-                                <li>Autoindução</li>
-                                <li>Indutância</li>
-                                <li>Energia do indutor</li>
-                                <li>Transformadores</li>
-                                <li>Geradores de corrente alternada</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============================ CTA FINAL ============================ -->
-    <section class="final-cta">
-        <div class="container">
-            <h2>Pronto para destravar em Matemática e Física?</h2>
-            <p>Fale comigo, conte o que está difícil e descubra como o acompanhamento do Lúmion pode ajudar no seu
-                aprendizado.</p>
+---
+layout: lumion-base
+meta_title: "Lúmion — Aulas Particulares de Matemática e Física | Ensino Médio"
+description: "Aulas particulares on-line de Matemática e Física para estudantes do Ensino Médio e Fundamental. Professor
+medalhista em olimpíadas (OBMEP, OBF, OBLI). Acompanhamento individual em dois formatos: Essencial e Intensivo."
+---
+
+<section class="hero" id="inicio">
+    <div class="container hero__inner">
+        <span class="eyebrow">Aulas on-line · Ensino Médio e Fundamental</span>
+        <h1>Matemática e Física podem ser <em>mais simples</em> do que parecem.</h1>
+        <p>
+            Aulas particulares on-line para estudantes do Ensino Médio. Entenda os conteúdos,
+            supere suas dificuldades e desenvolva confiança para resolver problemas — com
+            acompanhamento individual e exercícios direcionados ao que você realmente precisa aprender.
+        </p>
+        <div class="hero__actions">
             <a class="btn btn--gold" href="#"
                 data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-                target="_blank" rel="noopener">Falar sobre as aulas pelo WhatsApp</a>
+                target="_blank" rel="noopener">
+                Quero saber mais sobre as aulas
+            </a>
+            <a class="btn btn--outline" href="#modalidades">Ver modalidades e preços</a>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- ============================ FOOTER ============================ -->
-    <footer class="footer">
-        <div class="footer__inner">
-            <div><strong>LÚMION</strong> — Matemática e Física com compreensão, raciocínio e método.</div>
-            <div>
-                <a href="#" data-wa="Olá! Conheci o Lúmion pelo site." target="_blank" rel="noopener">WhatsApp</a>
-                &nbsp;·&nbsp; © <span id="year">2025</span> Lúmion
+<section class="section" id="problema">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Você se identifica?</span>
+            <h2>Você sente que está ficando para trás em Matemática ou Física?</h2>
+            <p class="lead">Muitos estudantes acompanham a explicação em aula, mas travam na hora de resolver os
+                exercícios sozinhos. Isso não é falta de capacidade — é falta de um diagnóstico e de um plano.</p>
+        </div>
+
+        <div class="problem-grid">
+            <article class="problem-card">
+                <h3>Entende a aula, mas não resolve</h3>
+                <p>Você acompanha a explicação, mas na hora da aplicação (prova ou exercício), não sabe por onde
+                    começar.</p>
+            </article>
+            <article class="problem-card">
+                <h3>Lacunas de conteúdos anteriores</h3>
+                <p>Dificuldades de anos passados continuam atrapalhando o aprendizado do conteúdo atual.</p>
+            </article>
+            <article class="problem-card">
+                <h3>Quer ir além do básico</h3>
+                <p>Você deseja aprofundar e enfrentar questões mais desafiadoras, como as de concursos militares e
+                    olimpíadas.</p>
+            </article>
+        </div>
+
+        <div class="problem-close">
+            Seja qual for sua situação, estudar não precisa ser uma sequência de tentativas frustradas.
+            No <strong>Lúmion</strong>, o acompanhamento começa entendendo o que você precisa aprender.
+        </div>
+    </div>
+</section>
+
+<section class="section section--alt" id="como-funciona">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Método</span>
+            <h2>Como funciona o acompanhamento</h2>
+            <p class="lead">Um processo em quatro etapas, pensado para identificar a dificuldade real e trabalhar
+                exatamente nela.</p>
+        </div>
+
+        <div class="steps">
+            <article class="step">
+                <h3>Identificação das dificuldades</h3>
+                <p>Entendemos seu nível de conhecimento e identificamos os conteúdos que precisam de atenção.</p>
+            </article>
+            <article class="step">
+                <h3>Explicação personalizada</h3>
+                <p>Trabalhamos os assuntos de acordo com suas necessidades, com explicações e exemplos claros.</p>
+            </article>
+            <article class="step">
+                <h3>Exercícios direcionados</h3>
+                <p>Você pratica com questões selecionadas para desenvolver compreensão e autonomia.</p>
+            </article>
+            <article class="step">
+                <h3>Acompanhamento da evolução</h3>
+                <p>Revisamos os conteúdos, observamos suas dificuldades e ajustamos o planejamento conforme o progresso.
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="modalidades">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Modalidades e investimento</span>
+            <h2>Escolha o formato ideal para você</h2>
+            <p class="lead">Dois planos individuais, com a mesma qualidade de acompanhamento. A diferença está na
+                frequência dos encontros.</p>
+        </div>
+
+        <div class="pricing">
+            <article class="price-card">
+                <span class="price-card__tag">Essencial</span>
+                <h3>Acompanhamento semanal</h3>
+                <p class="price-card__desc">Ideal para manter o ritmo, esclarecer dúvidas e acompanhar o conteúdo
+                    escolar ao longo do mês.</p>
+                <div class="price-card__amount">R$ 50 <small>/mês</small></div>
+                <p class="price-card__meta">4 aulas · 60 min · 1× por semana</p>
+                <ul class="price-card__features">
+                    <li>Avaliação inicial das dificuldades</li>
+                    <li>Planejamento personalizado</li>
+                    <li>Aulas de Matemática e/ou Física</li>
+                    <li>Exercícios direcionados</li>
+                    <li>Resolução comentada</li>
+                    <li>Acompanhamento da evolução</li>
+                </ul>
+                <a class="btn btn--outline btn--block" href="#"
+                    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre o plano Essencial (4 aulas individuais por mês)."
+                    target="_blank" rel="noopener">Quero este plano</a>
+            </article>
+
+            <article class="price-card price-card--featured">
+                <span class="badge">Mais procurado</span>
+                <span class="price-card__tag">Intensivo</span>
+                <h3>Acompanhamento intensivo</h3>
+                <p class="price-card__desc">Para quem precisa recuperar conteúdos, reforçar a aprendizagem ou se
+                    preparar para avaliações.</p>
+                <div class="price-card__amount">R$ 80 <small>/mês</small></div>
+                <p class="price-card__meta">8 aulas · 60 min · 2× por semana</p>
+                <ul class="price-card__features">
+                    <li>Todos os benefícios do Essencial</li>
+                    <li>Maior frequência de acompanhamento</li>
+                    <li>Revisão de conteúdos anteriores</li>
+                    <li>Planejamento por objetivos</li>
+                    <li>Preparação para avaliações</li>
+                    <li>Acompanhamento mais próximo</li>
+                </ul>
+                <a class="btn btn--gold btn--block" href="#"
+                    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre o plano Intensivo (8 aulas individuais por mês)."
+                    target="_blank" rel="noopener">Quero este plano</a>
+            </article>
+        </div>
+
+        <p class="price-note">
+            <strong>Como funciona a mensalidade:</strong> valor fixo por mês, com calendário de aulas informado
+            antecipadamente. Pagamento via Pix até o dia 5. Reposições mediante aviso com 24h de antecedência;
+            faltas sem aviso são consideradas aulas realizadas. Feriados previstos no calendário. Cancelamento
+            com aviso prévio de 30 dias.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="professor">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Quem ensina</span>
+            <h2>Conheça seu professor</h2>
+        </div>
+
+        <div class="teacher">
+            <div class="teacher__bio">
+                <p>
+                    Sou <strong>Kaylon Souza Gomes</strong>, professor particular e idealizador do
+                    <strong>Lúmion</strong>, com atuação voltada ao ensino de Matemática e Física para estudantes
+                    do Ensino Médio.
+                </p>
+                <p>
+                    Minha proposta é tornar o aprendizado mais claro, identificar as dificuldades que impedem o
+                    avanço do estudante e trabalhar cada conteúdo com explicações e exercícios direcionados.
+                </p>
+                <div class="teacher__more">
+                    <a class="btn btn--outline" href="https://kaaylooon.github.io" target="_blank" rel="noopener">
+                        Saiba mais sobre mim
+                    </a>
+                </div>
             </div>
         </div>
-    </footer>
+    </div>
+</section>
 
-    <!-- ============================ WHATSAPP FLUTUANTE ============================ -->
-    <a class="wa-float" href="#"
-        data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
-        target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path
-                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
-        </svg>
-    </a>
+<section class="section section--alt" id="distincoes">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Provas concretas</span>
+            <h2>Distinções em olimpíadas de conhecimento</h2>
+            <p class="lead">Resultados em olimpíadas nacionais e internacionais de exatas e ciências da natureza — a
+                mesma base de raciocínio que trabalhamos em aula.</p>
+        </div>
 
-    <script>
-        (function () {
-            const burger = document.getElementById('burger');
-            const nav = document.getElementById('nav');
-            if (!burger || !nav) return;
-            burger.addEventListener('click', () => {
-                const open = nav.classList.toggle('open');
-                burger.setAttribute('aria-expanded', open ? 'true' : 'false');
-                burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-            });
-            nav.querySelectorAll('a').forEach(a => {
-                a.addEventListener('click', () => {
-                    nav.classList.remove('open');
-                    burger.setAttribute('aria-expanded', 'false');
-                });
-            });
-        })();
+        <div class="bento-grid">
+            <article class="bento-card bento-md-w">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">OBMEP · 2025</div>
+                    <div class="card-value" data-medal="bronze">Bronze</div>
+                    <p class="card-sub">Matemática · Olimpíada Brasileira</p>
+                </div>
+            </article>
 
-        (function () {
-            const PHONE = '5511916591346';
-            const buildLink = message => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(message);
-            document.querySelectorAll('[data-wa]').forEach(el => {
-                el.setAttribute('href', buildLink(el.dataset.wa));
-            });
-            document.querySelectorAll('a[href*="wa.me"]').forEach(el => {
-                el.addEventListener('click', () => {
-                    if (typeof gtag === 'function') {
-                        gtag('event', 'whatsapp_click', {
-                            event_category: 'conversao',
-                            event_label: el.textContent.trim().slice(0, 60)
-                        });
-                    }
-                });
-            });
-        })();
+            <article class="bento-card bento-md-w">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">OBF · 2025</div>
+                    <div class="card-value" data-medal="mencao">Menção Honrosa</div>
+                    <p class="card-sub">Física · Olimpíada Brasileira</p>
+                </div>
+            </article>
 
-        (function () {
-            const form = document.getElementById('lead-form');
-            const success = document.getElementById('form-success');
-            const PHONE = '5511916591346';
-            if (!form) return;
-            form.addEventListener('submit', function (e) {
-                e.preventDefault();
-                const nome = form.nome.value.trim();
-                const ano = form.ano.value;
-                const disciplina = form.disciplina.value;
-                const modalidade = form.modalidade.value;
-                if (!nome || !ano || !disciplina || !modalidade) {
-                    alert('Por favor, preencha todos os campos obrigatórios.');
-                    return;
-                }
-                const mensagem =
-                    'Olá! Conheci o Lúmion pelo site e gostaria de mais informações.\n\n' +
-                    'Nome: ' + nome + '\n' +
-                    'Ano escolar: ' + ano + '\n' +
-                    'Disciplina: ' + disciplina + '\n' +
-                    'Modalidade: ' + modalidade + '\n';
-                if (typeof gtag === 'function') gtag('event', 'form_submit', {event_category: 'conversao'});
-                window.open('https://wa.me/' + PHONE + '?text=' + encodeURIComponent(mensagem), '_blank', 'noopener');
-                success.classList.add('show');
-                form.reset();
-                setTimeout(() => success.classList.remove('show'), 9000);
-            });
-        })();
+            <article class="bento-card bento-sm">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">OBA · 2025</div>
+                    <div class="card-value" data-medal="prata">Prata</div>
+                    <p class="card-sub">Astronomia e Astronáutica</p>
+                </div>
+            </article>
 
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+            <article class="bento-card bento-sm">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">O2 · 2024</div>
+                    <div class="card-value" data-medal="ouro">Ouro</div>
+                    <p class="card-sub">Olimpíada do Oceano</p>
+                </div>
+            </article>
 
-</body>
+            <article class="bento-card bento-sm">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">OBLI · 2024</div>
+                    <div class="card-value" data-medal="ouro">Ouro</div>
+                    <p class="card-sub">Língua Inglesa</p>
+                </div>
+            </article>
 
-</html>
+            <article class="bento-card bento-sm">
+                <i aria-hidden="true">★</i>
+                <div>
+                    <div class="card-label">OLITEF · 2024</div>
+                    <div class="card-value" data-medal="ouro">Ouro</div>
+                    <p class="card-sub">Educação Financeira</p>
+                </div>
+            </article>
+        </div>
+
+        <p class="card-sub" style="margin-top: 1.25rem;">
+            Também medalhista em <strong>OBG</strong> (Geografia, 2024) e <strong>OLITEF</strong> (2025).
+            Participação em múltiplas fases regionais e nacionais.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="faq">
+    <div class="container">
+        <div class="section-head" style="text-align:center; margin-left:auto; margin-right:auto;">
+            <span class="eyebrow">Dúvidas</span>
+            <h2>Perguntas frequentes</h2>
+        </div>
+
+        <div class="faq">
+
+            <details>
+                <summary>As aulas são presenciais?</summary>
+                <p>Não. O atendimento é 100% on-line, com aulas ao vivo pelo <strong>Google Meet</strong>.
+                    Além dos encontros, dúvidas pontuais e a resolução de exercícios podem ser feitas por
+                    mensagem, no chat, ao longo da semana — o que dá flexibilidade para o aluno não ficar
+                    travado entre uma aula e outra. Tudo o que você precisa é de um computador (ou celular)
+                    com internet e um caderno para as anotações.</p>
+            </details>
+
+            <details>
+                <summary>Posso escolher o dia e o horário das aulas?</summary>
+                <p>Sim. O plano <strong>Essencial</strong> tem 1 aula por semana e o dia é combinado conforme
+                    a disponibilidade sua e a minha. O plano <strong>Intensivo</strong> tem 2 aulas por semana,
+                    também em horários combinados. A ideia é que a rotina de estudos caiba na sua agenda,
+                    não o contrário.</p>
+            </details>
+
+            <details>
+                <summary>Quais objetivos as aulas atendem?</summary>
+                <p>O trabalho é adaptado ao objetivo de cada aluno. Pode ser <strong>reforço dos conteúdos
+                        escolares</strong>, <strong>preparação para avaliações específicas</strong> (como
+                    vestibulares e concursos), <strong>aprofundamento em Matemática e Física</strong>,
+                    ou <strong>preparação para olimpíadas do conhecimento</strong> (como OBMEP e OBF).
+                    O ponto de partida é sempre um diagnóstico das dificuldades, para identificar o que
+                    precisa ser trabalhado.</p>
+            </details>
+
+            <details>
+                <summary>Preciso contratar Matemática e Física juntas?</summary>
+                <p>Não. Você pode buscar acompanhamento em apenas uma das disciplinas ou nas duas, conforme sua
+                    necessidade. Os planos Essencial e Intensivo contemplam as duas.</p>
+            </details>
+
+            <details>
+                <summary>As aulas podem ser em inglês?</summary>
+                <p>Sim. Além do português, ofereço aulas em inglês — útil para estudantes bilíngues, famílias
+                    expatriadas ou quem quer treinar o vocabulário técnico da área.</p>
+            </details>
+
+            <details>
+                <summary>Vocês preparam para olimpíadas?</summary>
+                <p>Sim. Pela minha própria trajetória em OBMEP, OBF, OBA e outras competições, tenho familiaridade
+                    com o tipo de raciocínio e de questões dessas provas, e posso incluir essa preparação no plano
+                    de estudos.</p>
+            </details>
+
+            <details>
+                <summary>Como funciona a cobrança?</summary>
+                <p>A mensalidade é um valor fixo por mês, com calendário de aulas informado antecipadamente. O
+                    pagamento é via Pix até o dia 5 de cada mês. O calendário de aulas (incluindo feriados) é
+                    enviado antes do início de cada ciclo, para você se organizar.</p>
+            </details>
+
+            <details>
+                <summary>E se eu precisar faltar?</summary>
+                <p>Faltas avisadas com pelo menos 24 horas de antecedência podem ser repostas no mesmo mês. Faltas
+                    sem aviso são consideradas aulas realizadas, sem reposição.</p>
+            </details>
+
+            <details>
+                <summary>E se o professor faltar?</summary>
+                <p>A aula é sempre reposta em data combinada ou descontada na mensalidade seguinte, à sua escolha.</p>
+            </details>
+
+            <details>
+                <summary>Como funcionam os feriados?</summary>
+                <p>Os feriados já estão previstos no calendário entregue no início do ciclo. Quando a aula cai em
+                    feriado, ela é automaticamente transferida — sem prejuízo para o aluno.</p>
+            </details>
+
+            <details>
+                <summary>Como faço para cancelar?</summary>
+                <p>Basta avisar com 30 dias de antecedência. Não há multa — o aviso prévio permite que eu ajuste a
+                    agenda e finalize o ciclo com o aluno.</p>
+            </details>
+
+            <details>
+                <summary>Como faço para contratar?</summary>
+                <p>Entre em contato pelo WhatsApp ou preencha o formulário abaixo. A partir da conversa, alinhamos
+                    objetivos, horários e o plano mais adequado.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contato">
+    <div class="container">
+        <div class="contact">
+            <div class="contact__info">
+                <span class="eyebrow">Contato</span>
+                <h2>Vamos melhorar seu desempenho?</h2>
+                <p>Não precisa continuar acumulando dúvidas. Fale comigo pelo WhatsApp ou preencha o formulário ao
+                    lado — respondo o mais rápido possível para entender sua situação e apresentar o plano mais
+                    adequado.</p>
+
+                <a class="contact__wa" href="#"
+                    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+                    target="_blank" rel="noopener">
+                    <span class="contact__wa-icon" aria-hidden="true">✆</span>
+                    <span>
+                        <strong>Falar pelo WhatsApp</strong>
+                        <span>Resposta rápida · mensagem pronta</span>
+                    </span>
+                </a>
+
+                <p style="font-size:.85rem; color:var(--text-dim);">
+                    <strong style="color:var(--on-surface)">Atendimento 100% on-line.</strong>
+                    Se o estudante for menor de idade, o contato pode ser feito pelo responsável.
+                    Não coletamos dados além do necessário para o atendimento.
+                </p>
+            </div>
+
+            <div class="form-card">
+                <h3>Solicitar informações</h3>
+                <p>Preencha os campos e sua mensagem será enviada diretamente pelo WhatsApp.</p>
+
+                <form id="lead-form" novalidate>
+                    <div class="field">
+                        <label for="nome">Nome do estudante ou responsável *</label>
+                        <input type="text" id="nome" name="nome" required autocomplete="name"
+                            placeholder="Como podemos te chamar?">
+                    </div>
+                    <div class="field">
+                        <label for="ano">Ano escolar *</label>
+                        <select id="ano" name="ano" required>
+                            <option value="" selected disabled>Selecione</option>
+                            <option>9º ano do Ensino Fundamental</option>
+                            <option>8º ano do Ensino Fundamental</option>
+                            <option>7º ano do Ensino Fundamental</option>
+                            <option>1º ano do Ensino Médio</option>
+                            <option>2º ano do Ensino Médio</option>
+                            <option>3º ano do Ensino Médio</option>
+                            <option>Pré-vestibular / Olimpíadas</option>
+                            <option>Outro</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="disciplina">Disciplina de interesse *</label>
+                        <select id="disciplina" name="disciplina" required>
+                            <option value="" selected disabled>Selecione</option>
+                            <option>Matemática</option>
+                            <option>Física</option>
+                            <option>Matemática e Física</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="modalidade">Modalidade desejada *</label>
+                        <select id="modalidade" name="modalidade" required>
+                            <option value="" selected disabled>Selecione</option>
+                            <option>Aulas individuais — Essencial (1×/semana)</option>
+                            <option>Aulas individuais — Intensivo (2×/semana)</option>
+                            <option>Ainda não sei / quero orientação</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn--whats btn--block">Enviar pelo WhatsApp</button>
+                    <p class="form-note">Ao enviar, você será direcionado ao WhatsApp com a mensagem pronta.</p>
+                    <div class="form-success" id="form-success" role="status">
+                        Se o WhatsApp não abrir, verifique o bloqueador de pop-ups ou use o botão verde flutuante.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section--alt" id="disciplinas">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Conteúdos</span>
+            <h2>Matemática e Física</h2>
+            <p class="lead">Os conteúdos são trabalhados conforme o ano escolar e as necessidades de cada estudante.</p>
+        </div>
+        <div class="subjects">
+            <article class="subject">
+                <div class="subject__icon" aria-hidden="true">∑</div>
+                <h3>Matemática</h3>
+                <ul>
+                    <li>Fundamentos e álgebra
+                        <ul>
+                            <li>Conjuntos</li>
+                            <li>Médias aritmética, geométrica, harmônica e ponderada</li>
+                            <li>Produtos notáveis</li>
+                        </ul>
+                    </li>
+                    <li>Funções
+                        <ul>
+                            <li>Máximos e mínimos</li>
+                            <li>Paridade</li>
+                            <li>Periodicidade</li>
+                            <li>Função injetora, sobrejetora e bijetora</li>
+                            <li>Logaritmos</li>
+                        </ul>
+                    </li>
+                    <li>Sequências e progressões
+                        <ul>
+                            <li>Recorrências</li>
+                            <li>Progressão aritmética</li>
+                            <li>Progressão geométrica</li>
+                        </ul>
+                    </li>
+                    <li>Matrizes, determinantes e sistemas
+                        <ul>
+                            <li>Matriz transposta</li>
+                            <li>Matriz inversa</li>
+                            <li>Equações matriciais</li>
+                            <li>Determinantes de 2.ª ordem</li>
+                            <li>Determinantes de 3.ª ordem</li>
+                            <li>Teorema de Laplace</li>
+                            <li>Propriedades dos determinantes</li>
+                            <li>Regra de Chió</li>
+                            <li>Sistemas lineares</li>
+                            <li>Regra de Cramer</li>
+                            <li>Escalonamento</li>
+                            <li>Discussão de sistemas lineares</li>
+                        </ul>
+                    </li>
+                    <li>Análise combinatória
+                        <ul>
+                            <li>Permutações simples</li>
+                            <li>Permutações com repetição</li>
+                            <li>Permutações circulares</li>
+                            <li>Arranjos simples</li>
+                            <li>Combinações simples</li>
+                            <li>Agrupamentos com restrições</li>
+                            <li>Binômio de Newton</li>
+                            <li>Termo geral do binômio</li>
+                            <li>Triângulo de Pascal</li>
+                            <li>Relação de Stifel</li>
+                        </ul>
+                    </li>
+                    <li>Probabilidade
+                        <ul>
+                            <li>Espaço amostral e eventos</li>
+                            <li>Probabilidade simples</li>
+                            <li>União de eventos</li>
+                            <li>Interseção de eventos</li>
+                            <li>Eventos complementares</li>
+                            <li>Eventos mutuamente exclusivos</li>
+                            <li>Probabilidade condicional</li>
+                            <li>Eventos independentes</li>
+                            <li>Teorema da probabilidade total</li>
+                            <li>Teorema de Bayes</li>
+                            <li>Distribuição binomial</li>
+                        </ul>
+                    </li>
+                    <li>Trigonometria
+                        <ul>
+                            <li>Comprimento de arco</li>
+                            <li>Seno, cosseno e tangente</li>
+                            <li>Secante, cossecante e cotangente</li>
+                            <li>Arco duplo</li>
+                            <li>Arco triplo</li>
+                            <li>Arco metade</li>
+                            <li>Transformação de soma em produto</li>
+                            <li>Transformação de produto em soma</li>
+                            <li>Funções trigonométricas</li>
+                            <li>Gráficos trigonométricos</li>
+                            <li>Equações trigonométricas</li>
+                            <li>Inequações trigonométricas</li>
+                        </ul>
+                    </li>
+                    <li>Números complexos</li>
+                    <li>Polinômios e equações algébricas
+                        <ul>
+                            <li>Teorema de D’Alembert</li>
+                            <li>Transformações de equações algébricas</li>
+                        </ul>
+                    </li>
+                    <li>Geometria plana
+                        <ul>
+                            <li>Ângulos</li>
+                            <li>Retas paralelas e transversais</li>
+                            <li>Triângulos</li>
+                            <li>Congruência de triângulos</li>
+                            <li>Semelhança de triângulos</li>
+                            <li>Teorema de Tales</li>
+                            <li>Teorema da bissetriz interna</li>
+                            <li>Teorema da bissetriz externa</li>
+                            <li>Relações métricas no triângulo retângulo</li>
+                            <li>Teorema de Pitágoras</li>
+                            <li>Relações métricas em triângulos quaisquer</li>
+                            <li>Cevianas</li>
+                            <li>Pontos notáveis do triângulo</li>
+                            <li>Quadriláteros</li>
+                            <li>Polígonos</li>
+                            <li>Soma dos ângulos internos e externos</li>
+                            <li>Número de diagonais</li>
+                            <li>Polígonos regulares</li>
+                            <li>Circunferência e círculo</li>
+                            <li>Ângulos na circunferência</li>
+                            <li>Potência de um ponto</li>
+                            <li>Quadriláteros inscritíveis</li>
+                            <li>Teorema de Ptolomeu</li>
+                            <li>Relação de Euler no triângulo</li>
+                            <li>Áreas de triângulos</li>
+                            <li>Fórmula de Heron</li>
+                            <li>Áreas de quadriláteros</li>
+                            <li>Áreas de polígonos regulares</li>
+                            <li>Área do círculo, setor e segmento circular</li>
+                            <li>Inscrição e circunscrição de figuras</li>
+                        </ul>
+                    </li>
+                    <li>Geometria espacial
+                        <ul>
+                            <li>Posições relativas de retas e planos</li>
+                            <li>Paralelismo no espaço</li>
+                            <li>Perpendicularidade no espaço</li>
+                            <li>Projeções ortogonais</li>
+                            <li>Ângulos entre retas e planos</li>
+                            <li>Distâncias no espaço</li>
+                            <li>Prismas</li>
+                            <li>Paralelepípedo</li>
+                            <li>Cubo</li>
+                            <li>Pirâmides</li>
+                            <li>Tronco de pirâmide</li>
+                            <li>Cilindros</li>
+                            <li>Cones</li>
+                            <li>Tronco de cone</li>
+                            <li>Esferas</li>
+                            <li>Fusos e cunhas esféricas</li>
+                            <li>Áreas laterais e totais</li>
+                            <li>Volumes</li>
+                            <li>Seções planas</li>
+                            <li>Sólidos inscritos e circunscritos</li>
+                            <li>Poliedros regulares</li>
+                            <li>Relação de Euler para poliedros</li>
+                        </ul>
+                    </li>
+                    <li>Geometria analítica
+                        <ul>
+                            <li>Distância entre dois pontos</li>
+                            <li>Divisão de segmento</li>
+                            <li>Condição de alinhamento</li>
+                            <li>Área de triângulo por determinante</li>
+                            <li>Equação da reta</li>
+                            <li>Coeficiente angular</li>
+                            <li>Retas paralelas e perpendiculares</li>
+                            <li>Ângulo entre retas</li>
+                            <li>Distância de ponto a reta</li>
+                            <li>Bissetrizes dos ângulos entre retas</li>
+                            <li>Equação da circunferência</li>
+                            <li>Posições relativas entre ponto, reta e circunferência</li>
+                            <li>Parábola</li>
+                            <li>Elipse</li>
+                            <li>Hipérbole</li>
+                            <li>Elementos e equações das cônicas</li>
+                            <li>Translação de eixos</li>
+                        </ul>
+                    </li>
+                    <li>Vetores
+                        <ul>
+                            <li>Módulo, direção e sentido</li>
+                            <li>Soma e subtração de vetores</li>
+                            <li>Multiplicação por escalar</li>
+                            <li>Componentes cartesianas</li>
+                            <li>Vetor unitário</li>
+                            <li>Produto escalar</li>
+                            <li>Ângulo entre vetores</li>
+                            <li>Projeção vetorial</li>
+                            <li>Produto vetorial</li>
+                            <li>Produto misto</li>
+                            <li>Áreas e volumes por vetores</li>
+                            <li>Equações vetoriais de retas e planos</li>
+                        </ul>
+                    </li>
+                    <li>Limites e continuidade
+                        <ul>
+                            <li>Limites laterais</li>
+                            <li>Indeterminações</li>
+                            <li>Limites trigonométricos fundamentais</li>
+                            <li>Limites exponenciais fundamentais</li>
+                            <li>Limites no infinito</li>
+                            <li>Limites infinitos</li>
+                            <li>Assíntotas</li>
+                            <li>Continuidade</li>
+                            <li>Teorema do confronto</li>
+                        </ul>
+                    </li>
+                    <li>Derivadas
+                        <ul>
+                            <li>Reta tangente e reta normal</li>
+                            <li>Taxas de variação</li>
+                            <li>Crescimento e decrescimento</li>
+                            <li>Máximos e mínimos</li>
+                            <li>Concavidade</li>
+                            <li>Pontos de inflexão</li>
+                            <li>Esboço de gráficos</li>
+                            <li>Problemas de otimização</li>
+                        </ul>
+                    </li>
+                    <li>Integrais
+                        <ul>
+                            <li>Primitivas</li>
+                            <li>Integrais imediatas</li>
+                            <li>Integral indefinida</li>
+                            <li>Integral definida</li>
+                            <li>Teorema fundamental do cálculo</li>
+                            <li>Propriedades da integral</li>
+                            <li>Substituição simples</li>
+                            <li>Integração por partes</li>
+                            <li>Integrais trigonométricas básicas</li>
+                            <li>Área entre curva e eixo</li>
+                            <li>Área entre curvas</li>
+                            <li>Volume de sólidos de revolução</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+
+            <article class="subject">
+                <div class="subject__icon" aria-hidden="true">Φ</div>
+                <h3>Física</h3>
+                <ul>
+                    <li>Cinemática
+                        <ul>
+                            <li>Gráficos de posição, velocidade e aceleração</li>
+                            <li>Movimento circular uniforme</li>
+                            <li>Velocidade angular</li>
+                            <li>Aceleração centrípeta</li>
+                            <li>Movimento relativo</li>
+                        </ul>
+                    </li>
+                    <li>Dinâmica
+                        <ul>
+                            <li>Dinâmica do movimento circular</li>
+                            <li>Curvas planas e inclinadas</li>
+                            <li>Referenciais não inerciais</li>
+                            <li>Força centrífuga aparente</li>
+                        </ul>
+                    </li>
+                    <li>Trabalho, energia e potência
+                        <ul>
+                            <li>Teorema trabalho–energia</li>
+                            <li>Energia potencial gravitacional</li>
+                            <li>Energia potencial elástica</li>
+                            <li>Conservação da energia mecânica</li>
+                            <li>Forças conservativas e dissipativas</li>
+                            <li>Potência média e instantânea</li>
+                            <li>Rendimento</li>
+                        </ul>
+                    </li>
+                    <li>Impulso, quantidade de movimento e colisões
+                        <ul>
+                            <li>Quantidade de movimento</li>
+                            <li>Impulso</li>
+                            <li>Teorema do impulso</li>
+                            <li>Conservação da quantidade de movimento</li>
+                            <li>Centro de massa</li>
+                            <li>Colisão elástica</li>
+                            <li>Colisão inelástica</li>
+                            <li>Colisão perfeitamente inelástica</li>
+                            <li>Coeficiente de restituição</li>
+                            <li>Explosões e recuos</li>
+                        </ul>
+                    </li>
+                    <li>Estática
+                        <ul>
+                            <li>Equilíbrio de ponto material</li>
+                            <li>Momento de uma força</li>
+                            <li>Torque</li>
+                            <li>Binário</li>
+                            <li>Equilíbrio de corpos extensos</li>
+                            <li>Centro de gravidade</li>
+                            <li>Tipos de equilíbrio</li>
+                            <li>Máquinas simples</li>
+                            <li>Alavancas</li>
+                        </ul>
+                    </li>
+                    <li>Gravitação
+                        <ul>
+                            <li>Lei da gravitação universal</li>
+                            <li>Campo gravitacional</li>
+                            <li>Energia potencial gravitacional</li>
+                            <li>Potencial gravitacional</li>
+                            <li>Aceleração da gravidade</li>
+                            <li>Leis de Kepler</li>
+                            <li>Velocidade orbital</li>
+                            <li>Período orbital</li>
+                            <li>Satélites</li>
+                            <li>Velocidade de escape</li>
+                            <li>Variação de g com altitude e profundidade</li>
+                        </ul>
+                    </li>
+                    <li>Hidrostática
+                        <ul>
+                            <li>Densidade</li>
+                            <li>Pressão</li>
+                            <li>Pressão atmosférica</li>
+                            <li>Lei de Stevin</li>
+                            <li>Vasos comunicantes</li>
+                            <li>Princípio de Pascal</li>
+                            <li>Prensa hidráulica</li>
+                            <li>Princípio de Arquimedes</li>
+                            <li>Empuxo</li>
+                            <li>Flutuação</li>
+                            <li>Peso aparente</li>
+                        </ul>
+                    </li>
+                    <li>Hidrodinâmica
+                        <ul>
+                            <li>Vazão</li>
+                            <li>Equação da continuidade</li>
+                            <li>Equação de Bernoulli</li>
+                            <li>Teorema de Torricelli</li>
+                            <li>Efeito Venturi</li>
+                        </ul>
+                    </li>
+                    <li>Movimento harmônico simples
+                        <ul>
+                            <li>Equação do MHS</li>
+                            <li>Posição, velocidade e aceleração</li>
+                            <li>Força restauradora</li>
+                            <li>Energia no MHS</li>
+                            <li>Sistema massa–mola</li>
+                            <li>Pêndulo simples</li>
+                            <li>Pêndulo físico</li>
+                            <li>Associação de molas</li>
+                        </ul>
+                    </li>
+                    <li>Ondulatória
+                        <ul>
+                            <li>Classificação das ondas</li>
+                            <li>Frequência, período e comprimento de onda</li>
+                            <li>Velocidade de propagação</li>
+                            <li>Equação fundamental da onda</li>
+                            <li>Função de onda</li>
+                            <li>Reflexão</li>
+                            <li>Refração</li>
+                            <li>Difração</li>
+                            <li>Polarização</li>
+                            <li>Interferência</li>
+                            <li>Princípio da superposição</li>
+                            <li>Ondas estacionárias</li>
+                            <li>Cordas vibrantes</li>
+                            <li>Harmônicos</li>
+                            <li>Velocidade em cordas</li>
+                        </ul>
+                    </li>
+                    <li>Acústica
+                        <ul>
+                            <li>Velocidade do som</li>
+                            <li>Altura, intensidade e timbre</li>
+                            <li>Intensidade sonora</li>
+                            <li>Nível sonoro em decibéis</li>
+                            <li>Eco e reverberação</li>
+                            <li>Tubos sonoros abertos</li>
+                            <li>Tubos sonoros fechados</li>
+                            <li>Batimentos</li>
+                            <li>Ressonância</li>
+                            <li>Efeito Doppler</li>
+                        </ul>
+                    </li>
+                    <li>Termologia
+                        <ul>
+                            <li>Lei de Stefan–Boltzmann</li>
+                        </ul>
+                    </li>
+                    <li>Gases e termodinâmica
+                        <ul>
+                            <li>Mistura de gases</li>
+                            <li>Teoria cinética dos gases</li>
+                            <li>Entropia</li>
+                        </ul>
+                    </li>
+                    <li>Óptica física
+                        <ul>
+                            <li>Natureza ondulatória da luz</li>
+                            <li>Interferência luminosa</li>
+                            <li>Experiência de Young</li>
+                            <li>Difração da luz</li>
+                            <li>Polarização da luz</li>
+                        </ul>
+                    </li>
+                    <li>Eletrostática
+                        <ul>
+                            <li>Trabalho da força elétrica</li>
+                            <li>Energia potencial elétrica</li>
+                            <li>Potencial elétrico</li>
+                            <li>Superfícies equipotenciais</li>
+                            <li>Equilíbrio eletrostático</li>
+                            <li>Poder das pontas</li>
+                            <li>Blindagem eletrostática</li>
+                            <li>Lei de Gauss</li>
+                            <li>Campo de distribuições simétricas</li>
+                            <li>Capacitores</li>
+                            <li>Capacitância</li>
+                            <li>Capacitor plano</li>
+                            <li>Associação em série</li>
+                            <li>Associação em paralelo</li>
+                            <li>Dielétricos</li>
+                            <li>Energia armazenada</li>
+                            <li>Força entre placas</li>
+                            <li>Capacitor parcialmente preenchido</li>
+                            <li>Circuito RC básico</li>
+                        </ul>
+                    </li>
+                    <li>Eletrodinâmica
+                        <ul>
+                            <li>Corrente elétrica</li>
+                            <li>Resistência elétrica</li>
+                            <li>Primeira lei de Ohm</li>
+                            <li>Segunda lei de Ohm</li>
+                            <li>Dependência da resistência com a temperatura</li>
+                            <li>Associação de resistores em série</li>
+                            <li>Associação de resistores em paralelo</li>
+                            <li>Associação mista</li>
+                            <li>Potência elétrica</li>
+                            <li>Energia elétrica</li>
+                            <li>Efeito Joule</li>
+                            <li>Geradores</li>
+                            <li>Força eletromotriz</li>
+                            <li>Resistência interna</li>
+                            <li>Receptores</li>
+                            <li>Equação do circuito</li>
+                            <li>Leis de Kirchhoff</li>
+                            <li>Ponte de Wheatstone</li>
+                            <li>Medidores elétricos</li>
+                            <li>Curto-circuito</li>
+                        </ul>
+                    </li>
+                    <li>Magnetismo
+                        <ul>
+                            <li>Ímãs e campo magnético</li>
+                            <li>Força magnética sobre carga</li>
+                            <li>Movimento de carga em campo magnético</li>
+                            <li>Raio e período da trajetória</li>
+                            <li>Seletor de velocidades</li>
+                            <li>Espectrômetro de massa</li>
+                            <li>Força magnética sobre fio</li>
+                            <li>Torque sobre espira</li>
+                            <li>Campo de fio retilíneo</li>
+                            <li>Campo de espira circular</li>
+                            <li>Campo de solenoide</li>
+                            <li>Lei de Ampère</li>
+                            <li>Força entre fios paralelos</li>
+                        </ul>
+                    </li>
+                    <li>Indução eletromagnética
+                        <ul>
+                            <li>Fluxo magnético</li>
+                            <li>Lei de Faraday</li>
+                            <li>Lei de Lenz</li>
+                            <li>Força eletromotriz induzida</li>
+                            <li>Barra condutora em movimento</li>
+                            <li>Correntes de Foucault</li>
+                            <li>Autoindução</li>
+                            <li>Indutância</li>
+                            <li>Energia do indutor</li>
+                            <li>Transformadores</li>
+                            <li>Geradores de corrente alternada</li>
+                        </ul>
+                    </li>
+                </ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="final-cta">
+    <div class="container">
+        <h2>Pronto para destravar em Matemática e Física?</h2>
+        <p>Fale comigo, conte o que está difícil e descubra como o acompanhamento do Lúmion pode ajudar no seu
+            aprendizado.</p>
+        <a class="btn btn--gold" href="#"
+            data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+            target="_blank" rel="noopener">Falar sobre as aulas pelo WhatsApp</a>
+    </div>
+</section>

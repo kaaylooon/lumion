@@ -1,0 +1,18 @@
+---
+layout: lumion-base
+mathjax: true
+---
+<div class="page">
+    <div class="container">
+        <a class="back-link" href="{{ site.baseurl }}/exercicios/">
+            ← Voltar
+        </a>
+
+        <h1>{{ page.title | escape }}</h1>
+        {% if page.nivel %}<p class="lead">{{ page.nivel }}</p>{% endif %}
+
+        <div class="post-content">
+            {{ content }}
+        </div>
+    </div>
+</div>

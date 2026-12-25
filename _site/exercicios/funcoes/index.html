@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Funções — Lúmion</title>
+    <meta name="description"
+        content="Aulas particulares on-line de Matemática e Física para estudantes do Ensino Médio e Fundamental. Professor medalhista em olimpíadas (OBMEP, OBF, OBLI).">
+    <meta name="author" content="Kaylon Souza Gomes">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="http://localhost:4000/exercicios/funcoes/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title"
+        content="Funções — Lúmion">
+    <meta property="og:description"
+        content="Aulas on-line para o Ensino Médio com acompanhamento individual, diagnóstico e exercícios direcionados.">
+    <meta property="og:url" content="http://localhost:4000/exercicios/funcoes/">
+    <meta property="og:site_name" content="Lúmion">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230a0a0a'/%3E%3Ctext x='50' y='74' font-size='64' font-family='Georgia,serif' fill='%23ffffff' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/lumion.css">
+    <script src="/assets/lumion.js" defer></script>
+
+    
+
+<script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [
+                ['$', '$'],
+                ['\\(', '\\)']
+            ],
+            displayMath: [
+                ['$$', '$$'],
+                ['\\[', '\\]']
+            ],
+            processEscapes: true
+        },
+        chtml: {
+            scale: 1
+        }
+    };
+</script>
+<script
+    id="MathJax-script"
+    defer
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js">
+</script>    
+</head>
+
+<body>
+    <header class="header">
+    <div class="header__inner">
+        <a class="logo" href="/#inicio" aria-label="Lúmion — início">
+            <span class="logo__mark" aria-hidden="true">L</span> LÚMION
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Navegação principal">
+            <a href="/#como-funciona">Método</a>
+            <a href="/#modalidades">Modalidades</a>
+            <a href="/#professor">Professor</a>
+            <a href="/#faq">FAQ</a>
+            <a href="/#disciplinas">Conteúdos</a>
+            <a href="/exercicios/">Exercícios</a>
+            <a href="/#contato">Contato</a>
+            <a class="btn btn--gold header__cta" href="#"
+                data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+                target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </nav>
+
+        <a class="btn btn--gold header-cta-desktop" href="#"
+            data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+            target="_blank" rel="noopener">Falar no WhatsApp</a>
+
+        <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+
+    <main>
+        <div class="page">
+    <div class="container">
+        <a class="back-link" href="/exercicios/">
+            ← Voltar
+        </a>
+
+        <h1>Funções</h1>
+        <p class="lead">Ensino Médio — 1º ano</p>
+
+        <div class="post-content">
+            <h2 id="exercício-11">Exercício 11</h2>
+
+<p>Sejam as funções afins $f(x) = (a+1)x+b$ e $g(x)=3x-2$. Sabendo que $f(-1)=g(-1)$ e $f(2)=g(2)$, determine os valores de $a$ e $b$. Em seguida, justifique por que as duas funções são iguais para todo $x\in\mathbb{R}$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Utilizando a primeira condição:
+
+$$
+f(-1)=g(-1)
+$$
+
+$$
+-(a+1)+b=-5
+$$
+
+$$
+b-a=-4
+\tag{1}
+$$
+
+Utilizando a segunda condição:
+
+$$
+f(2)=g(2)
+$$
+
+$$
+2(a+1)+b=4
+$$
+
+$$
+2a+b=2
+\tag{2}
+$$
+
+De (1), temos $b=a-4$. Substituindo em (2):
+
+$$
+2a+a-4=2
+$$
+
+$$
+3a=6\implies a=2
+$$
+
+Consequentemente, $b=-2$.
+
+Portanto:
+
+$$
+f(x)=3x-2=g(x)
+$$
+
+**Ideia essencial:** duas funções afins que assumem o mesmo valor em dois pontos distintos são necessariamente iguais em todo o domínio. Isso ocorre porque uma função afim é determinada por dois pontos distintos de seu gráfico.
+
+</details>
+
+<h2 id="exercício-12">Exercício 12</h2>
+
+<p>Considere as funções:</p>
+
+\[f(x)=\sqrt{5-x}\]
+
+\[g(x)=\frac{1}{x-1}\]
+
+<p>Determine os domínios das funções compostas $(f\circ g)(x)$ e $(g\circ f)(x)$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Primeiramente:
+
+$$
+(f\circ g)(x)=\sqrt{5-\frac{1}{x-1}}
+$$
+
+Para que essa expressão esteja definida, precisamos de:
+
+$$
+x\neq 1
+$$
+
+e
+
+$$
+5-\frac{1}{x-1}\geq 0
+$$
+
+Colocando em uma única fração:
+
+$$
+\frac{5x-6}{x-1}\geq 0
+$$
+
+Os pontos críticos são $x=1$ e $x=\frac65$.
+
+Analisando os sinais:
+
+- Para $x&lt;1$, a fração é positiva.
+- Para $1&lt;x&lt;\frac65$, a fração é negativa.
+- Para $x\geq\frac65$, a fração é não negativa.
+
+Logo:
+
+$$
+D(f\circ g)=(-\infty,1)\cup
+\left[\frac65,+\infty\right)
+$$
+
+Agora, analisemos a segunda composição:
+
+$$
+(g\circ f)(x)=
+\frac{1}{\sqrt{5-x}-1}
+$$
+
+A raiz exige:
+
+$$
+5-x\geq0\implies x\leq5
+$$
+
+Além disso, o denominador não pode ser nulo:
+
+$$
+\sqrt{5-x}-1\neq0
+$$
+
+$$
+\sqrt{5-x}\neq1
+$$
+
+$$
+x\neq4
+$$
+
+Portanto:
+
+$$
+D(g\circ f)=(-\infty,4)\cup(4,5]
+$$
+
+**Ideia essencial:** o domínio de uma composição deve respeitar simultaneamente as restrições da função interna e as condições exigidas pela função externa. Não basta simplesmente calcular a expressão algébrica da composição.
+
+</details>
+
+<h2 id="exercício-13">Exercício 13</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\setminus\{-3\}\to\mathbb{R}\]
+
+\[f(x)=\frac{2x-1}{x+3}\]
+
+<p>Determine seu conjunto imagem. Justifique sua resposta utilizando a definição de imagem de uma função.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Para determinar a imagem, procuramos os valores de $y$ para os quais existe algum $x$ no domínio satisfazendo:
+
+$$
+y=\frac{2x-1}{x+3}
+$$
+
+Isolando $x$:
+
+$$
+y(x+3)=2x-1
+$$
+
+$$
+yx+3y=2x-1
+$$
+
+$$
+x(y-2)=-1-3y
+$$
+
+Se $y\neq2$, podemos escrever:
+
+$$
+x=\frac{-1-3y}{y-2}
+$$
+
+Portanto, para todo $y\neq2$, existe um valor real de $x$ que produz essa imagem.
+
+Entretanto, se $y=2$:
+
+$$
+2=\frac{2x-1}{x+3}
+$$
+
+$$
+2x+6=2x-1
+$$
+
+Essa igualdade é impossível.
+
+Assim, o valor $2$ não pertence à imagem da função.
+
+Concluímos que:
+
+$$
+\boxed{\operatorname{Im}(f)=\mathbb{R}\setminus\{2\}}
+$$
+
+**Ideia essencial:** para determinar a imagem de uma função racional, uma estratégia eficiente é escrever $y=f(x)$ e investigar quais valores de $y$ permitem isolar $x$ sem gerar contradições.
+
+</details>
+
+<h2 id="exercício-14">Exercício 14</h2>
+
+<p>Considere a função:</p>
+
+\[f(x)=x^2-6x+5\]
+
+<p>Resolva a equação:</p>
+
+\[f(x)=f(6-x)\]
+
+<p>Explique geometricamente por que o resultado encontrado está relacionado ao gráfico da função.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Substituindo $6-x$ na função:
+
+$$
+f(6-x)=(6-x)^2-6(6-x)+5
+$$
+
+Desenvolvendo:
+
+$$
+f(6-x)=36-12x+x^2-36+6x+5
+$$
+
+$$
+f(6-x)=x^2-6x+5
+$$
+
+Portanto:
+
+$$
+f(6-x)=f(x)
+$$
+
+A igualdade é verdadeira para qualquer número real.
+
+Logo:
+
+$$
+\boxed{S=\mathbb{R}}
+$$
+
+Geometricamente, a parábola possui eixo de simetria na reta $x=3$.
+
+Os números $x$ e $6-x$ são simétricos em relação a esse eixo. Consequentemente, produzem a mesma ordenada.
+
+**Ideia essencial:** uma função quadrática não precisa ser injetora. Em particular, pontos simétricos em relação ao eixo de uma parábola possuem a mesma imagem.
+
+</details>
+
+<h2 id="exercício-15">Exercício 15</h2>
+
+<p>Considere a família de funções:</p>
+
+\[f_a:\mathbb{R}\to\mathbb{R}\]
+
+\[f_a(x)=ax-4\]
+
+<p>Classifique $f_a$ quanto à injetividade, sobrejetividade e bijetividade, considerando todos os possíveis valores do parâmetro real $a$.</p>
+
+<p>Quando existir, determine também a função inversa.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**Caso 1: $a\neq0$.**
+
+Para verificar a injetividade, suponha que:
+
+$$
+f_a(x_1)=f_a(x_2)
+$$
+
+Então:
+
+$$
+ax_1-4=ax_2-4
+$$
+
+$$
+a(x_1-x_2)=0
+$$
+
+Como $a\neq0$:
+
+$$
+x_1=x_2
+$$
+
+Portanto, a função é injetora.
+
+Para verificar a sobrejetividade, considere qualquer $y\in\mathbb{R}$:
+
+$$
+y=ax-4
+$$
+
+Isolando $x$:
+
+$$
+x=\frac{y+4}{a}
+$$
+
+Como $a\neq0$, esse valor existe e pertence a $\mathbb{R}$ para qualquer $y$ real.
+
+Portanto, a função também é sobrejetora.
+
+Logo, para $a\neq0$, a função é bijetora.
+
+Sua inversa é:
+
+$$
+\boxed{f_a^{-1}(x)=\frac{x+4}{a}}
+$$
+
+**Caso 2: $a=0$.**
+
+Nesse caso:
+
+$$
+f_0(x)=-4
+$$
+
+A função é constante. Portanto, elementos distintos do domínio possuem a mesma imagem.
+
+Além disso:
+
+$$
+\operatorname{Im}(f_0)=\{-4\}
+$$
+
+Logo, ela não é injetora nem sobrejetora.
+
+**Conclusão:**
+
+- Se $a\neq0$, a função é bijetora.
+- Se $a=0$, a função não é injetora nem sobrejetora.
+
+**Ideia essencial:** os coeficientes e os conjuntos de partida e chegada determinam as propriedades de uma função. Uma mesma expressão algébrica pode ter classificações diferentes dependendo do parâmetro e do contradomínio.
+
+</details>
+
+<h2 id="exercício-16">Exercício 16</h2>
+
+<p>Considere a função definida por partes:</p>
+
+\[f(x)=
+\begin{cases}
+x+2, &amp; x&lt;1\\
+x^2, &amp; x\geq1
+\end{cases}\]
+
+<p>Determine:</p>
+
+<p>a) O domínio da função.</p>
+
+<p>b) O conjunto imagem.</p>
+
+<p>c) O conjunto de zeros da função.</p>
+
+<p>d) Verifique se a função é injetora.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Domínio**
+
+As duas expressões estão definidas para todos os valores de seus respectivos intervalos.
+
+Como os intervalos $x&lt;1$ e $x\geq1$ cobrem todos os números reais:
+
+$$
+D(f)=\mathbb{R}
+$$
+
+**b) Imagem**
+
+Na primeira parte:
+
+$$
+f(x)=x+2,\quad x&lt;1
+$$
+
+Como $x&lt;1$, temos:
+
+$$
+f(x)&lt;3
+$$
+
+Logo, a imagem dessa parte é:
+
+$$
+(-\infty,3)
+$$
+
+Na segunda parte:
+
+$$
+f(x)=x^2,\quad x\geq1
+$$
+
+Como $x\geq1$, temos:
+
+$$
+f(x)\geq1
+$$
+
+Logo, sua imagem é:
+
+$$
+[1,+\infty)
+$$
+
+Unindo os dois conjuntos:
+
+$$
+\operatorname{Im}(f)=
+(-\infty,3)\cup[1,+\infty)
+$$
+
+Portanto:
+
+$$
+\boxed{\operatorname{Im}(f)=\mathbb{R}}
+$$
+
+**c) Zeros**
+
+Na primeira parte:
+
+$$
+x+2=0\implies x=-2
+$$
+
+Esse valor é válido, pois $-2&lt;1$.
+
+Na segunda parte:
+
+$$
+x^2=0\implies x=0
+$$
+
+Entretanto, $0$ não satisfaz a condição $x\geq1$.
+
+Portanto:
+
+$$
+\boxed{Z(f)=\{-2\}}
+$$
+
+**d) Injetividade**
+
+Observe que:
+
+$$
+f(0)=2
+$$
+
+e
+
+$$
+f(\sqrt2)=2
+$$
+
+Como $0\neq\sqrt2$, mas $f(0)=f(\sqrt2)$, a função não é injetora.
+
+**Ideia essencial:** em funções definidas por partes, cada expressão deve ser analisada respeitando seu intervalo de validade. Uma solução algébrica que não pertence ao intervalo correspondente deve ser descartada.
+
+</details>
+
+<h2 id="exercício-17">Exercício 17</h2>
+
+<p>Um estudante precisa resolver a equação:</p>
+
+\[|x-1|+|x+2|=k\]
+
+<p>Determine, em função do parâmetro real $k$, a quantidade de soluções reais distintas da equação.</p>
+
+<p>Quando houver soluções, determine-as explicitamente.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+A expressão representa a soma das distâncias de um número real $x$ aos pontos $1$ e $-2$ da reta real.
+
+Pela desigualdade triangular, essa soma nunca pode ser menor que a distância entre os dois pontos:
+
+$$
+|1-(-2)|=3
+$$
+
+Portanto:
+
+$$
+|x-1|+|x+2|\geq3
+$$
+
+A igualdade ocorre quando:
+
+$$
+-2\leq x\leq1
+$$
+
+Analisemos os casos.
+
+**Caso 1: $k&lt;3$.**
+
+Como a expressão é sempre maior ou igual a $3$, não existem soluções.
+
+**Caso 2: $k=3$.**
+
+A igualdade ocorre para qualquer valor no intervalo:
+
+$$
+\boxed{S=[-2,1]}
+$$
+
+Nesse caso, existem infinitas soluções.
+
+**Caso 3: $k&gt;3$.**
+
+As soluções estarão fora do intervalo $[-2,1]$.
+
+Para $x&lt;-2$:
+
+$$
+|x-1|+|x+2|=1-x-x-2
+$$
+
+$$
+1-2x=k
+$$
+
+$$
+x=\frac{1-k}{2}
+$$
+
+Para $x&gt;1$:
+
+$$
+|x-1|+|x+2|=x-1+x+2
+$$
+
+$$
+2x+1=k
+$$
+
+$$
+x=\frac{k-1}{2}
+$$
+
+Portanto, existem duas soluções:
+
+$$
+\boxed{x_1=\frac{1-k}{2}}
+$$
+
+$$
+\boxed{x_2=\frac{k-1}{2}}
+$$
+
+**Conclusão:**
+
+- $k&lt;3$: nenhuma solução.
+- $k=3$: infinitas soluções.
+- $k&gt;3$: duas soluções distintas.
+
+**Ideia essencial:** antes de desenvolver expressões com módulo, procure identificar o significado geométrico da expressão. Nesse caso, a desigualdade triangular resolve boa parte do problema sem necessidade de cálculos extensos.
+
+</details>
+
+<h2 id="exercício-18">Exercício 18</h2>
+
+<p>Determine o conjunto imagem da função:</p>
+
+\[f:\mathbb{R}\to\mathbb{R}\]
+
+\[f(x)=|x-2|+|x+1|\]
+
+<p>Identifique também todos os valores de $x$ nos quais a função assume seu valor mínimo.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Os módulos mudam de expressão nos pontos:
+
+$$
+x=-1\quad\text{e}\quad x=2
+$$
+
+Analisaremos três intervalos.
+
+**1º caso: $x&lt;-1$.**
+
+$$
+f(x)=2-x-x-1
+$$
+
+$$
+f(x)=1-2x
+$$
+
+Nesse intervalo, os valores da função são maiores que $3$.
+
+**2º caso: $-1\leq x\leq2$.**
+
+$$
+f(x)=2-x+x+1
+$$
+
+$$
+f(x)=3
+$$
+
+**3º caso: $x&gt;2$.**
+
+$$
+f(x)=x-2+x+1
+$$
+
+$$
+f(x)=2x-1
+$$
+
+Nesse intervalo, os valores da função também são maiores que $3$.
+
+Portanto, o menor valor possível é $3$, alcançado para todos os valores de $x$ pertencentes ao intervalo $[-1,2]$.
+
+Como a função assume todos os valores maiores que $3$ nos intervalos externos:
+
+$$
+\boxed{\operatorname{Im}(f)=[3,+\infty)}
+$$
+
+O conjunto dos minimizadores é:
+
+$$
+\boxed{[-1,2]}
+$$
+
+**Ideia essencial:** a imagem de uma função não precisa ser um conjunto de valores isolados. Em funções envolvendo módulos, intervalos inteiros podem corresponder ao mesmo valor mínimo.
+
+</details>
+
+<h2 id="exercício-19">Exercício 19</h2>
+
+<p>Considere a função:</p>
+
+\[f(x)=-2(x-3)^2+8\]
+
+<p>Determine:</p>
+
+<p>a) As coordenadas do vértice.</p>
+
+<p>b) O conjunto imagem.</p>
+
+<p>c) Os zeros da função.</p>
+
+<p>d) Os intervalos em que a função é crescente e decrescente.</p>
+
+<p>e) O valor máximo assumido pela função.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+A função já está escrita na forma canônica:
+
+$$
+f(x)=a(x-h)^2+k
+$$
+
+Comparando:
+
+$$
+a=-2,\quad h=3,\quad k=8
+$$
+
+**a) Vértice**
+
+$$
+\boxed{V=(3,8)}
+$$
+
+**b) Imagem**
+
+Como $a&lt;0$, a parábola possui concavidade voltada para baixo.
+
+Portanto, o valor máximo é $8$, e a imagem é:
+
+$$
+\boxed{\operatorname{Im}(f)=(-\infty,8]}
+$$
+
+**c) Zeros**
+
+$$
+-2(x-3)^2+8=0
+$$
+
+$$
+(x-3)^2=4
+$$
+
+$$
+x-3=\pm2
+$$
+
+Logo:
+
+$$
+\boxed{x_1=1,\quad x_2=5}
+$$
+
+**d) Crescimento e decrescimento**
+
+A função cresce até atingir o vértice e depois decresce.
+
+- Crescente em $(-\infty,3]$.
+- Decrescente em $[3,+\infty)$.
+
+**e) Valor máximo**
+
+$$
+\boxed{f_{\max}=8}
+$$
+
+O valor máximo é atingido quando $x=3$.
+
+**Ideia essencial:** a forma canônica de uma função quadrática revela diretamente seu vértice, sua imagem e seu comportamento de crescimento.
+
+</details>
+
+<h2 id="exercício-20">Exercício 20</h2>
+
+<p>Considere a função maior inteiro:</p>
+
+\[f(x)=\lfloor x\rfloor\]
+
+<p>Resolva a equação:</p>
+
+\[\lfloor x\rfloor+\lfloor2-x\rfloor=1\]
+
+<p>Determine também o conjunto solução.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+A expressão $\lfloor x\rfloor$ representa o maior número inteiro menor ou igual a $x$.
+
+Vamos separar os casos em que $x$ é inteiro e não inteiro.
+
+**Caso 1: $x\in\mathbb{Z}$.**
+
+Como $2-x$ também é inteiro:
+
+$$
+\lfloor x\rfloor+\lfloor2-x\rfloor
+=x+2-x=2
+$$
+
+Portanto, nenhum número inteiro satisfaz a equação.
+
+**Caso 2: $x\notin\mathbb{Z}$.**
+
+Seja:
+
+$$
+n=\lfloor x\rfloor
+$$
+
+Como $x$ não é inteiro:
+
+$$
+n&lt;x&lt;n+1
+$$
+
+Subtraindo todos os termos de $2$:
+
+$$
+1-n&lt;2-x&lt;2-n
+$$
+
+Consequentemente:
+
+$$
+\lfloor2-x\rfloor=1-n
+$$
+
+Logo:
+
+$$
+\lfloor x\rfloor+\lfloor2-x\rfloor
+=n+1-n=1
+$$
+
+Portanto, todos os números reais não inteiros satisfazem a equação.
+
+O conjunto solução é:
+
+$$
+\boxed{S=\mathbb{R}\setminus\mathbb{Z}}
+$$
+
+**Ideia essencial:** funções definidas por partes ou por intervalos exigem atenção aos extremos. Uma análise baseada apenas em exemplos numéricos pode ocultar propriedades que valem para infinitos intervalos.
+
+</details>
+
+<h2 id="exercício-21">Exercício 21</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\to\mathbb{R}\]
+
+\[f(x)=x^3+x\]
+
+<p>Demonstre que a função é bijetora.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Precisamos demonstrar duas propriedades: injetividade e sobrejetividade.
+
+**1) Injetividade**
+
+Suponha que:
+
+$$
+f(x_1)=f(x_2)
+$$
+
+Então:
+
+$$
+x_1^3+x_1=x_2^3+x_2
+$$
+
+Reorganizando:
+
+$$
+x_1^3-x_2^3+x_1-x_2=0
+$$
+
+Colocando $(x_1-x_2)$ em evidência:
+
+$$
+(x_1-x_2)(x_1^2+x_1x_2+x_2^2+1)=0
+$$
+
+Observe que:
+
+$$
+x_1^2+x_1x_2+x_2^2+1
+$$
+
+é sempre positivo, pois:
+
+$$
+x_1^2+x_1x_2+x_2^2
+=
+\left(x_1+\frac{x_2}{2}\right)^2
++\frac{3x_2^2}{4}
+\geq0
+$$
+
+Assim, o segundo fator nunca é nulo.
+
+Consequentemente:
+
+$$
+x_1-x_2=0
+$$
+
+$$
+x_1=x_2
+$$
+
+Portanto, a função é injetora.
+
+**2) Sobrejetividade**
+
+Considere qualquer número real $y$.
+
+Precisamos mostrar que existe $x\in\mathbb{R}$ tal que:
+
+$$
+x^3+x=y
+$$
+
+Defina:
+
+$$
+h(x)=x^3+x-y
+$$
+
+Essa função é polinomial e, portanto, contínua em $\mathbb{R}$.
+
+Além disso:
+
+$$
+\lim_{x\to-\infty}h(x)=-\infty
+$$
+
+e
+
+$$
+\lim_{x\to+\infty}h(x)=+\infty
+$$
+
+Pelo teorema do valor intermediário, existe pelo menos um número real $x$ tal que:
+
+$$
+h(x)=0
+$$
+
+Portanto, para todo $y\in\mathbb{R}$ existe um $x\in\mathbb{R}$ com $f(x)=y$.
+
+Logo, a função é sobrejetora.
+
+Como é simultaneamente injetora e sobrejetora:
+
+$$
+\boxed{f\text{ é bijetora}}
+$$
+
+**Ideia essencial:** a injetividade pode ser demonstrada diretamente por fatoração. Já a sobrejetividade pode exigir uma análise do comportamento global da função, não apenas da manipulação algébrica.
+
+</details>
+
+<h2 id="exercício-22">Exercício 22</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\setminus\left\{-\frac32\right\}\to
+\mathbb{R}\setminus\left\{\frac12\right\}\]
+
+<p>definida por:</p>
+
+\[f(x)=\frac{x-1}{2x+3}\]
+
+<p>Determine a função inversa $f^{-1}(x)$ e verifique se ela é igual à função original.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Começamos fazendo:
+
+$$
+y=\frac{x-1}{2x+3}
+$$
+
+Multiplicando em cruz:
+
+$$
+2xy+3y=x-1
+$$
+
+Isolando os termos que possuem $x$:
+
+$$
+2xy-x=-1-3y
+$$
+
+$$
+x(2y-1)=-1-3y
+$$
+
+Portanto:
+
+$$
+x=\frac{-1-3y}{2y-1}
+$$
+
+Multiplicando numerador e denominador por $-1$:
+
+$$
+x=\frac{1+3y}{1-2y}
+$$
+
+Trocando $x$ por $y$, obtemos:
+
+$$
+\boxed{f^{-1}(x)=\frac{3x+1}{1-2x}}
+$$
+
+Observe que:
+
+$$
+f^{-1}(x)\neq f(x)
+$$
+
+em geral.
+
+De fato:
+
+$$
+\frac{3x+1}{1-2x}
+\neq
+\frac{x-1}{2x+3}
+$$
+
+Portanto, a função não é igual à sua inversa.
+
+Seu domínio é o conjunto imagem da função original:
+
+$$
+\boxed{
+D(f^{-1})=\mathbb{R}\setminus\left\{\frac12\right\}
+}
+$$
+
+**Ideia essencial:** o domínio da função inversa corresponde à imagem da função original, enquanto sua imagem corresponde ao domínio original.
+
+</details>
+
+<h2 id="exercício-23">Exercício 23</h2>
+
+<p>Uma função $f:\mathbb{R}\to\mathbb{R}$ satisfaz simultaneamente:</p>
+
+\[f(x)+f(-x)=2x^2\]
+
+<p>e</p>
+
+\[f(x)-f(-x)=6x\]
+
+<p>Determine a lei de formação de $f(x)$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Temos um sistema de duas equações:
+
+$$
+\begin{cases}
+f(x)+f(-x)=2x^2\\
+f(x)-f(-x)=6x
+\end{cases}
+$$
+
+Somando as equações:
+
+$$
+2f(x)=2x^2+6x
+$$
+
+Dividindo por $2$:
+
+$$
+\boxed{f(x)=x^2+3x}
+$$
+
+Podemos verificar a resposta substituindo $x$ por $-x$:
+
+$$
+f(-x)=x^2-3x
+$$
+
+Somando:
+
+$$
+f(x)+f(-x)=2x^2
+$$
+
+Subtraindo:
+
+$$
+f(x)-f(-x)=6x
+$$
+
+As duas condições são satisfeitas.
+
+**Ideia essencial:** quando uma relação funcional envolve simultaneamente $f(x)$ e $f(-x)$, uma estratégia eficiente é considerar as relações como um sistema de equações.
+
+</details>
+
+<h2 id="exercício-24">Exercício 24</h2>
+
+<p>Considere a família de funções:</p>
+
+\[f_a:\mathbb{R}\to\mathbb{R}\]
+
+\[f_a(x)=x^2+ax+1\]
+
+<p>Determine todos os valores de $a$ para os quais a função é:</p>
+
+<p>a) Par.</p>
+
+<p>b) Ímpar.</p>
+
+<p>c) Simultaneamente par e ímpar.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Primeiramente, calculamos:
+
+$$
+f_a(-x)=(-x)^2+a(-x)+1
+$$
+
+$$
+f_a(-x)=x^2-ax+1
+$$
+
+**a) Função par**
+
+A condição é:
+
+$$
+f_a(-x)=f_a(x)
+$$
+
+Assim:
+
+$$
+x^2-ax+1=x^2+ax+1
+$$
+
+$$
+-ax=ax
+$$
+
+Para que isso seja verdadeiro para todo $x$:
+
+$$
+\boxed{a=0}
+$$
+
+**b) Função ímpar**
+
+A condição é:
+
+$$
+f_a(-x)=-f_a(x)
+$$
+
+Logo:
+
+$$
+x^2-ax+1=-x^2-ax-1
+$$
+
+Simplificando:
+
+$$
+2x^2+2=0
+$$
+
+Essa igualdade não é verdadeira para todo número real $x$, independentemente do valor de $a$.
+
+Portanto, não existe valor real de $a$ que torne a função ímpar.
+
+**c) Simultaneamente par e ímpar**
+
+Uma função simultaneamente par e ímpar deve satisfazer:
+
+$$
+f(x)=f(-x)=-f(x)
+$$
+
+Consequentemente:
+
+$$
+f(x)=0
+$$
+
+para todo $x$ do domínio.
+
+Entretanto, a função dada nunca pode ser identicamente nula, pois seu coeficiente quadrático é $1$.
+
+Portanto, não existe valor de $a$ que satisfaça essa condição.
+
+**Conclusão:**
+
+- Par: $a=0$.
+- Ímpar: nenhum valor real de $a$.
+- Simultaneamente par e ímpar: nenhum valor real de $a$.
+
+**Ideia essencial:** uma propriedade funcional deve ser válida para todos os elementos do domínio. Verificar alguns valores particulares não é suficiente para demonstrá-la.
+
+</details>
+
+<h2 id="exercício-25">Exercício 25</h2>
+
+<p>Considere a função:</p>
+
+\[f:[-1,4]\to\mathbb{R}\]
+
+\[f(x)=x^2-4x+1\]
+
+<p>Determine seu conjunto imagem.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Completando quadrados:
+
+$$
+f(x)=x^2-4x+4-4+1
+$$
+
+$$
+f(x)=(x-2)^2-3
+$$
+
+Como $(x-2)^2\geq0$:
+
+$$
+f(x)\geq-3
+$$
+
+O valor mínimo ocorre quando:
+
+$$
+x=2
+$$
+
+Esse valor pertence ao domínio.
+
+Logo:
+
+$$
+f_{\min}=-3
+$$
+
+Para encontrar o máximo, precisamos analisar os extremos do intervalo e o comportamento da parábola.
+
+A função possui concavidade voltada para cima e vértice em $x=2$. Portanto, ela decresce até $x=2$ e cresce depois desse ponto.
+
+Calculando nos extremos:
+
+$$
+f(-1)=1+4+1=6
+$$
+
+$$
+f(4)=16-16+1=1
+$$
+
+O maior valor é $6$.
+
+Portanto:
+
+$$
+\boxed{\operatorname{Im}(f)=[-3,6]}
+$$
+
+**Ideia essencial:** o domínio pode ser um intervalo restrito, de modo que a imagem precisa considerar tanto a posição do vértice quanto os extremos do domínio.
+
+</details>
+
+<h2 id="exercício-26">Exercício 26</h2>
+
+<p>Considere as funções:</p>
+
+\[f(x)=2x-3\]
+
+\[g(x)=x^2+1\]
+
+<p>Resolva a equação:</p>
+
+\[(f\circ g)(x)=(g\circ f)(x)\]
+
+<p>Interprete o significado do resultado.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Primeiramente, calculamos as composições.
+
+$$
+(f\circ g)(x)=f(g(x))
+$$
+
+$$
+=2(x^2+1)-3
+$$
+
+$$
+=2x^2-1
+$$
+
+Agora:
+
+$$
+(g\circ f)(x)=g(f(x))
+$$
+
+$$
+=(2x-3)^2+1
+$$
+
+$$
+=4x^2-12x+10
+$$
+
+Igualando:
+
+$$
+2x^2-1=4x^2-12x+10
+$$
+
+Reorganizando:
+
+$$
+2x^2-12x+11=0
+$$
+
+Aplicando a fórmula de Bhaskara:
+
+$$
+x=\frac{12\pm\sqrt{144-88}}{4}
+$$
+
+$$
+x=\frac{12\pm\sqrt{56}}{4}
+$$
+
+Logo:
+
+$$
+\boxed{x=3\pm\frac{\sqrt{14}}{2}}
+$$
+
+**Interpretação:** encontramos os elementos do domínio nos quais as duas composições produzem exatamente o mesmo resultado.
+
+Isso não significa que as funções $f\circ g$ e $g\circ f$ sejam iguais. Elas apenas coincidem em dois pontos.
+
+**Ideia essencial:** a composição de funções não é, em geral, comutativa:
+
+$$
+f\circ g\neq g\circ f
+$$
+
+</details>
+
+<h2 id="exercício-27">Exercício 27</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\setminus\{1\}\to\mathbb{R}\setminus\{1\}\]
+
+<p>definida por:</p>
+
+\[f(x)=\frac{x+1}{x-1}\]
+
+<p>a) Demonstre que $f(f(x))=x$ para todo $x$ pertencente ao domínio.</p>
+
+<p>b) Determine a função inversa.</p>
+
+<p>c) Encontre todos os pontos fixos da função, isto é, os valores de $x$ para os quais $f(x)=x$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Composição da função consigo mesma**
+
+Temos:
+
+$$
+f(f(x))=
+\frac{\frac{x+1}{x-1}+1}
+{\frac{x+1}{x-1}-1}
+$$
+
+Simplificando o numerador:
+
+$$
+\frac{x+1+x-1}{x-1}
+=
+\frac{2x}{x-1}
+$$
+
+Simplificando o denominador:
+
+$$
+\frac{x+1-x+1}{x-1}
+=
+\frac{2}{x-1}
+$$
+
+Portanto:
+
+$$
+f(f(x))=
+\frac{\frac{2x}{x-1}}{\frac{2}{x-1}}
+$$
+
+$$
+\boxed{f(f(x))=x}
+$$
+
+**b) Função inversa**
+
+Como:
+
+$$
+f(f(x))=x
+$$
+
+a própria função é sua inversa:
+
+$$
+\boxed{f^{-1}(x)=\frac{x+1}{x-1}}
+$$
+
+A função é bijetora e é chamada de involução.
+
+**c) Pontos fixos**
+
+Precisamos resolver:
+
+$$
+\frac{x+1}{x-1}=x
+$$
+
+Multiplicando:
+
+$$
+x+1=x(x-1)
+$$
+
+$$
+x+1=x^2-x
+$$
+
+$$
+x^2-2x-1=0
+$$
+
+Pela fórmula de Bhaskara:
+
+$$
+x=\frac{2\pm\sqrt{4+4}}{2}
+$$
+
+$$
+\boxed{x=1\pm\sqrt2}
+$$
+
+Esses são os dois pontos fixos da função.
+
+**Ideia essencial:** uma função que satisfaz $f(f(x))=x$ em todo o domínio é sua própria inversa. Esse tipo de função possui propriedades interessantes relacionadas à bijetividade.
+
+</details>
+
+<h2 id="exercício-28">Exercício 28</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\to\mathbb{R}\]
+
+\[f(x)=(x-3)^2+2\]
+
+<p>a) Demonstre que a função não é injetora.</p>
+
+<p>b) Determine todos os pares de números reais distintos $(a,b)$ para os quais $f(a)=f(b)$.</p>
+
+<p>c) Interprete geometricamente o resultado.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Injetividade**
+
+Basta encontrar dois elementos distintos do domínio com a mesma imagem.
+
+Por exemplo:
+
+$$
+f(2)=(2-3)^2+2=3
+$$
+
+$$
+f(4)=(4-3)^2+2=3
+$$
+
+Como $2\neq4$, mas $f(2)=f(4)$, a função não é injetora.
+
+**b) Caracterização dos pares**
+
+Partimos de:
+
+$$
+f(a)=f(b)
+$$
+
+$$
+(a-3)^2+2=(b-3)^2+2
+$$
+
+$$
+(a-3)^2=(b-3)^2
+$$
+
+Utilizando a diferença de quadrados:
+
+$$
+[(a-3)-(b-3)][(a-3)+(b-3)]=0
+$$
+
+$$
+(a-b)(a+b-6)=0
+$$
+
+Logo:
+
+$$
+a=b
+$$
+
+ou
+
+$$
+a+b=6
+$$
+
+O exercício exige pares distintos. Portanto, devemos excluir o caso $a=b$.
+
+Assim:
+
+$$
+\boxed{a+b=6,\quad a\neq b}
+$$
+
+**c) Interpretação geométrica**
+
+A parábola possui eixo de simetria na reta $x=3$.
+
+Dois valores distintos e simétricos em relação a esse eixo produzem a mesma imagem.
+
+**Ideia essencial:** encontrar apenas um exemplo de duas entradas com a mesma saída é suficiente para refutar a injetividade. Entretanto, caracterizar todos esses pares exige resolver uma equação mais geral.
+
+</details>
+
+<h2 id="exercício-29">Exercício 29</h2>
+
+<p>Considere a função:</p>
+
+\[f(x)=x^2-4x+1\]
+
+<p>Para cada número real $m$, determine a quantidade de soluções reais distintas da equação:</p>
+
+\[f(x)=m\]
+
+<p>Classifique os resultados de acordo com o valor de $m$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Substituindo a expressão da função:
+
+$$
+x^2-4x+1=m
+$$
+
+Completando quadrados:
+
+$$
+x^2-4x+4=m+3
+$$
+
+$$
+(x-2)^2=m+3
+$$
+
+Como o quadrado de um número real nunca é negativo:
+
+$$
+m+3\geq0
+$$
+
+Portanto, se $m&lt;-3$, não existem soluções reais.
+
+Agora, analisamos os demais casos.
+
+**Caso 1: $m&lt;-3$.**
+
+$$
+\boxed{0\text{ soluções}}
+$$
+
+**Caso 2: $m=-3$.**
+
+$$
+(x-2)^2=0
+$$
+
+$$
+x=2
+$$
+
+Existe uma única solução real:
+
+$$
+\boxed{1\text{ solução}}
+$$
+
+**Caso 3: $m&gt;-3$.**
+
+$$
+x-2=\pm\sqrt{m+3}
+$$
+
+$$
+\boxed{x=2\pm\sqrt{m+3}}
+$$
+
+Existem duas soluções reais distintas.
+
+**Conclusão:**
+
+- $m&lt;-3$: nenhuma solução.
+- $m=-3$: uma solução.
+- $m&gt;-3$: duas soluções.
+
+**Ideia essencial:** resolver $f(x)=m$ equivale a investigar quantas vezes a reta horizontal $y=m$ intercepta o gráfico da função. O resultado está diretamente relacionado ao conjunto imagem e à geometria da parábola.
+
+</details>
+
+<h2 id="exercício-30">Exercício 30</h2>
+
+<p>Considere a função:</p>
+
+\[f:(0,+\infty)\to\mathbb{R}\]
+
+\[f(x)=x+\frac4x\]
+
+<p>a) Determine o conjunto imagem.</p>
+
+<p>b) Determine o valor mínimo da função e o elemento do domínio no qual ele ocorre.</p>
+
+<p>c) Resolva a equação $f(x)=5$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Imagem**
+
+Como $x&gt;0$, podemos utilizar a desigualdade entre a média aritmética e a média geométrica:
+
+$$
+\frac{x+\frac4x}{2}
+\geq
+\sqrt{x\cdot\frac4x}
+$$
+
+Logo:
+
+$$
+\frac{x+\frac4x}{2}\geq2
+$$
+
+Multiplicando por $2$:
+
+$$
+x+\frac4x\geq4
+$$
+
+Portanto:
+
+$$
+f(x)\geq4
+$$
+
+O valor $4$ é efetivamente atingido quando:
+
+$$
+x=\frac4x
+$$
+
+$$
+x^2=4
+$$
+
+Como $x&gt;0$:
+
+$$
+x=2
+$$
+
+Assim:
+
+$$
+\boxed{\operatorname{Im}(f)=[4,+\infty)}
+$$
+
+**b) Valor mínimo**
+
+O valor mínimo é:
+
+$$
+\boxed{f_{\min}=4}
+$$
+
+Ele ocorre em:
+
+$$
+\boxed{x=2}
+$$
+
+**c) Equação $f(x)=5$**
+
+$$
+x+\frac4x=5
+$$
+
+Multiplicando por $x$:
+
+$$
+x^2-5x+4=0
+$$
+
+Fatorando:
+
+$$
+(x-1)(x-4)=0
+$$
+
+Logo:
+
+$$
+\boxed{x=1\quad\text{ou}\quad x=4}
+$$
+
+**Ideia essencial:** desigualdades podem fornecer informações sobre a imagem de uma função sem exigir o estudo completo de seu gráfico.
+
+</details>
+
+<h2 id="exercício-31">Exercício 31</h2>
+
+<p>Resolva a equação:</p>
+
+\[|x-1|=2x+1\]
+
+<p>Determine todas as soluções reais e justifique por que as demais possibilidades devem ser descartadas.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Primeiramente, observe que o módulo é sempre não negativo:
+
+$$
+|x-1|\geq0
+$$
+
+Portanto, necessariamente:
+
+$$
+2x+1\geq0
+$$
+
+$$
+x\geq-\frac12
+$$
+
+Agora, analisamos os intervalos de definição do módulo.
+
+**Caso 1: $x\geq1$.**
+
+Nesse intervalo:
+
+$$
+|x-1|=x-1
+$$
+
+Assim:
+
+$$
+x-1=2x+1
+$$
+
+$$
+x=-2
+$$
+
+Entretanto, $-2$ não pertence ao intervalo $x\geq1$.
+
+Logo, essa solução deve ser descartada.
+
+**Caso 2: $-\frac12\leq x&lt;1$.**
+
+Nesse intervalo:
+
+$$
+|x-1|=1-x
+$$
+
+Assim:
+
+$$
+1-x=2x+1
+$$
+
+$$
+-3x=0
+$$
+
+$$
+x=0
+$$
+
+Esse valor pertence ao intervalo considerado.
+
+Portanto:
+
+$$
+\boxed{S=\{0\}}
+$$
+
+**Ideia essencial:** ao resolver equações com módulo, não basta encontrar raízes algébricas. Cada resultado deve satisfazer as condições do intervalo utilizado na abertura do módulo.
+
+</details>
+
+<h2 id="exercício-32">Exercício 32</h2>
+
+<p>Uma função $f:\mathbb{R}\to\mathbb{R}$ satisfaz:</p>
+
+\[f(x+1)=f(x)+2\]
+
+<p>para todo $x\in\mathbb{R}$.</p>
+
+<p>Sabendo que $f(0)=3$, determine:</p>
+
+<p>a) $f(1)$, $f(2)$ e $f(3)$.</p>
+
+<p>b) $f(-1)$, $f(-2)$ e $f(-3)$.</p>
+
+<p>c) Uma expressão geral para $f(n)$, sendo $n\in\mathbb{Z}$.</p>
+
+<p>d) É possível determinar unicamente $f\left(\frac12\right)$ com as informações fornecidas? Justifique.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Valores positivos**
+
+Sabemos que:
+
+$$
+f(0)=3
+$$
+
+Utilizando a relação funcional:
+
+$$
+f(1)=f(0)+2=5
+$$
+
+$$
+f(2)=f(1)+2=7
+$$
+
+$$
+f(3)=f(2)+2=9
+$$
+
+**b) Valores negativos**
+
+Substituindo $x=-1$:
+
+$$
+f(0)=f(-1)+2
+$$
+
+$$
+f(-1)=1
+$$
+
+Analogamente:
+
+$$
+f(-1)=f(-2)+2
+$$
+
+$$
+f(-2)=-1
+$$
+
+E:
+
+$$
+f(-3)=-3
+$$
+
+**c) Expressão geral**
+
+Observando o padrão:
+
+$$
+f(n)=3+2n
+$$
+
+para todo $n\in\mathbb{Z}$.
+
+Essa expressão pode ser demonstrada por indução para os inteiros positivos e pela aplicação sucessiva da relação para os inteiros negativos.
+
+Portanto:
+
+$$
+\boxed{f(n)=2n+3,\quad n\in\mathbb{Z}}
+$$
+
+**d) Determinação de $f\left(\frac12\right)$**
+
+Não é possível determinar esse valor unicamente.
+
+A relação funcional estabelece como os valores da função se relacionam quando seus argumentos diferem por uma unidade.
+
+Entretanto, ela não informa diretamente o valor da função em todos os números reais.
+
+Por exemplo, podemos considerar funções da forma:
+
+$$
+f(x)=2x+p(x)
+$$
+
+em que $p$ é uma função periódica de período $1$:
+
+$$
+p(x+1)=p(x)
+$$
+
+A condição $f(0)=3$ exige $p(0)=3$, mas não determina $p\left(\frac12\right)$.
+
+Assim, diferentes funções podem satisfazer todas as condições fornecidas e apresentar valores distintos em $\frac12$.
+
+**Ideia essencial:** uma relação funcional não necessariamente determina a função de maneira única. É fundamental distinguir o que pode ser deduzido das informações dadas daquilo que permanece indeterminado.
+
+</details>
+
+<h2 id="exercício-33">Exercício 33</h2>
+
+<p>Considere a função:</p>
+
+\[f(x)=(x-2)^2-3\]
+
+<p>a) Determine dois intervalos maximais nos quais a função é injetora.</p>
+
+<p>b) Restrinja o domínio de $f$ a cada um desses intervalos.</p>
+
+<p>c) Determine a função inversa em cada restrição.</p>
+
+<p>d) Compare os domínios e as imagens das funções inversas obtidas.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+A função é uma parábola com vértice:
+
+$$
+V=(2,-3)
+$$
+
+Como possui concavidade voltada para cima, ela decresce até o vértice e cresce após o vértice.
+
+Portanto, os dois intervalos maximais de injetividade são:
+
+$$
+I_1=(-\infty,2]
+$$
+
+$$
+I_2=[2,+\infty)
+$$
+
+**a) Primeira restrição**
+
+Consideramos:
+
+$$
+f_1:(-\infty,2]\to[-3,+\infty)
+$$
+
+Para encontrar a inversa:
+
+$$
+y=(x-2)^2-3
+$$
+
+$$
+y+3=(x-2)^2
+$$
+
+$$
+x-2=\pm\sqrt{y+3}
+$$
+
+Como o domínio da restrição exige $x\leq2$, escolhemos o sinal negativo:
+
+$$
+x=2-\sqrt{y+3}
+$$
+
+Logo:
+
+$$
+\boxed{f_1^{-1}(x)=2-\sqrt{x+3}}
+$$
+
+Seu domínio é $[-3,+\infty)$.
+
+**b) Segunda restrição**
+
+Agora:
+
+$$
+f_2:[2,+\infty)\to[-3,+\infty)
+$$
+
+Como o domínio exige $x\geq2$, escolhemos o sinal positivo:
+
+$$
+x=2+\sqrt{y+3}
+$$
+
+Logo:
+
+$$
+\boxed{f_2^{-1}(x)=2+\sqrt{x+3}}
+$$
+
+Seu domínio também é $[-3,+\infty)$.
+
+**Conclusão:**
+
+As duas restrições possuem a mesma imagem:
+
+$$
+[-3,+\infty)
+$$
+
+Consequentemente, as duas funções inversas possuem o mesmo domínio.
+
+Entretanto, suas expressões são diferentes:
+
+$$
+f_1^{-1}(x)=2-\sqrt{x+3}
+$$
+
+$$
+f_2^{-1}(x)=2+\sqrt{x+3}
+$$
+
+**Ideia essencial:** uma função não injetora pode se tornar bijetora quando seu domínio é restringido adequadamente. Uma mesma função original pode, assim, originar diferentes funções inversas.
+
+</details>
+
+<h2 id="exercício-34">Exercício 34</h2>
+
+<p>Considere os conjuntos:</p>
+
+\[A=\{-1,0,1\}\]
+
+<p>e</p>
+
+\[B=\mathbb{R}\]
+
+<p>Seja $R$ uma relação de $A$ em $B$ definida por:</p>
+
+\[R=\{(x,y)\in A\times B\mid y^2=x\}\]
+
+<p>Essa relação representa uma função de $A$ em $B$? Justifique utilizando a definição de função.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Para que uma relação seja uma função de $A$ em $B$, cada elemento do conjunto $A$ deve estar associado a exatamente um elemento de $B$.
+
+Vamos analisar cada elemento de $A$.
+
+**Para $x=-1$:**
+
+$$
+y^2=-1
+$$
+
+Não existe número real que satisfaça essa igualdade.
+
+Portanto, $-1$ não possui imagem.
+
+**Para $x=0$:**
+
+$$
+y^2=0
+$$
+
+$$
+y=0
+$$
+
+Existe exatamente uma imagem.
+
+**Para $x=1$:**
+
+$$
+y^2=1
+$$
+
+$$
+y=\pm1
+$$
+
+Existem duas imagens distintas.
+
+Portanto, a relação não satisfaz a definição de função.
+
+Isso ocorre por dois motivos:
+
+1. O elemento $-1$ não possui imagem.
+2. O elemento $1$ possui duas imagens distintas.
+
+Logo:
+
+$$
+\boxed{R\text{ não representa uma função de }A\text{ em }B}
+$$
+
+**Ideia essencial:** para ser função, cada elemento do domínio deve possuir exatamente uma imagem. Não basta que a relação apresente uma regra algébrica bem definida.
+
+</details>
+
+<h2 id="exercício-35">Exercício 35</h2>
+
+<p>Considere as funções:</p>
+
+\[f(x)=x^2-1\]
+
+\[g(x)=2x+2\]
+
+<p>Determine todos os pontos de interseção dos gráficos de $f$ e $g$.</p>
+
+<p>Em seguida, interprete geometricamente o número de soluções encontradas.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Os pontos de interseção possuem a mesma abscissa e a mesma ordenada nos dois gráficos.
+
+Portanto:
+
+$$
+f(x)=g(x)
+$$
+
+Substituindo:
+
+$$
+x^2-1=2x+2
+$$
+
+Reorganizando:
+
+$$
+x^2-2x-3=0
+$$
+
+Fatorando:
+
+$$
+(x-3)(x+1)=0
+$$
+
+Assim:
+
+$$
+x_1=-1
+$$
+
+$$
+x_2=3
+$$
+
+Agora, determinamos as ordenadas.
+
+Para $x=-1$:
+
+$$
+f(-1)=(-1)^2-1=0
+$$
+
+Para $x=3$:
+
+$$
+f(3)=3^2-1=8
+$$
+
+Portanto, os pontos de interseção são:
+
+$$
+\boxed{P_1=(-1,0)}
+$$
+
+$$
+\boxed{P_2=(3,8)}
+$$
+
+Geometricamente, a parábola e a reta se interceptam em dois pontos distintos.
+
+**Ideia essencial:** a quantidade de soluções da equação $f(x)=g(x)$ corresponde à quantidade de abscissas dos pontos de interseção dos gráficos das duas funções.
+
+</details>
+
+<h2 id="exercício-36">Exercício 36</h2>
+
+<p>Considere a função:</p>
+
+\[f:\mathbb{R}\to\mathbb{R}\]
+
+\[f(x)=x^4-3x^2+2x\]
+
+<p>Toda função cujo domínio é simétrico em relação à origem pode ser decomposta em uma soma de duas funções: uma par e outra ímpar.</p>
+
+<p>Determine essa decomposição para $f$.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+A parte par de uma função é dada por:
+
+$$
+f_p(x)=\frac{f(x)+f(-x)}{2}
+$$
+
+A parte ímpar é dada por:
+
+$$
+f_i(x)=\frac{f(x)-f(-x)}{2}
+$$
+
+Primeiramente, calculamos:
+
+$$
+f(-x)=x^4-3x^2-2x
+$$
+
+**Parte par:**
+
+$$
+f_p(x)=
+\frac{x^4-3x^2+2x+x^4-3x^2-2x}{2}
+$$
+
+Simplificando:
+
+$$
+\boxed{f_p(x)=x^4-3x^2}
+$$
+
+**Parte ímpar:**
+
+$$
+f_i(x)=
+\frac{x^4-3x^2+2x-x^4+3x^2+2x}{2}
+$$
+
+Simplificando:
+
+$$
+\boxed{f_i(x)=2x}
+$$
+
+Portanto:
+
+$$
+\boxed{f(x)=f_p(x)+f_i(x)}
+$$
+
+ou:
+
+$$
+\boxed{f(x)=(x^4-3x^2)+2x}
+$$
+
+Podemos verificar:
+
+$$
+f_p(-x)=f_p(x)
+$$
+
+e
+
+$$
+f_i(-x)=-f_i(x)
+$$
+
+Logo, a decomposição está correta.
+
+**Ideia essencial:** qualquer função real definida em um domínio simétrico em relação à origem pode ser decomposta de maneira única em uma parcela par e outra ímpar.
+
+</details>
+
+<h2 id="exercício-37">Exercício 37</h2>
+
+<p>Uma função quadrática $f:\mathbb{R}\to\mathbb{R}$ possui zeros em $x=1$ e $x=4$.</p>
+
+<p>Sabendo que $f(0)=8$, determine:</p>
+
+<p>a) A lei de formação da função.</p>
+
+<p>b) As coordenadas do vértice.</p>
+
+<p>c) O conjunto imagem.</p>
+
+<p>d) O conjunto em que a função é negativa.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+**a) Lei de formação**
+
+Como os zeros são $1$ e $4$, podemos escrever:
+
+$$
+f(x)=a(x-1)(x-4)
+$$
+
+Utilizando a condição $f(0)=8$:
+
+$$
+8=a(0-1)(0-4)
+$$
+
+$$
+8=4a
+$$
+
+$$
+a=2
+$$
+
+Portanto:
+
+$$
+f(x)=2(x-1)(x-4)
+$$
+
+Desenvolvendo:
+
+$$
+\boxed{f(x)=2x^2-10x+8}
+$$
+
+**b) Vértice**
+
+A abscissa do vértice é:
+
+$$
+x_v=-\frac{b}{2a}
+$$
+
+$$
+x_v=-\frac{-10}{2(2)}
+$$
+
+$$
+x_v=\frac52
+$$
+
+Calculando a ordenada:
+
+$$
+y_v=f\left(\frac52\right)
+$$
+
+$$
+y_v=2\left(\frac52\right)^2
+-10\left(\frac52\right)+8
+$$
+
+$$
+y_v=\frac{25}{2}-25+8
+$$
+
+$$
+y_v=-\frac92
+$$
+
+Logo:
+
+$$
+\boxed{V=\left(\frac52,-\frac92\right)}
+$$
+
+**c) Imagem**
+
+Como $a=2&gt;0$, a parábola possui concavidade voltada para cima.
+
+O valor mínimo é $-\frac92$.
+
+Portanto:
+
+$$
+\boxed{\operatorname{Im}(f)=
+\left[-\frac92,+\infty\right)}
+$$
+
+**d) Sinal da função**
+
+A função pode ser escrita como:
+
+$$
+f(x)=2(x-1)(x-4)
+$$
+
+Analisando os fatores:
+
+- Para $x&lt;1$, ambos os fatores são negativos, logo o produto é positivo.
+- Para $1&lt;x&lt;4$, os fatores possuem sinais contrários, logo o produto é negativo.
+- Para $x&gt;4$, ambos os fatores são positivos, logo o produto é positivo.
+
+Portanto:
+
+$$
+\boxed{f(x)&lt;0\iff 1&lt;x&lt;4}
+$$
+
+**Ideia essencial:** conhecer os zeros de uma função quadrática permite reconstruir sua expressão quando se dispõe de mais uma informação independente. A forma fatorada também facilita a análise do sinal.
+
+</details>
+
+<h2 id="exercício-38">Exercício 38</h2>
+
+<p>Considere a função:</p>
+
+\[f:[-2,4]\to\mathbb{R}\]
+
+\[f(x)=\sqrt{x+2}+\sqrt{4-x}\]
+
+<p>Determine o conjunto imagem da função.</p>
+
+<p>Não utilize derivadas.</p>
+
+<details>
+<summary>Ver resolução</summary>
+
+Primeiramente, verificamos o domínio.
+
+As duas raízes devem possuir radicandos não negativos:
+
+$$
+x+2\geq0
+$$
+
+$$
+4-x\geq0
+$$
+
+Portanto:
+
+$$
+\boxed{D(f)=[-2,4]}
+$$
+
+Agora, para determinar a imagem, elevamos a expressão ao quadrado:
+
+$$
+f(x)^2=
+\left(\sqrt{x+2}+\sqrt{4-x}\right)^2
+$$
+
+Desenvolvendo:
+
+$$
+f(x)^2=x+2+4-x+
+2\sqrt{(x+2)(4-x)}
+$$
+
+Logo:
+
+$$
+f(x)^2=6+2\sqrt{(x+2)(4-x)}
+$$
+
+Observe que:
+
+$$
+(x+2)(4-x)
+=-x^2+2x+8
+$$
+
+Completando quadrados:
+
+$$
+-x^2+2x+8=9-(x-1)^2
+$$
+
+Assim:
+
+$$
+f(x)^2=6+2\sqrt{9-(x-1)^2}
+$$
+
+Como $x\in[-2,4]$, temos:
+
+$$
+0\leq(x-1)^2\leq9
+$$
+
+Consequentemente:
+
+$$
+0\leq9-(x-1)^2\leq9
+$$
+
+Extraindo a raiz:
+
+$$
+0\leq\sqrt{9-(x-1)^2}\leq3
+$$
+
+Multiplicando por $2$ e somando $6$:
+
+$$
+6\leq f(x)^2\leq12
+$$
+
+Como $f(x)$ é sempre positiva:
+
+$$
+\sqrt6\leq f(x)\leq2\sqrt3
+$$
+
+Além disso, os extremos são efetivamente atingidos:
+
+Para $x=-2$ ou $x=4$:
+
+$$
+f(x)=\sqrt6
+$$
+
+Para $x=1$:
+
+$$
+f(1)=\sqrt3+\sqrt3=2\sqrt3
+$$
+
+Como a função é contínua no intervalo $[-2,4]$, ela também assume todos os valores intermediários.
+
+Portanto:
+
+$$
+\boxed{\operatorname{Im}(f)=[\sqrt6,2\sqrt3]}
+$$
+
+**Ideia essencial:** em problemas de imagem envolvendo raízes, elevar a expressão ao quadrado pode revelar uma estrutura algébrica mais simples. O cuidado fundamental é preservar as condições de sinal e verificar se os extremos encontrados são efetivamente atingidos.
+
+</details>
+
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <footer class="footer">
+    <div class="footer__inner">
+        <div><strong>LÚMION</strong> — Matemática e Física com compreensão, raciocínio e método.</div>
+        <div>
+            <a href="#" data-wa="Olá! Conheci o Lúmion pelo site." target="_blank" rel="noopener">WhatsApp</a>
+            &nbsp;·&nbsp; © 2026 Lúmion
+        </div>
+    </div>
+</footer>
+
+    <a class="wa-float" href="#"
+    data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
+    target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+    </svg>
+</a>
+
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+---
+layout: lumion-base
+title: Exercícios
+description: "Listas de exercícios de Matemática e Física organizadas por tópico, com resolução comentada. Material de
+estudo gratuito do Lúmion."
+mathjax: false
+---
+
+<div class="page">
+    <div class="container">
+        <header class="ex-index__head">
+            <span class="eyebrow">Material de estudo</span>
+            <h1>Exercícios</h1>
+            <p class="lead">
+                Listas organizadas por tópico. Cada card leva a uma página com as questões
+                e as resoluções comentadas — clique em “ver resolução” para conferir o passo a passo.
+            </p>
+        </header>
+
+        {% if site.exercicios and site.exercicios.size > 0 %}
+        <div class="ex-index__search">
+            <input type="search" id="ex-search" placeholder="Buscar tópico…" aria-label="Buscar tópico">
+        </div>
+        {% else %}
+        <p class="ex-empty">Nenhum exercício publicado ainda.</p>
+        {% endif %}
+
+        {% assign por_disciplina = site.exercicios | group_by: "disciplina" %}
+        {% for grupo in por_disciplina %}
+        <section class="ex-group">
+            <div class="ex-group__head">
+                {% case grupo.name %}
+                {% when "Matemática" %}
+                <span class="ex-group__icon" aria-hidden="true">∑</span>
+                {% when "Física" %}
+                <span class="ex-group__icon" aria-hidden="true">Φ</span>
+                {% else %}
+                <span class="ex-group__icon" aria-hidden="true">·</span>
+                {% endcase %}
+                <h2 class="ex-group__title">{{ grupo.name }}</h2>
+                <span class="ex-group__count">
+                    {{ grupo.items.size }} tópico{% if grupo.items.size != 1 %}s{% endif %}
+                </span>
+            </div>
+
+            <div class="ex-grid">
+                {% for ex in grupo.items %}
+                <a class="ex-card" href="{{ ex.url }}" data-title="{{ ex.title | downcase | escape }}">
+                    <span class="ex-card__title">{{ ex.title }}</span>
+                    {% if ex.tema or ex.nivel %}
+                    <span class="ex-card__meta">
+                        {% if ex.tema %}{{ ex.tema }}{% endif %}
+                        {% if ex.tema and ex.nivel %} · {% endif %}
+                        {% if ex.nivel %}{{ ex.nivel }}{% endif %}
+                    </span>
+                    {% endif %}
+                </a>
+                {% endfor %}
+            </div>
+        </section>
+        {% endfor %}
+
+        <p class="ex-empty" id="ex-empty" hidden>Nenhum tópico encontrado.</p>
+    </div>
+</div>
