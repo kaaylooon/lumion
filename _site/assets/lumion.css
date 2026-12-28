@@ -27,7 +27,7 @@
     --text-dim: var(--on-surface-variant);
     --border-color: var(--outline);
     --border-soft: var(--outline-variant);
-    --content-max: min(92vw, 1120px);
+    --content-max: min(92vw, 1200px);
     --card-padding: 1.35rem;
     --card-radius: 10px;
     --card-border: 1px;
@@ -289,19 +289,20 @@ time {
     color: var(--on-whats);
 }
 
+
+
 /* ===================== Header ===================== */
 .header {
     position: sticky;
     top: 0;
     z-index: 100;
     padding: 0.85rem 1.5rem;
-    background: color-mix(in srgb, var(--bg-page) 86%, transparent);
-    backdrop-filter: saturate(1.2) blur(10px);
+    background: color-mix(in srgb, var(--bg-page) 80%, transparent);
+    backdrop-filter: saturate(1.2) blur(0.75px);
 }
 
 .header__inner {
-    width: 100%;
-    max-width: var(--content-max);
+    max-width: none;
     margin: 0 auto;
     padding: 0.8rem 1.1rem;
     display: flex;
@@ -1672,5 +1673,74 @@ time {
 
     .ex-grid {
         grid-template-columns: 1fr;
+    }
+}
+
+/* ===================== Índice de exercícios: controles e meta ===================== */
+.ex-index__meta {
+    margin-top: 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+}
+.ex-index__meta strong {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.ex-index__controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.5rem 0 2.75rem;
+}
+
+.ex-index__search {
+    margin: 0;
+    flex: 1 1 260px;
+    max-width: 520px;
+}
+
+.ex-index__pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.ex-pill {
+    padding: 0.45rem 0.85rem;
+    border: 1px solid var(--border-color);
+    border-radius: 999px;
+    background: var(--surface-container);
+    color: var(--text-dim);
+    font-family: var(--font-sans);
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 1.2;
+    transition: background 0.15s var(--hover-ease), border-color 0.15s var(--hover-ease), color 0.15s var(--hover-ease);
+}
+
+.ex-pill:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.ex-pill.is-active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary);
+}
+
+@media (max-width: 640px) {
+    .ex-index__controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .ex-index__search {
+        max-width: none;
     }
 }

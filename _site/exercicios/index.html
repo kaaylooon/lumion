@@ -7,10 +7,10 @@
 
     <title>Exercícios — Lúmion</title>
     <meta name="description"
-        content="Listas de exercícios de Matemática e Física organizadas por tópico, com resolução comentada. Material de estudo gratuito do Lúmion.">
+        content="Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada. Funções, trigonometria, polinômios e mais.">
     <meta name="author" content="Kaylon Souza Gomes">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="/lumion/exercicios/">
+    <link rel="canonical" href="http://localhost:4000/lumion/exercicios/">
 
     <meta name="google-site-verification" content="3apeCn8zJWTUz7HaSIX8VyI4Rm8jpiVmhQ-3nYCZoyg" />
 
@@ -20,24 +20,24 @@
     <meta property="og:title"
         content="Exercícios — Lúmion">
     <meta property="og:description"
-        content="Listas de exercícios de Matemática e Física organizadas por tópico, com resolução comentada. Material de estudo gratuito do Lúmion.">
-    <meta property="og:url" content="/lumion/exercicios/">
+        content="Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada. Funções, trigonometria, polinômios e mais.">
+    <meta property="og:url" content="http://localhost:4000/lumion/exercicios/">
     <meta property="og:site_name" content="Lúmion">
 
-    <meta property="og:image" content="/lumion/assets/lumion.jpg">
+    <meta property="og:image" content="http://localhost:4000/lumion/assets/lumion.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="2560">
     <meta property="og:image:height" content="1440">
     <meta property="og:image:alt" content="Lúmion — Aulas particulares de Matemática e Física">
-    <meta property="og:image:secure_url" content="/lumion/assets/lumion.jpg">
+    <meta property="og:image:secure_url" content="http://localhost:4000/lumion/assets/lumion.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title"
         content="Exercícios — Lúmion">
     <meta name="twitter:description"
-        content="Listas de exercícios de Matemática e Física organizadas por tópico, com resolução comentada. Material de estudo gratuito do Lúmion.">
-    <meta name="twitter:image" content="/lumion/assets/lumion.jpg">
+        content="Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada. Funções, trigonometria, polinômios e mais.">
+    <meta name="twitter:image" content="http://localhost:4000/lumion/assets/lumion.jpg">
     <meta name="twitter:image:alt" content="Lúmion — Aulas particulares de Matemática e Física">
 
     <!-- Favicons -->
@@ -63,9 +63,9 @@
       "@type": "EducationalOrganization",
       "name": "Lúmion",
       "description": "Aulas particulares on-line de Matemática e Física para estudantes do Ensino Médio e Fundamental.",
-      "url": "/lumion/",
-      "logo": "/lumion/assets/lumion-logo.jpg",
-      "image": "/lumion/assets/lumion.jpg",
+      "url": "http://localhost:4000/lumion/",
+      "logo": "http://localhost:4000/lumion/assets/lumion-logo.jpg",
+      "image": "http://localhost:4000/lumion/assets/lumion.jpg",
       "founder": {
         "@type": "Person",
         "name": "Kaylon Souza Gomes",
@@ -104,9 +104,9 @@
             <a href="/lumion/#modalidades">Modalidades</a>
             <a href="/lumion/#professor">Professor</a>
             <a href="/lumion/#faq">FAQ</a>
+            <a href="/lumion/#contato">Contato</a>
             <a href="/lumion/#disciplinas">Conteúdos</a>
             <a href="/lumion/exercicios/">Exercícios</a>
-            <a href="/lumion/#contato">Contato</a>
             <a class="btn btn--gold header__cta" href="#"
                 data-wa="Olá! Conheci o Lúmion pelo site e gostaria de saber mais sobre as aulas particulares on-line de Matemática e Física."
                 target="_blank" rel="noopener">Falar no WhatsApp</a>
@@ -124,39 +124,57 @@
 
 
     <main>
-        <div class="page">
+        
+
+
+<div class="page">
     <div class="container">
         <header class="ex-index__head">
             <span class="eyebrow">Material de estudo</span>
             <h1>Exercícios</h1>
             <p class="lead">
-                Listas organizadas por tópico: questões
-                e as resoluções comentadas.
+                Listas organizadas por tópico, com enunciados completos e resoluções comentadas.
+                O material cobre desde o reforço escolar até a preparação para
+                olimpíadas e concursos militares.
+            </p>
+            <p class="lead" style="margin-top: 0.75rem;">
+                Tente primeiro sem olhar a
+                resolução e, depois, confira o passo a passo. Se quiser aprofundar algum conteúdo
+                com acompanhamento individual, os planos de aula estão na
+                <a href="/lumion/#modalidades" style="text-decoration: underline; text-underline-offset: 2px;">página inicial</a>.
             </p>
         </header>
 
         
-        <div class="ex-index__search">
-            <input type="search" id="ex-search" placeholder="Buscar tópico…" aria-label="Buscar tópico">
+        <div class="ex-index__controls">
+            <div class="ex-index__search">
+                <input type="search" id="ex-search" placeholder="Buscar tópico…" aria-label="Buscar tópico">
+            </div>
+            <div class="ex-index__pills" role="group" aria-label="Filtrar por disciplina">
+                <button type="button" class="ex-pill is-active" data-disciplina="">Todas</button>
+                <button type="button" class="ex-pill" data-disciplina="Matemática">Matemática</button>
+                <button type="button" class="ex-pill" data-disciplina="Física">Física</button>
+            </div>
         </div>
         
 
         
-        
-        <section class="ex-group">
+        <section class="ex-group" data-disciplina="Matemática">
             <div class="ex-group__head">
                 
                 <span class="ex-group__icon" aria-hidden="true">∑</span>
                 
                 <h2 class="ex-group__title">Matemática</h2>
                 <span class="ex-group__count">
-                    4 tópicos
+                    6 tópicos
                 </span>
             </div>
 
             <div class="ex-grid">
                 
-                <a class="ex-card" href="/lumion/exercicios/funcoes/" data-title="funções">
+                <a class="ex-card" href="/lumion/exercicios/funcoes/"
+                   data-title="funções"
+                   data-disciplina="Matemática">
                     <span class="ex-card__title">Funções</span>
                     
                     <span class="ex-card__meta">
@@ -167,7 +185,35 @@
                     
                 </a>
                 
-                <a class="ex-card" href="/lumion/exercicios/polinomios-ita-ime/" data-title="polinômios">
+                <a class="ex-card" href="/lumion/exercicios/funcoes2/"
+                   data-title="funções ii"
+                   data-disciplina="Matemática">
+                    <span class="ex-card__title">Funções II</span>
+                    
+                    <span class="ex-card__meta">
+                        
+                        
+                        Ensino Médio
+                    </span>
+                    
+                </a>
+                
+                <a class="ex-card" href="/lumion/exercicios/funcoes3/"
+                   data-title="funções iii"
+                   data-disciplina="Matemática">
+                    <span class="ex-card__title">Funções III</span>
+                    
+                    <span class="ex-card__meta">
+                        
+                        
+                        Ensino Médio
+                    </span>
+                    
+                </a>
+                
+                <a class="ex-card" href="/lumion/exercicios/polinomios-ita-ime/"
+                   data-title="polinômios"
+                   data-disciplina="Matemática">
                     <span class="ex-card__title">Polinômios</span>
                     
                     <span class="ex-card__meta">
@@ -178,7 +224,9 @@
                     
                 </a>
                 
-                <a class="ex-card" href="/lumion/exercicios/potenciacao/" data-title="potenciação">
+                <a class="ex-card" href="/lumion/exercicios/potenciacao/"
+                   data-title="potenciação"
+                   data-disciplina="Matemática">
                     <span class="ex-card__title">Potenciação</span>
                     
                     <span class="ex-card__meta">
@@ -189,7 +237,9 @@
                     
                 </a>
                 
-                <a class="ex-card" href="/lumion/exercicios/trigonometria/" data-title="trigonometria">
+                <a class="ex-card" href="/lumion/exercicios/trigonometria/"
+                   data-title="trigonometria"
+                   data-disciplina="Matemática">
                     <span class="ex-card__title">Trigonometria</span>
                     
                     <span class="ex-card__meta">
@@ -207,6 +257,126 @@
         <p class="ex-empty" id="ex-empty" hidden>Nenhum tópico encontrado.</p>
     </div>
 </div>
+
+<section class="final-cta">
+    <div class="container">
+        <h2>Quer entender esses conteúdos em aula?</h2>
+        <p>Os exercícios ajudam a praticar, mas algumas dúvidas só se resolvem com explicação ao vivo.
+            Fale comigo para montar um plano de estudos individual.</p>
+        <a class="btn btn--gold" href="#"
+            data-wa="Olá! Estava estudando pelos exercícios do Lúmion e gostaria de saber mais sobre as aulas de Matemática e Física."
+            target="_blank" rel="noopener">Falar sobre as aulas pelo WhatsApp</a>
+    </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Exercícios — Lúmion",
+  "description": "Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada.",
+  "url": "http://localhost:4000/lumion/exercicios/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Lúmion",
+    "url": "http://localhost:4000/lumion/"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "http://localhost:4000/lumion/exercicios/funcoes/",
+        "name": "Funções"
+      },
+      
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "http://localhost:4000/lumion/exercicios/funcoes2/",
+        "name": "Funções II"
+      },
+      
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "http://localhost:4000/lumion/exercicios/funcoes3/",
+        "name": "Funções III"
+      },
+      
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "http://localhost:4000/lumion/exercicios/polinomios-ita-ime/",
+        "name": "Polinômios"
+      },
+      
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "http://localhost:4000/lumion/exercicios/potenciacao/",
+        "name": "Potenciação"
+      },
+      
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "http://localhost:4000/lumion/exercicios/trigonometria/",
+        "name": "Trigonometria"
+      }
+      
+    ]
+  }
+}
+</script>
+
+<script>
+(function () {
+  var input = document.getElementById('ex-search');
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.ex-pill'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.ex-card'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.ex-group'));
+  var empty = document.getElementById('ex-empty');
+
+  var currentDisciplina = '';
+
+  function applyFilter() {
+    var q = input ? input.value.trim().toLowerCase() : '';
+
+    cards.forEach(function (c) {
+      var t = c.dataset.title || '';
+      var d = c.dataset.disciplina || '';
+      var matchSearch = !q || t.indexOf(q) !== -1;
+      var matchDisciplina = !currentDisciplina || d === currentDisciplina;
+      c.style.display = (matchSearch && matchDisciplina) ? '' : 'none';
+    });
+
+    groups.forEach(function (g) {
+      var visible = Array.prototype.filter.call(
+        g.querySelectorAll('.ex-card'),
+        function (c) { return c.style.display !== 'none'; }
+      ).length;
+      g.style.display = visible > 0 ? '' : 'none';
+    });
+
+    var any = cards.some(function (c) { return c.style.display !== 'none'; });
+    if (empty) empty.hidden = any || (!q && !currentDisciplina);
+  }
+
+  if (input) input.addEventListener('input', applyFilter);
+
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      pills.forEach(function (x) { x.classList.remove('is-active'); });
+      p.classList.add('is-active');
+      currentDisciplina = p.dataset.disciplina || '';
+      applyFilter();
+    });
+  });
+})();
+</script>
 
     </main>
 

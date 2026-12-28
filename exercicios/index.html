@@ -1,10 +1,12 @@
 ---
 layout: lumion-base
 title: Exercícios
-description: "Listas de exercícios de Matemática e Física organizadas por tópico, com resolução comentada. Material de
-estudo gratuito do Lúmion."
+description: "Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada. Funções, trigonometria, polinômios e mais."
 mathjax: false
 ---
+
+{% assign exercicios_ordenados = site.exercicios | sort: "title" %}
+{% assign por_disciplina = exercicios_ordenados | group_by: "disciplina" %}
 
 <div class="page">
     <div class="container">
@@ -12,22 +14,35 @@ mathjax: false
             <span class="eyebrow">Material de estudo</span>
             <h1>Exercícios</h1>
             <p class="lead">
-                Listas organizadas por tópico: questões
-                e as resoluções comentadas.
+                Listas organizadas por tópico, com enunciados completos e resoluções comentadas.
+                O material cobre desde o reforço escolar até a preparação para
+                olimpíadas e concursos militares.
+            </p>
+            <p class="lead" style="margin-top: 0.75rem;">
+                Tente primeiro sem olhar a
+                resolução e, depois, confira o passo a passo. Se quiser aprofundar algum conteúdo
+                com acompanhamento individual, os planos de aula estão na
+                <a href="{{ site.baseurl }}/#modalidades" style="text-decoration: underline; text-underline-offset: 2px;">página inicial</a>.
             </p>
         </header>
 
         {% if site.exercicios and site.exercicios.size > 0 %}
-        <div class="ex-index__search">
-            <input type="search" id="ex-search" placeholder="Buscar tópico…" aria-label="Buscar tópico">
+        <div class="ex-index__controls">
+            <div class="ex-index__search">
+                <input type="search" id="ex-search" placeholder="Buscar tópico…" aria-label="Buscar tópico">
+            </div>
+            <div class="ex-index__pills" role="group" aria-label="Filtrar por disciplina">
+                <button type="button" class="ex-pill is-active" data-disciplina="">Todas</button>
+                <button type="button" class="ex-pill" data-disciplina="Matemática">Matemática</button>
+                <button type="button" class="ex-pill" data-disciplina="Física">Física</button>
+            </div>
         </div>
         {% else %}
         <p class="ex-empty">Nenhum exercício publicado ainda.</p>
         {% endif %}
 
-        {% assign por_disciplina = site.exercicios | group_by: "disciplina" %}
         {% for grupo in por_disciplina %}
-        <section class="ex-group">
+        <section class="ex-group" data-disciplina="{{ grupo.name }}">
             <div class="ex-group__head">
                 {% case grupo.name %}
                 {% when "Matemática" %}
@@ -45,7 +60,9 @@ mathjax: false
 
             <div class="ex-grid">
                 {% for ex in grupo.items %}
-                <a class="ex-card" href="{{ ex.url | relative_url }}" data-title="{{ ex.title | downcase | escape }}">
+                <a class="ex-card" href="{{ ex.url | relative_url }}"
+                   data-title="{{ ex.title | downcase | escape }}"
+                   data-disciplina="{{ ex.disciplina | default: grupo.name | escape }}">
                     <span class="ex-card__title">{{ ex.title }}</span>
                     {% if ex.tema or ex.nivel %}
                     <span class="ex-card__meta">
@@ -63,3 +80,88 @@ mathjax: false
         <p class="ex-empty" id="ex-empty" hidden>Nenhum tópico encontrado.</p>
     </div>
 </div>
+
+<section class="final-cta">
+    <div class="container">
+        <h2>Quer entender esses conteúdos em aula?</h2>
+        <p>Os exercícios ajudam a praticar, mas algumas dúvidas só se resolvem com explicação ao vivo.
+            Fale comigo para montar um plano de estudos individual.</p>
+        <a class="btn btn--gold" href="#"
+            data-wa="Olá! Estava estudando pelos exercícios do Lúmion e gostaria de saber mais sobre as aulas de Matemática e Física."
+            target="_blank" rel="noopener">Falar sobre as aulas pelo WhatsApp</a>
+    </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Exercícios — Lúmion",
+  "description": "Listas de exercícios de Matemática e Física para Ensino Médio e concursos militares, com resolução comentada.",
+  "url": "{{ page.url | absolute_url }}",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Lúmion",
+    "url": "{{ '/' | absolute_url }}"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {% for ex in exercicios_ordenados %}
+      {
+        "@type": "ListItem",
+        "position": {{ forloop.index }},
+        "url": "{{ ex.url | absolute_url }}",
+        "name": "{{ ex.title | escape }}"
+      }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+}
+</script>
+
+<script>
+(function () {
+  var input = document.getElementById('ex-search');
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.ex-pill'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.ex-card'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.ex-group'));
+  var empty = document.getElementById('ex-empty');
+
+  var currentDisciplina = '';
+
+  function applyFilter() {
+    var q = input ? input.value.trim().toLowerCase() : '';
+
+    cards.forEach(function (c) {
+      var t = c.dataset.title || '';
+      var d = c.dataset.disciplina || '';
+      var matchSearch = !q || t.indexOf(q) !== -1;
+      var matchDisciplina = !currentDisciplina || d === currentDisciplina;
+      c.style.display = (matchSearch && matchDisciplina) ? '' : 'none';
+    });
+
+    groups.forEach(function (g) {
+      var visible = Array.prototype.filter.call(
+        g.querySelectorAll('.ex-card'),
+        function (c) { return c.style.display !== 'none'; }
+      ).length;
+      g.style.display = visible > 0 ? '' : 'none';
+    });
+
+    var any = cards.some(function (c) { return c.style.display !== 'none'; });
+    if (empty) empty.hidden = any || (!q && !currentDisciplina);
+  }
+
+  if (input) input.addEventListener('input', applyFilter);
+
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      pills.forEach(function (x) { x.classList.remove('is-active'); });
+      p.classList.add('is-active');
+      currentDisciplina = p.dataset.disciplina || '';
+      applyFilter();
+    });
+  });
+})();
+</script>
