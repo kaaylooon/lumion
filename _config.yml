@@ -10,3 +10,6 @@ kramdown:
   math_engine: mathjax
   math_engine_opts:
     preview: false
+
+plugins:
+  - jekyll-sitemap
